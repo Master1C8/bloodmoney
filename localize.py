@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""Build an isolated text patch for the pinned Windows release of BLOODMONEY!."""
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import sys
+import tempfile
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parent
+ARCHIVE_SHA = "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8"
+ZIP_PREFIX = "Click Me/"
+PLUGIN_FILE = "www/js/plugins.js"
+FONT_CSS = "www/fonts/gamefont.css"
+FONT_PROFILES = {
+    "bundled-cyrillic": (
+        b'\n\n@font-face {\n'
+        b'    font-family: GameFont;\n'
+        b'    src: url("mplus-1m-regular.ttf");\n'
+        b'    unicode-range: U+0400-045F;\n'
+        b'}\n'
+    )
+}
+PLUGIN_HEADER = re.compile(r"\A(//[^\r\n]*[\r\n]+)*\s*var \$plugins\s*=\s*")
+MAP = re.compile(r"www/data/Map\d{3}\.json\Z")
+CONTROLS = re.compile(r"\\(?:Shake|[A-Za-z]+\[[^\]\r\n]*\]|[{}.!|><^$\\]|[A-Za-z]+)|<[^<>]+>|[\r\n]", re.I)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def stream_sha256(stream):
+    result = hashlib.sha256()
+    for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+        result.update(chunk)
+    return result
+
+
+def dump(data):
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+
+
+def pairs(items):
+    result = {}
+    for key, value in items:
+        require(key not in result, f"Duplicate key: {key}")
+        result[key] = value
+    return result
+
+
+def parse(data):
+    return json.loads(data, object_pairs_hook=pairs)
+
+
+def options_decode(raw):
+    text = raw.decode("utf-8-sig")
+    header = PLUGIN_HEADER.match(text)
+    require(header and text.rstrip().endswith(";"), "Unexpected plugins.js wrapper")
+    plugins = parse(text[header.end():].rstrip()[:-1])
+    matches = [p for p in plugins if p["name"] == "YEP_OptionsCore" and p["status"]]
+    require(len(matches) == 1, "Expected one active YEP_OptionsCore plugin")
+    params = matches[0]["parameters"]
+    params["ExitHelpDesc"] = parse(params["ExitHelpDesc"])
+    params["OptionsCategories"] = [parse(c) for c in parse(params["OptionsCategories"])]
+    for cat in params["OptionsCategories"]:
+        cat["HelpDesc"] = parse(cat["HelpDesc"])
+        cat["OptionsList"] = [parse(o) for o in parse(cat["OptionsList"])]
+        for opt in cat["OptionsList"]:
+            opt["HelpDesc"] = parse(opt["HelpDesc"])
+    return plugins, header.group()
+
+
+def options_encode(plugins, header):
+    plugins = copy.deepcopy(plugins)
+    params = next(p["parameters"] for p in plugins if p["name"] == "YEP_OptionsCore" and p["status"])
+    params["ExitHelpDesc"] = dump(params["ExitHelpDesc"])
+    for cat in params["OptionsCategories"]:
+        cat["HelpDesc"] = dump(cat["HelpDesc"])
+        for opt in cat["OptionsList"]:
+            opt["HelpDesc"] = dump(opt["HelpDesc"])
+        cat["OptionsList"] = dump([dump(o) for o in cat["OptionsList"]])
+    params["OptionsCategories"] = dump([dump(c) for c in params["OptionsCategories"]])
+    return (header + dump(plugins) + ";\n").encode("utf-8")
+
+
+def slots(name, obj):
+    """Yield stable ID, text kind, and exact field path inside the decoded asset."""
+    if name == PLUGIN_FILE:
+        index, plugin = next((i, p) for i, p in enumerate(obj) if p["name"] == "YEP_OptionsCore" and p["status"])
+        params = plugin["parameters"]
+        base = (index, "parameters")
+        yield "options/exit/Name", "option", base + ("ExitCommand",)
+        yield "options/exit/HelpDesc", "option", base + ("ExitHelpDesc",)
+        for ci, cat in enumerate(params["OptionsCategories"]):
+            cat_path = base + ("OptionsCategories", ci)
+            for key in ("Name", "HelpDesc"):
+                if cat[key]:
+                    yield f"options/category/{ci}/{key}", "option", cat_path + (key,)
+            for oi, opt in enumerate(cat["OptionsList"]):
+                if parse(opt["ShowHide"]).strip() != "show = true;":
+                    continue  # Synch Monitor FPS needs an inactive plugin.
+                for key in ("Name", "HelpDesc"):
+                    if opt[key]:
+                        yield f'options/{opt["Symbol"]}/{key}', "option", cat_path + ("OptionsList", oi, key)
+        return
+
+    stem = Path(name).stem
+    for ei, ev in enumerate(obj["events"]):
+        if ev is None:
+            continue
+        for pi, page in enumerate(ev["pages"]):
+            for ci, command in enumerate(page["list"]):
+                code = command["code"]
+                if code not in (401, 405):
+                    continue
+                require(len(command["parameters"]) == 1 and isinstance(command["parameters"][0], str),
+                        f"Unexpected message shape in {stem}")
+                if command["parameters"][0].strip():
+                    yield (f'{stem}/{ev["id"]}/{pi + 1}/{ci}',
+                           "dialogue" if code == 401 else "scroll",
+                           ("events", ei, "pages", pi, "list", ci, "parameters", 0))
+
+
+def get(obj, path):
+    for component in path:
+        obj = obj[component]
+    return obj
+
+
+def set_value(obj, path, value):
+    get(obj, path[:-1])[path[-1]] = value
+
+
+def inventory(z):
+    assets, rows = {}, {}
+    for info in z.infolist():
+        name = info.filename.removeprefix(ZIP_PREFIX)
+        if not (MAP.fullmatch(name) or name == PLUGIN_FILE):
+            continue
+        raw = z.read(info)
+        obj, header = options_decode(raw) if name == PLUGIN_FILE else (parse(raw), None)
+        assets[name] = (raw, obj, header)
+        for key, kind, path in slots(name, obj):
+            require(key not in rows, f"Duplicate stable ID: {key}")
+            rows[key] = {"asset": name, "kind": kind, "path": path, "source": get(obj, path)}
+    require(bool(rows), "Empty source inventory")
+    return assets, rows
+
+
+def validate_controls(key, source, target):
+    require(isinstance(target, str) and target.strip() and target != source, f"{key}: expected changed, nonempty text")
+    require(not any(ord(c) < 32 and c not in "\r\n" for c in target), f"{key}: invalid control character")
+    require(CONTROLS.findall(source) == CONTROLS.findall(target), f"{key}: engine controls changed")
+
+
+def apply_pack(assets, rows, replacements):
+    require(isinstance(replacements, dict), "Pack entries must be an object")
+    changes = {}
+    for key, replacement in replacements.items():
+        require(key in rows, f"Unknown stable ID: {key}")
+        row = rows[key]
+        require(isinstance(replacement, dict) and set(replacement) == {"source", "target"}
+                and replacement["source"] == row["source"], f"{key}: source mismatch")
+        target = replacement["target"]
+        validate_controls(key, row["source"], target)
+        changes.setdefault(row["asset"], {})[row["path"]] = target
+
+    result = {}
+    for name, (raw, original, header) in assets.items():
+        edits = changes.get(name)
+        if not edits:
+            continue
+        updated = copy.deepcopy(original)
+        for path, target in edits.items():
+            set_value(updated, path, target)
+        encoded = options_encode(updated, header) if header is not None else (dump(updated) + "\n").encode("utf-8")
+        readback = options_decode(encoded)[0] if header is not None else parse(encoded)
+        for path, target in edits.items():
+            require(get(readback, path) == target, f"{name}: replacement mismatch at {path}")
+            set_value(readback, path, get(original, path))
+        # Undo only authorized edits. Every remaining decoded value must match.
+        require(dump(readback) == dump(original), f"{name}: protected values changed")
+        result[name] = encoded
+    return result
+
+
+def members(z):
+    result = {}
+    for info in z.infolist():
+        if info.is_dir() or not info.filename.startswith(ZIP_PREFIX):
+            continue
+        name = info.filename[len(ZIP_PREFIX):]
+        require(name and "\\" not in name and all(p not in ("", ".", "..") for p in name.split("/")),
+                f"Invalid archive path: {name!r}")
+        require(not name.startswith("www/save/"), "Unexpected save data in source archive")
+        require(name.casefold() not in result, f"Duplicate archive path: {name}")
+        result[name.casefold()] = (name, info)
+    require(bool(result), "No game files found")
+    return list(result.values())
+
+
+def verify(z, folder, patches):
+    files = members(z)
+    require(folder.is_dir() and not folder.is_symlink(), f"Missing or invalid build: {folder}")
+    for name, info in files:
+        path = folder / name
+        require(path.is_file() and not path.is_symlink() and path.resolve() == folder.resolve() / name,
+                f"Invalid staged file: {name}")
+        with path.open("rb") as f:
+            actual = stream_sha256(f).digest()
+        if name in patches:
+            expected = hashlib.sha256(patches[name]).digest()
+        else:
+            with z.open(info) as f:
+                expected = stream_sha256(f).digest()
+        require(actual == expected, f"Build verification failed: {name}")
+    return len(files)
+
+
+def build(z, folder, patches):
+    require(not folder.exists(), f"Build already exists: {folder}; use verify")
+    folder.parent.mkdir(exist_ok=True)
+    require(not folder.parent.is_symlink(), "Build parent must not be a symlink")
+    with tempfile.TemporaryDirectory(prefix=".staging-", dir=folder.parent) as tmp:
+        stage = Path(tmp) / "game"
+        for name, info in members(z):
+            dest = stage / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            if name in patches:
+                dest.write_bytes(patches[name])
+            else:
+                with z.open(info) as src, dest.open("wb") as dst:
+                    shutil.copyfileobj(src, dst)
+        count = verify(z, stage, patches)
+        require(not folder.exists(), f"Build already exists: {folder}")
+        stage.rename(folder)
+    return count
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("command", choices=("inventory", "build", "verify"))
+    cli.add_argument("--archive", type=Path, required=True)
+    cli.add_argument("--locale")
+    args = cli.parse_args()
+    if args.command == "inventory":
+        require(args.locale is None, "Source inventory is locale-independent")
+    else:
+        require(args.locale and re.fullmatch(r"[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})?", args.locale),
+                "An explicit locale pack is required")
+    with args.archive.open("rb") as stream:
+        require(stream_sha256(stream).hexdigest() == ARCHIVE_SHA,
+                "Archive is not the supported BLOODMONEY! Windows build")
+        stream.seek(0)
+        with ZipFile(stream) as z:
+            assets, rows = inventory(z)
+            if args.command == "inventory":
+                print(json.dumps(rows, ensure_ascii=False, indent=2))
+                return
+            data = (ROOT / "locales" / (args.locale + ".json")).read_bytes()
+            pack = parse(data)
+            require(isinstance(pack, dict) and set(pack) == {"schema", "locale", "archiveSha256", "fontProfile", "entries"}
+                    and type(pack["schema"]) is int and pack["schema"] == 1
+                    and pack["locale"] == args.locale and pack["archiveSha256"] == ARCHIVE_SHA,
+                    "Locale pack metadata does not match this build")
+            patches = apply_pack(assets, rows, pack["entries"])
+            profile = pack["fontProfile"]
+            require(profile is None or profile in FONT_PROFILES, "Unknown font profile")
+            if profile is not None:
+                patches[FONT_CSS] = z.read(ZIP_PREFIX + FONT_CSS) + FONT_PROFILES[profile]
+            stamp = hashlib.sha256(data + b"\0" + Path(__file__).read_bytes()).hexdigest()[:16]
+            folder = ROOT / "dist" / f"{args.locale}-{stamp}"
+            count = (build if args.command == "build" else verify)(z, folder, patches)
+            print(f"{args.locale}: {len(pack['entries'])} test/translated slots, {len(patches)} changed files, {count} verified game files",
+                  file=sys.stderr)
+            print(folder)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        sys.exit(str(error))
