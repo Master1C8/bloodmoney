@@ -18,11 +18,13 @@ class LocalizeTests(unittest.TestCase):
             source.seek(0)
             with ZipFile(source) as z:
                 cls.assets, cls.rows = localize.inventory(z)
-        cls.pack = localize.parse((localize.ROOT / "locales/ru.json").read_bytes())["entries"]
+        cls.locale = localize.parse((localize.ROOT / "locales/ru.json").read_bytes())
+        cls.pack = cls.locale["entries"]
 
-    def test_real_pilot_and_untouched_assets(self):
+    def test_full_pack_and_untouched_assets(self):
+        localize.validate_pack(self.locale, "ru", self.rows)
         patches = localize.apply_pack(self.assets, self.rows, self.pack)
-        self.assertEqual(set(patches), {"www/data/Map002.json", "www/data/Map006.json", "www/js/plugins.js"})
+        self.assertEqual(set(patches), {f"www/data/Map{i:03}.json" for i in range(1, 7)} | {localize.PLUGIN_FILE})
         for key, pair in self.pack.items():
             row = self.rows[key]
             data = patches[row["asset"]]
@@ -30,6 +32,25 @@ class LocalizeTests(unittest.TestCase):
                    else localize.parse(data))
             self.assertEqual(localize.get(obj, row["path"]), pair["target"])
         self.assertEqual(localize.apply_pack(self.assets, self.rows, {}), {})
+
+    def test_complete_pack_rejects_missing_and_overlapping_slots(self):
+        incomplete = copy.deepcopy(self.locale)
+        del incomplete["entries"]["Map004/1/1/44"]
+        with self.assertRaisesRegex(ValueError, r"missing=\['Map004/1/1/44'\]"):
+            localize.validate_pack(incomplete, "ru", self.rows)
+        overlap = copy.deepcopy(self.locale)
+        key, preserved = next(iter(overlap["keep"].items()))
+        overlap["entries"][key] = {"source": preserved["source"], "target": "Проба"}
+        with self.assertRaisesRegex(ValueError, "both translated and preserved"):
+            localize.validate_pack(overlap, "ru", self.rows)
+
+    def test_russian_story_amounts_and_court_join(self):
+        cost_ids = [key for key, entry in self.pack.items() if "25,000" in entry["source"]]
+        self.assertEqual(len(cost_ids), 4)
+        for key in cost_ids:
+            self.assertIn("25\u00a0000", self.pack[key]["target"], key)
+        first, second = (self.pack[f"Map004/1/1/{index}"]["target"] for index in (43, 44))
+        self.assertIn("и на горизонте", first + second)
 
     def test_unknown_id_and_stale_source_fail_before_packaging(self):
         key = "Map002/1/1/9"

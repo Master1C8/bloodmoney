@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "sourceInventorySha256": "1dc6ef6fcf84ae36711c2b1dcc8ecb8eb346e7c795ab1b9055daa4b0a0ace4bd",
+  "russianGlossarySha256": "6171560fb0275e1a92ef24bebfca7fe82acb9bc19ce687b794ea764e54c01499",
+  "cases": [
+    {
+      "id": "booth",
+      "occurrences": ["Map001/1/1/6", "Map001/1/1/12", "Map001/1/1/19", "Map001/1/3/12", "Map001/1/4/55", "Map001/1/3/38", "Map001/1/3/42"],
+      "decision": "Keep the name's sound, the magic-spell comparison, the identical encouragement callback and the yellow shop cue. The picture remains an English texture.",
+      "regression": "Show one dollar per bare click and retain the yellow shop notification threshold and asset ID."
+    },
+    {
+      "id": "money",
+      "occurrences": ["Map002/1/1/9", "Map001/1/5/172", "Map001/1/8/151", "Map001/1/11/177", "Map001/1/14/86", "Map001/1/11/209", "Map001/1/14/203", "Map001/1/17/142", "Map001/1/17/146", "Map001/1/17/178", "Map001/1/17/194"],
+      "decision": "Keep 25,000 dollars, the repeated promises to double the money and the distinction between the title and the accusation. Use the Russian saying about good deeds. The pleas do not themselves trigger a bonus.",
+      "regression": "Preserve currency, values, all payout and threshold commands, and the contrast between the operation and the ticket to hell."
+    },
+    {
+      "id": "reversal",
+      "occurrences": ["Map001/1/17/376", "Map001/1/17/381", "Map001/1/17/385", "Map001/1/17/389", "Map001/1/17/393"],
+      "decision": "Use Обманул! for Harvey's fake-out and keep the role reversal and urgent clicking instruction. The prototype RESIST picture remains a source asset.",
+      "regression": "Keep the reveal order and preserve the original inputs, click counts, switches and pause."
+    },
+    {
+      "id": "endings",
+      "occurrences": ["Map003/1/1/5", "Map003/1/1/12", "Map003/1/1/16", "Map003/1/1/20", "Map004/1/1/37", "Map004/1/1/43", "Map004/1/1/44", "Map004/1/1/46", "Map005/1/1/11", "Map005/1/1/18", "Map005/1/1/20", "Map005/1/1/26"],
+      "decision": "Keep the Good Samaritan allusion, the separate good-ending blood variants, the two-part courtroom punchline, and the bad-ending reversal about the operation.",
+      "regression": "Keep both good-ending branches, all three map transitions, the court line join and the three distinct on-screen ending names."
+    },
+    {
+      "id": "credits",
+      "occurrences": ["Map006/1/1/32", "Map006/1/1/33", "Map006/1/1/42", "Map006/1/1/43", "Map006/1/1/57"],
+      "decision": "Retain the original credited spelling, uncertainty about the composer, performer names, character-name glossary and the worship cue.",
+      "regression": "Keep original track and contributor identifiers, scroll spacing, font size commands and ending switches."
+    }
+  ]
+}

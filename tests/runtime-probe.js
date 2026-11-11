@@ -38,15 +38,87 @@
         return (draws.get(bitmap) || []).filter((row) => row.y >= 0 && row.y < bitmap.height);
     }
 
+    function readMap(number) {
+        const file = path.join(path.dirname(process.mainModule.filename), "data", "Map00" + number + ".json");
+        return JSON.parse(fs.readFileSync(file, "utf8"));
+    }
+
+    function checkDialogueLayout(message) {
+        const layout = { groups: 0, rows: 0, additionalPages: [], overflow: [] };
+        const savedWidth = $gameSystem._messageWidth;
+        try {
+            for (let map = 1; map <= 6; map++) {
+                for (const event of readMap(map).events.filter(Boolean)) {
+                    for (const [pageIndex, page] of event.pages.entries()) {
+                        let width = Yanfly.Param.MSGDefaultWidth;
+                        for (const [index, command] of page.list.entries()) {
+                            if (command.code === 356 && command.parameters[0].startsWith("MessageWidth ")) {
+                                width = command.parameters[0].split(" ")[1];
+                            }
+                            if (command.code !== 101) continue;
+                            const lines = [];
+                            for (let next = index + 1; page.list[next]?.code === 401; next++) {
+                                lines.push(page.list[next].parameters[0]);
+                            }
+                            if (!lines.length) continue;
+                            const id = [map, event.id, pageIndex + 1, index].join("/");
+                            message.terminateMessage();
+                            $gameSystem._messageWidth = width;
+                            const [face, faceIndex, background, position] = command.parameters;
+                            $gameMessage.setFaceImage(face, faceIndex);
+                            $gameMessage.setBackground(background);
+                            $gameMessage.setPositionType(position);
+                            lines.forEach((line) => $gameMessage.addText(line));
+                            message.startMessage();
+                            if (map === 4 && lines.length === 2 && !message._textState.text.includes("и на горизонте")) {
+                                throw new Error("The courtroom text lost its word separator");
+                            }
+                            let bitmap = message.contents;
+                            let pages = 1;
+                            function inspect() {
+                                const drawn = draws.get(bitmap) || [];
+                                if (drawn.some((row) => row.y < bitmap.height && row.x + row.width > bitmap.width + 1)) {
+                                    layout.overflow.push(id);
+                                }
+                            }
+                            for (let steps = 0; message._textState; steps++) {
+                                if (steps > 2048) throw new Error("Message made no progress: " + id);
+                                message.pause = false;
+                                message._waitCount = 0;
+                                message._showFast = true;
+                                message.updateMessage();
+                                if (bitmap !== message.contents) {
+                                    inspect();
+                                    bitmap = message.contents;
+                                    pages++;
+                                }
+                            }
+                            inspect();
+                            if (pages > 1) layout.additionalPages.push(id);
+                            layout.groups++;
+                            layout.rows += lines.length;
+                        }
+                    }
+                }
+            }
+        } finally {
+            message.terminateMessage();
+            message.pause = false;
+            message._waitCount = 0;
+            $gameSystem._messageWidth = savedWidth;
+        }
+        return layout;
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene, 120000);
         console.info("[BLOODMONEY QA] Title scene ready");
         result.renderer = Graphics.isWebGL() ? "WebGL" : "Canvas";
         result.viewport = [Graphics.width, Graphics.height];
-        const faces = await document.fonts.load("28px GameFont", "ЁёЙй");
+        const faces = await document.fonts.load("28px GameFont", "ЁёЙй…");
         result.fontFaces = faces.map((face) => ({ family: face.family, range: face.unicodeRange, status: face.status }));
-        if (!faces.some((face) => face.status === "loaded" && face.unicodeRange.toUpperCase() === "U+400-45F")) {
+        if (!faces.some((face) => face.status === "loaded" && face.unicodeRange.toUpperCase().includes("U+400-45F"))) {
             throw new Error("The bundled Cyrillic font face was not loaded");
         }
 
@@ -81,7 +153,7 @@
                 text: $gameMessage.allText(),
                 rendered: visibleDraws(w.contents).map((row) => row.text).join("").slice(-200)
             };
-            return seen(w.contents, "Сумма — 25 000 долларов") && w;
+            return seen(w.contents, "Всего 25 000 долларов") && w;
         });
         const initialDraws = visibleDraws(message.contents);
         result.dialogue = {
@@ -97,24 +169,26 @@
         await wait("first message ready to advance", () => message.pause);
         Input._currentState.ok = true;
         try {
-            await wait("next original dialogue line", () => $gameMessage.allText().includes("Your heart sinks."));
+            await wait("next Russian dialogue line", () => $gameMessage.allText().includes("Сердце замирает."));
         } finally {
             Input._currentState.ok = false;
         }
         result.dialogue.advanced = true;
+        $gameMap.event(1).erase();
+        $gameMap._interpreter.clear();
+        result.layout = checkDialogueLayout(message);
+        if (result.layout.rows !== 168 || result.layout.overflow.length) {
+            throw new Error("Russian dialogue layout or coverage failed");
+        }
         fs.writeFileSync(output, JSON.stringify({ ...result, status: "credits-pending" }, null, 2) + "\n");
 
-        // Exercise the real credit commands in the live map renderer, independently
-        // of the rest of the ending and its scene transfer.
-        const file = path.join(path.dirname(process.mainModule.filename), "data", "Map006.json");
-        const creditMap = JSON.parse(fs.readFileSync(file, "utf8"));
-        const list = creditMap.events[1].pages[0].list;
+        // Feed the original scrolling event to the real interpreter in the current scene.
+        const list = readMap(6).events[1].pages[0].list;
         const start = list.findIndex((command) => command.code === 105);
         let end = start + 1;
         while (end < list.length && list[end].code === 405) end++;
         if (start < 0 || end <= start + 1) throw new Error("Missing scrolling credit commands");
         $gameMessage.clear();
-        $gameMap.event(1).erase();
         $gameMap._interpreter.setup(list.slice(start, end), 0);
         const credits = await wait("Russian credits drawing", () => {
             const w = SceneManager._scene && SceneManager._scene._scrollTextWindow;
@@ -124,12 +198,14 @@
                 textInWindow: Boolean(w._text),
                 rendered: visibleDraws(w.contents).map((row) => row.text).join("").slice(0, 170)
             };
-            return seen(w.contents, "— ПРОВЕРКА ТИТРОВ —") && w;
+            return seen(w.contents, "— ТИТРЫ —") && seen(w.contents, "ПОКЛОНЯЙСЯ") && w;
         });
         const position = credits.origin.y;
         await wait("credits scroll", () => credits.origin.y > position);
         delete result.creditsProgress;
-        result.credits = { sourceMap: 6, rendererMap: $gameMap.mapId(), scrolling: true };
+        const rightEdge = Math.max(...visibleDraws(credits.contents).map((row) => row.x + row.width));
+        if (rightEdge > credits.contents.width + 1) throw new Error("Credit text exceeds the scrolling bitmap");
+        result.credits = { sourceMap: 6, rendererMap: $gameMap.mapId(), scrolling: true, rightEdge };
         result.status = "pass";
     }
     run().catch((err) => {

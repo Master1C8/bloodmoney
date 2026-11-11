@@ -1,8 +1,8 @@
 # BLOODMONEY! localization checkpoint
 
-2026-11-12 · SHROOMYCHRIST Windows 1.0 · Standard localization · First test locale: Russian (`ru`).
+2026-11-12 · SHROOMYCHRIST Windows 1.0 · Standard localization · Russian localization (`ru`).
 Project: `/Users/antonkrutov/Desktop/bloodmoney`; VN Revival slug: `bloodmoney`.
-Scope: build and test the text adapter. The probe is not a translated game release.
+Scope: local Russian delivery for all editable in-game text.
 The owner excluded texture translation. The original ZIP SHA-256 is
 `759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8`.
 
@@ -16,26 +16,46 @@ The owner excluded texture translation. The original ZIP SHA-256 is
 
 | Fixed stage | Project binding and current evidence |
 | --- | --- |
-| scope | Passed for the adapter and Russian test. Locale selects `locales/ru.json`; MV's original system locale and graphics configuration remain unchanged. |
-| probe | See feasibility matrix below. The probe checks Cyrillic through existing rendering paths. |
-| source | `localize.py inventory` covers 168 dialogue strings, 37 scrolling strings and nine settings strings within the implemented adapter. Generated inventory SHA-256 `1dc6ef6fcf84ae36711c2b1dcc8ecb8eb346e7c795ab1b9055daa4b0a0ace4bd`. This includes four debug dialogue strings; 11 blank scrolling lines are preserved exactly. The full game-wide release inventory and special-scene decisions are not yet certified. |
+| scope | Passed for the Russian text localization. Locale selects `locales/ru.json`; MV's original system locale and graphics configuration remain unchanged. |
+| probe | See the pilot feasibility evidence below. The probe checks Cyrillic through existing rendering paths. |
+| source | `localize.py inventory` covers 168 dialogue strings, 37 scrolling strings and nine settings strings within the implemented adapter. Generated inventory SHA-256 `1dc6ef6fcf84ae36711c2b1dcc8ecb8eb346e7c795ab1b9055daa4b0a0ace4bd`. Includes four debug dialogue strings and 11 blank scrolling lines outside the nonempty denominator. Inspected all six maps, common events, active plugins, default system terms, art, and voice bindings. Common events drive the shop and other mechanics without additional display strings. Title commands, the medical bill, booth and shop signs, shop items, and game-over artwork use original textures. See [scene decisions](localization-cases.json). |
 | glossary | Passed locally against VN Revival's reviewed 41-ID standard source and Russian layer. Parsed source SHA-256 `948af1e6c8f5806d9ad831a16cc8716136aa3720e074b8be48054350b1e0ebbc`; Russian compact layer SHA-256 `6171560fb0275e1a92ef24bebfca7fe82acb9bc19ce687b794ea764e54c01499`. Harvey uses masculine agreement; the player and Doctor Farfenfarffer use neutral wording where the source gives no cue. |
-| translate-edit | Not started for the game-wide corpus. The test pack contains nine settings strings and two synthetic samples. |
-| editorial | Not run on a full translation. High-risk regression surfaces include numeric amounts and HUD, escape codes and control placement, neutral character address, ending transitions, credits, and frozen image text. |
-| resources | Original font binaries, textures and voices preserved. Comic Kids lacks Cyrillic; the Russian pack binds the game’s bundled M+ 1m face to U+0400–045F in `GameFont`. Final font fit and glyph coverage need review against a full corpus. Texture localization is out of scope by owner instruction. |
-| package | Passed for `dist/ru-6faf452f6f4ece32` via `localize.py build` and `verify`. All 485 archive game files verified, only three text files and the font stylesheet changed. Five archive-bound regression checks passed. RU pack SHA-256 `53e92a25784da5d6cbad8ef86c3730cdabb4c01617504d9662b1c0fa20479509`. |
-| runtime | See feasibility matrix. The player build uses a separate NW.js profile and save path. |
+| translate-edit | Complete for the scoped corpus. Translated 168 dialogue lines, 24 scrolling strings and nine settings strings. Kept 13 titles and contributor or track names with explicit reasons. Schema 2 requires all 214 nonempty IDs to be accounted for. |
+| editorial | Complete author semantic comparison of the source and target. The [review record](review/ru-c01.json) identifies corrected IDs and related text. Independent diff review remains pending. |
+| resources | Original font binaries, textures and voices preserved. Comic Kids lacks Cyrillic; the Russian pack binds the game’s bundled M+ 1m face to U+0400–045F and U+2026 in `GameFont`. Font rendering checks are recorded under Runtime evidence. Texture localization is out of scope by owner instruction. |
+| package | `localize.py build` and `verify` validate the pinned archive, complete coverage, exact protected values, and deployed bytes. See build receipt below. |
+| runtime | The player build uses a separate NW.js profile and save path. Runtime evidence below distinguishes actual rendering and dialogue advance from full route playthrough. |
 | screenshot-upload | Not run; outside scope. |
 | screenshot-review | Not run; no screenshots uploaded. |
-| delivery | Separate local test launcher; full Russian translation and mod publication are outside the test scope. |
+| delivery | Open `Launch BLOODMONEY Russian.command` for the local CrossOver build. |
 
-| Locale | Phase | Translated and edited / total | Glossary | Editorial | Fonts | Textures | Build | Runtime | Visual | Screenshot upload/review | Release | Next action |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `ru` | probe | Full translation not started; 11 pilot slots | passed locally | not-run | needs-review | unchanged by request | passed (pilot) | passed for the three isolated paths | not-run | not-run | not-run | Complete release inventory and locale decisions before full translation. |
+| Locale | Phase | Translated and edited / total | Glossary | Editorial | Fonts | Textures | Build | Runtime | Visual | Screenshot upload/review | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `ru` | delivery | 201/201 plus 13 preserved identities | verified | author review complete, independent diff pending | see below | source art by scope | see below | see below | not-run | not-run | local |
 
-## Feasibility matrix
+## Build and runtime evidence
 
-All rows use the pinned ZIP, Russian pack and verified CrossOver launch flags.
+Build `dist/ru-023ce5824b743540` contains the complete Russian pack, SHA-256
+`3e827ea5319d3e1f6ce90f52aa2263bd28e0616b958fe08f4242deafef5357bc`. The archive verifier checked all 485 original
+files against the expected output, including eight permitted changes. Seven
+regression tests passed. The bundled fonts cover every code point in the pack.
+
+The final CrossOver probe passed with RPG Maker MV 1.6.1, NW.js 0.100.0 and
+WebGL at 1280 × 720. It opened the actual options scene and the introduction,
+advanced between the first two Russian messages, and drew all 168 dialogue
+rows in their 166 message groups through the game renderer. No group exceeded
+the window width or added a page. The original scrolling event drew the
+Russian credits and advanced the scroll. The probe's eight localized files
+matched the player build byte for byte. Full branch playthrough and independent
+editorial review remain pending.
+
+Runtime receipt `dist/probe.Xm6IDHDo/probe-result.json`, SHA-256
+`81a8aa9066fceb4950ecb14f11683b8271e0dfcbd608484de11b946838658ae0`.
+Probe source SHA-256 `b96886bd07c703de38f36d9862b2f5366caa242abbe0794359ef12f380969ebf`.
+
+## Pilot feasibility evidence
+
+The earlier pilot used the pinned ZIP and verified CrossOver launch flags.
 The source M+ 1m file SHA-256 is `7f2096495dab49c7150cd0609f2f8d6b03ebf2fa7561ea34b3cca1e09eb0bae5`.
 The engine reports RPG Maker MV 1.6.1 and NW.js 0.100.0.
 Windows on native hardware has not been checked. Runtime receipt:

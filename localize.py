@@ -21,7 +21,7 @@ FONT_PROFILES = {
         b'\n\n@font-face {\n'
         b'    font-family: GameFont;\n'
         b'    src: url("mplus-1m-regular.ttf");\n'
-        b'    unicode-range: U+0400-045F;\n'
+        b'    unicode-range: U+0400-045F, U+2026;\n'
         b'}\n'
     )
 }
@@ -190,6 +190,27 @@ def apply_pack(assets, rows, replacements):
     return result
 
 
+def validate_pack(pack, locale, rows):
+    base_fields = {"schema", "locale", "archiveSha256", "fontProfile", "entries"}
+    require(isinstance(pack, dict) and type(pack.get("schema")) is int
+            and pack["schema"] in (1, 2) and pack.get("locale") == locale
+            and pack.get("archiveSha256") == ARCHIVE_SHA, "Locale pack metadata does not match this build")
+    expected_fields = base_fields | ({"keep"} if pack["schema"] == 2 else set())
+    require(set(pack) == expected_fields and isinstance(pack["entries"], dict), "Unexpected locale pack fields")
+    if pack["schema"] == 2:
+        keep = pack["keep"]
+        require(isinstance(keep, dict), "Preserved slots must be an object")
+        replacements = set(pack["entries"])
+        require(not replacements.intersection(keep), "A slot cannot be both translated and preserved")
+        covered = replacements.union(keep)
+        require(covered == set(rows), f"Locale coverage mismatch: missing={sorted(set(rows) - covered)}, extra={sorted(covered - set(rows))}")
+        for key, record in keep.items():
+            require(isinstance(record, dict) and set(record) == {"source", "reason"}
+                    and record["source"] == rows[key]["source"]
+                    and isinstance(record["reason"], str) and record["reason"].strip(),
+                    f"{key}: invalid preserved slot")
+
+
 def members(z):
     result = {}
     for info in z.infolist():
@@ -265,10 +286,7 @@ def main():
                 return
             data = (ROOT / "locales" / (args.locale + ".json")).read_bytes()
             pack = parse(data)
-            require(isinstance(pack, dict) and set(pack) == {"schema", "locale", "archiveSha256", "fontProfile", "entries"}
-                    and type(pack["schema"]) is int and pack["schema"] == 1
-                    and pack["locale"] == args.locale and pack["archiveSha256"] == ARCHIVE_SHA,
-                    "Locale pack metadata does not match this build")
+            validate_pack(pack, args.locale, rows)
             patches = apply_pack(assets, rows, pack["entries"])
             profile = pack["fontProfile"]
             require(profile is None or profile in FONT_PROFILES, "Unknown font profile")
@@ -277,7 +295,8 @@ def main():
             stamp = hashlib.sha256(data + b"\0" + Path(__file__).read_bytes()).hexdigest()[:16]
             folder = ROOT / "dist" / f"{args.locale}-{stamp}"
             count = (build if args.command == "build" else verify)(z, folder, patches)
-            print(f"{args.locale}: {len(pack['entries'])} test/translated slots, {len(patches)} changed files, {count} verified game files",
+            print(f"{args.locale}: {len(pack['entries'])} translated slots, {len(pack.get('keep', {}))} preserved slots, "
+                  f"{len(patches)} changed files, {count} verified game files",
                   file=sys.stderr)
             print(folder)
 

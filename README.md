@@ -2,10 +2,11 @@
 
 The builder targets SHROOMYCHRIST's Windows RPG Maker MV 1.0 release. It takes the
 original itch.io ZIP and an explicit UTF-8 locale pack. It creates a separate
-test installation. The installed English game and its saves stay in their
-original location. Game art, textures, font binaries, audio, and executable files are
-copied byte for byte. The Russian pack adds a font rule that uses the bundled
-M+ 1m face for Cyrillic and keeps Comic Kids for Latin text. The ZIP is required and is not part of this repository.
+installation with Russian dialogue, narration, three endings, settings, and credits.
+The Russian pack covers 201 translated slots and 13 credited names, titles or other
+identifiers that retain their source spelling. It uses the bundled M+ 1m face for
+Cyrillic and the ellipsis, with Comic Kids for the original Latin characters.
+The builder requires the original ZIP.
 
 Run from this directory with Python 3.9 or newer:
 
@@ -17,13 +18,12 @@ python3 localize.py build --archive "$BLOODMONEY_ARCHIVE" --locale ru
 python3 localize.py verify --archive "$BLOODMONEY_ARCHIVE" --locale ru
 ```
 
-On this Mac, open **Launch BLOODMONEY Russian Test.command** after building.
+On this Mac, open **Launch BLOODMONEY Russian.command** after building.
 It uses the existing BLOODMONEY CrossOver bottle and the same graphics settings
-as the English launcher. The test installation has its own NW.js profile and
+as the English launcher. The Russian installation has its own NW.js profile and
 game save directory. Allow time for the initial CrossOver start and game asset
-preload. To see the Cyrillic sample, choose **New Game**. **Settings**
-shows the Russian option labels and help. The credits contain one test heading.
-The menu artwork, remaining dialogue, voices, and credits remain in English.
+preload. The original textures include English text on the title screen, shop
+and signs. Voices use the original audio with Russian dialogue text.
 
 ## Locale packs
 
@@ -32,10 +32,10 @@ Dialogue and scrolling text use map, event, page (one-based), and command
 index (zero-based). Options use the runtime symbol and display field.
 Use the site locale code as the filename and the pack's `locale` value.
 Follow the schema in `locales/ru.json`. Set `fontProfile` to null for stock
-fonts, or to a supported profile after checking the locale in game. Each entry must carry the exact
-English source and the target text. Slots omitted from a test pack stay
-in English. A full release requires the separate editorial and coverage gates
-in the [handoff](HANDOFF.md).
+fonts, or to a supported profile after checking the locale in game. Each entry
+must carry the exact English source and the target text. Schema 2 accounts for
+every source slot in `entries` or in `keep` with the original text and a reason.
+Schema 1 is available for partial probes.
 
 The builder rejects an unsupported archive, unknown locale pack or ID,
 duplicates, stale source, and changed engine controls. It reopens each
@@ -56,8 +56,8 @@ The pinned source and layout checks apply only to this release.
 
 Run `tests/run-crossOver-probe.command` on this Mac. It checks the verified
 Russian build in a disposable copy with a separate NW.js profile and loads
-the runtime diagnostic after `main.js`. It drives the actual Options and New
-Game scene handlers, advances the opening dialogue, and runs the original
-scrolling-credit commands through the map renderer. It verifies that the
-Cyrillic font face loads and writes
-`probe-result.json` in that copy. The probe is not part of the player build.
+the runtime diagnostic after `main.js`. It drives the Options and New Game
+handlers, advances the first dialogue, sends each message group through the
+actual window renderer, and runs the scrolling credits through the game
+interpreter. The receipt records layout findings, font loading and progression.
+See the [handoff](HANDOFF.md) for coverage and limitations.
