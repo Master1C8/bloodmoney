@@ -52,9 +52,14 @@ No visual screenshot acceptance was performed.
 
 ## Site status
 
-Reviewed English and 30 locale layers exist in SiteForMods. Production rejected
-`glossary publish bloodmoney ru` because the canonical source rows were absent.
-The guarded source dry run proposed 41 additions, zero updates, zero removals;
-plan SHA-256 `7e6dfca5607fe08ba4b9b324ce139b6b2a356472f1c10bb1bd00ec80e857ea5d`.
-Source publication requires explicit authorization for the English canonical
-source. No glossary content or card visibility changed.
+On 2026-11-12 the owner authorized publication of the canonical English
+glossary and all 30 translations. The source plan added 41 entries and the
+production publisher verified the resulting source fingerprint
+`948af1e6c8f5806d9ad831a16cc8716136aa3720e074b8be48054350b1e0ebbc`.
+The verified backup digest is
+`c9928a87e5ca55003548de01e4da0cb86ddb6c2597387eee60a1c914dc8b3ed7`.
+
+All 30 translations returned `applied` with 41 entries each. A separate
+verification pass returned `current` for every locale, confirming the stored
+entry IDs, terms, and meanings against the reviewed translation file
+(SHA-256 `10ea6026124f670c3ed49953d24b5c747a30928fd54d632e7fa344935a9e87e3`).
