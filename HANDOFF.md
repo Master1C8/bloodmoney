@@ -472,7 +472,21 @@ the measured ink bounds and the MV baseline formula to test the larger
 heights. Runtime receipt `dist/probe.EcI3lJqE/probe-result.json`, SHA-256
 `6ffe2a71c9731412be16fecf210921472de63bafff6e0c161d591c8076b27c79`.
 Probe source SHA-256 `d63e03cc67ac87126204494999cdbb190dd944b8a8865d9eb20bcae5f18c8fa1`.
+
+The follow-up probe wrapped the five synthetic samples at the narrow
+message window's 552 px usable width. It measures each candidate as a
+shaped run and uses dictionary word boundaries for Thai. The original
+logical text and grouped numbers survived the breaks. Arabic, Persian,
+Hebrew, and Hindi fit on two lines each. Thai fit on three, with a break
+inside the passage that had no spaces. Each row's raster fit its assigned
+vertical bounds. The synthetic rows were drawn directly to the dialogue
+bitmap.
+Runtime receipt `dist/probe.kNq3HyMz/probe-result.json`, SHA-256
+`f807c6cad047dc5ba6b5145e7ed16b03480700f3a3cfe6805272b6604c6d25bb`.
+Probe source SHA-256 `dc236458865c515f64e526b64ed5c50b2ac81c41cc2d20739a2f1b62160fb539`.
+Wrapper SHA-256 `b8b128bbdda0dc40fdce6614f15f90b6235a5aad78a6d31af365b3eb7dc8b369`.
+
 The next gate is integration with the event interpreter and window layout,
-including line breaking, pagination, progression, inline styles, and
+including control-aware line breaking, pagination, progression, inline styles, and
 shaking text. Verify the order of mixed-direction spans and full-corpus
 metrics before accepting these locales.

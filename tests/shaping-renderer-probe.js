@@ -5,6 +5,7 @@
     const crypto = require("crypto");
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
+    const { wrapShapedLines, visibleLine } = require(path.join(www, "shaped-lines.js"));
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const samples = {
         ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
@@ -107,6 +108,44 @@
         }
     }
 
+    function checkWrappedDialogue(message, locale, sample, direction, family, lineHeight) {
+        const bitmap = message.contents;
+        const context = bitmap._context;
+        const savedDirection = context.direction;
+        const padding = 12;
+        const width = bitmap.width - padding * 2;
+        const thai = "ทดสอบการตัดคำภาษาไทยโดยไม่เว้นวรรค";
+        const text = locale === "th" ? thai.repeat(2) + " 25 000 ฿ (ABC)" : sample + " " + sample;
+        bitmap.fontFace = family;
+        bitmap.fontSize = message.standardFontSize();
+        context.direction = direction;
+        try {
+            const lines = wrapShapedLines(text, locale, width, part => bitmap.measureTextWidth(part));
+            const amount = locale === "fa" ? "۲۵٬۰۰۰" : "25 000";
+            const count = value => value.split(amount).length - 1;
+            if (lines.length < 2 || lines.join("") !== text ||
+                lines.reduce((total, line) => total + count(line), 0) !== count(text) ||
+                (locale === "th" && lines[0].length >= text.indexOf(" ")) ||
+                lines.length * lineHeight > bitmap.height) {
+                throw new Error("Shaped wrapping failed: " + JSON.stringify({ locale, lines, lineHeight, height: bitmap.height }));
+            }
+            const bounds = lines.map((line, index) => {
+                const y = index * lineHeight;
+                bitmap.clear();
+                bitmap.drawText(visibleLine(line), padding, y, width, lineHeight, direction === "rtl" ? "right" : "left");
+                const { bounds: box } = ink(bitmap);
+                if (box[0] <= 0 || box[2] >= bitmap.width - 1 ||
+                    box[1] <= y || box[3] >= y + lineHeight - 1) {
+                    throw new Error("Shaped line exceeds its bounds: " + JSON.stringify({ locale, index, box, y, lineHeight }));
+                }
+                return box;
+            });
+            return { lines, bounds, width, lineHeight, direction };
+        } finally {
+            context.direction = savedDirection;
+        }
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
@@ -137,6 +176,8 @@
             for (const [surface, window] of Object.entries(windows)) {
                 records[surface] = checkSurface(window, text, direction, face.family);
             }
+            records.wrappedDialogue = checkWrappedDialogue(
+                windows.dialogue, locale, text, direction, face.family, records.dialogue.lineHeight);
             result.samples[locale] = records;
         }
         result.status = "pass";
