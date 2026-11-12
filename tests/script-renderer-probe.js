@@ -5,7 +5,8 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const wrapModule = path.join(www, "cjk-lines.js");
-    const wrap = fs.existsSync(wrapModule) ? require(wrapModule).wrapCjkLine : null;
+    const wrapping = fs.existsSync(wrapModule) ? require(wrapModule) : null;
+    const wrap = wrapping?.wrapCjkLine;
     const samples = {
         latin: "«AV» Příliš žluťoučký; İ ı Ş ğ. 25 000 $",
         greek: "«Άλφα» ΐ ΰ • 25 000 $",
@@ -30,13 +31,20 @@
         zh: ["SC", samples.chineseWrap + "（Harvey 25 000）"],
         "zh-TW": ["TC", "這段文字沒有空格，專門用來檢查狹窄的對話框能否在正確的位置換行，並讓末尾的標點仍然清楚可見。（Harvey 25 000）"]
     };
+    const controlledSamples = {
+        ja: "「確認」色と文字の大きさを変えて、狭い欄で改行を確かめます。（Harvey 25 000）",
+        ko: "「시험」글자 색과 크기를 바꾸고 좁은 창에서 줄 바꿈을 확인합니다.（Harvey 25 000）",
+        zh: "「检查」颜色和字号会变，窄对话框仍须自然换行。（Harvey 25 000）",
+        "zh-TW": "「檢查」顏色和字級會變，窄對話框仍須自然換行。（Harvey 25 000）"
+    };
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const draws = new WeakMap();
     const drawText = Bitmap.prototype.drawText;
     Bitmap.prototype.drawText = function(text, x, y, ...args) {
         if (y >= 0 && y < this.height) {
             const entries = draws.get(this) || [];
-            entries.push({ text, x, y, width: this.measureTextWidth(String(text)) });
+            entries.push({ text, x, y, width: this.measureTextWidth(String(text)),
+                size: this.fontSize, color: this.textColor });
             draws.set(this, entries);
         }
         return drawText.call(this, text, x, y, ...args);
@@ -66,6 +74,85 @@
             bitmapWidth: bitmap.width,
             lines: new Set(runs.map(run => run.y)).size
         };
+    }
+    function finishMessage(message, id) {
+        for (let step = 0; message._textState; step++) {
+            if (step >= 2048) throw new Error("Dialogue stalled: " + id);
+            message.pause = false;
+            message._waitCount = 0;
+            message._showFast = true;
+            message.updateMessage();
+        }
+    }
+    function checkControlledDialogue(message, id, sample) {
+        const prefix = sample.slice(0, 8);
+        const text = "\\C[1]\\{" + prefix + "\\}\\.\\I[80]" + sample.slice(8) + "\\|";
+        message.terminateMessage();
+        $gameMessage.addText(text);
+        message.startMessage();
+        const state = message._textState;
+        const original = state.text;
+        const size = message.contents.fontSize;
+        const measure = (segment, fontSize) => {
+            message.contents.fontSize = fontSize;
+            return Array.from(segment).reduce((width, char) => width + message.textWidth(char), 0);
+        };
+        try {
+            state.text = wrapping.wrapCjkEscapedText(original, message.contentsWidth() - state.left, {
+                size,
+                resize: (fontSize, bigger) => bigger
+                    ? Math.min(fontSize + Number(Yanfly.Param.MSGFontSizeChange), Yanfly.Param.MSGFontChangeMax)
+                    : Math.max(fontSize - Number(Yanfly.Param.MSGFontSizeChange), Yanfly.Param.MSGFontChangeMin),
+                measure,
+                iconWidth: Window_Base._iconWidth + 4
+            });
+        } finally {
+            message.contents.fontSize = size;
+        }
+        if (state.text.replace(/\n/g, "") !== original.replace(/\n/g, "")) {
+            throw new Error("CJK wrap altered escaped text: " + id);
+        }
+        state.height = message.calcTextHeight(state, false);
+        message._wordWrap = false;
+        const bitmap = message.contents;
+        const waits = [];
+        const icons = [];
+        const colorControls = [];
+        const drawIcon = message.drawIcon;
+        const startWait = message.startWait;
+        const processEscape = message.processEscapeCharacter;
+        message.drawIcon = function(index, ...args) {
+            icons.push(index);
+            return drawIcon.call(this, index, ...args);
+        };
+        message.startWait = function(duration) {
+            waits.push(duration);
+            return startWait.call(this, duration);
+        };
+        message.processEscapeCharacter = function(code, escapeState) {
+            if (code === "C") colorControls.push(escapeState.text.slice(escapeState.index).match(/^\[\d+\]/)?.[0]);
+            return processEscape.call(this, code, escapeState);
+        };
+        try {
+            finishMessage(message, id + " with controls");
+        } finally {
+            delete message.drawIcon;
+            delete message.startWait;
+            delete message.processEscapeCharacter;
+        }
+        const layout = describe(bitmap, sample);
+        const runs = draws.get(bitmap) || [];
+        const sizes = [...new Set(runs.map(run => run.size))];
+        const color = message.textColor(1);
+        if (message.contents !== bitmap || !layout.logicalOrder || !layout.xAscending || layout.lines < 2 ||
+            layout.rightEdge > layout.bitmapWidth + 1 || !sizes.includes(size) ||
+            !sizes.some(value => value > size) || runs.some(run => run.color !== color) ||
+            colorControls.length !== 1 || colorControls[0] !== "[1]" ||
+            icons.length !== 1 || icons[0] !== 80 || !waits.includes(15) || !waits.includes(60)) {
+            throw new Error("CJK control layout failed: " +
+                JSON.stringify({ id, layout, sizes, color, colorControls, icons, waits }));
+        }
+        return { ...layout, sizes, color, colorControls, icons, waits };
     }
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title && SceneManager._sceneStarted && SceneManager._scene);
@@ -108,13 +195,7 @@
                 message._wordWrap = false;
                 message._textState.text = prepared(message, message.newLineX());
             }
-            for (let step = 0; message._textState; step++) {
-                if (step >= 2048) throw new Error("Dialogue stalled: " + id);
-                message.pause = false;
-                message._waitCount = 0;
-                message._showFast = true;
-                message.updateMessage();
-            }
+            finishMessage(message, id);
             const dialogue = describe(message.contents, sample);
             draws.delete(help.contents);
             help.setText(prepared(help, help.textPadding()));
@@ -132,11 +213,14 @@
                         throw new Error("CJK layout failed: " + id + " " + JSON.stringify(surface));
                     }
                 }
+                result.samples[id] = { dialogue, optionsHelp, credits,
+                    controlledDialogue: checkControlledDialogue(message, id, controlledSamples[id]) };
                 for (const face of document.fonts) {
                     if (face.family === "ProbeCJK") document.fonts.delete(face);
                 }
+            } else {
+                result.samples[id] = { dialogue, optionsHelp, credits };
             }
-            result.samples[id] = { dialogue, optionsHelp, credits };
         }
         message.pause = false;
         message._waitCount = 0;

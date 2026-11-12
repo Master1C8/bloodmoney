@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "de",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": null,
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Hey! Ich heiße Harvey Harvington. Willkommen an meinem Stand! Jedes Mal, wenn du mich anklickst, gebe ich dir einen Dollar.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Klingt nach einem guten Geschäft, oder?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Vorab noch ein kleiner Tipp: Ich sag immer, Klicks sind wie kleine Zaubersprüche. Je mehr du an sie glaubst, desto mehr bewirken sie für dich.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Klick einfach weiter und schau, was passiert!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Moment mal, warum fühl ich mich so ... IIIIIIIIIIIIIIIIIIIIIIIIIIIII!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Oh oh. (Warte ein paar Sekunden!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Komm schon, du schaffst das!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Jeder Klick ist ein Schritt auf dem Weg zu etwas Großem!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Weiter so, du bist gerade richtig in Fahrt!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Die Macht steckt in deinen Fingerspitzen!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Oh, hey, guck mal! Siehst du da oben die Schaltfläche für den Laden?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Wenn sie gelb aufleuchtet, gibt’s was Neues und Cooles zu kaufen. Schau doch mal rein, du Klick-Ass!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Haha, hör auf! Nee, war nur Spaß. Mach weiter!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Wow, du hast den Dreh echt raus!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hihi, das kitzelt!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Deine Klicks machen mir echt gute Laune!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Jeder Klick ist ein Schritt auf dem Weg zu etwas Großem!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Oh, hey! Du hast ... eine Nadel! Hehe, na ... na, mal sehen, wie das läuft!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Aua, okay, okay! Das ist nicht mehr bloß Kitzeln, aber du machst munter weiter!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Wow, das geht hier, äh ... echt über meine Schmerzgrenze hinaus!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Ich bewundere deinen ... Einsatz? Klar, nennen wir’s so! Aua ...\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Aah! D-Denk dran, ich bin auch noch da! Aber klick ruhig weiter, du machst das super ... glaub ich?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Au, das macht echt keinen Spaß mehr! Aber hey, du hast jetzt schon über tausend Mäuse. Darauf kannst du stolz sein!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Ich mein ja nur, vielleicht sollten wir Pause machen und was anderes ausprobieren. Wie wär’s ... keine Ahnung, mit einer Kissenschlacht? Irgendwas nicht so ... Spitzes?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "D-Du spielst hier, also hast du das Sagen! Mach weiter, wenn du glaubst, dass du das packst!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hehe ... Irgendwie ist das ... ist das so was wie Akupunktur! Eine richtig ... schmerzhafte Akupunktur.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Uff, langsam tut das riiichtig weh. K-Könntest du vielleicht etwas langsamer machen ...?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "... Deine Hände sind bestimmt schon ganz müde! W-Wollen wir nicht was anderes probieren? Etwas weniger ... Spitzes.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "W-Wie viel sollte deine Operation noch mal kosten? 25.000? ... Oh, w-wir haben’s fast geschafft!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Das ist ... Oh! Du hast einen Hammer gekauft? W-Was willst du damit machen?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Hör mal, mit der Nadel hatten wir unseren Spaß, aber lass es uns nicht übertreiben, okay?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Du willst doch nicht wirklich ... Ich meine, das würdest du nicht tun, oder?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Ghhk! Oh Gott! Das ... das hab ich nicht gemeint!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Du willst den doch nicht wirklich weiter benutzen, oder? Sag, dass du den nicht mehr benutzt!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Du willst ihn nur ... mal ausprobieren, mehr nicht? Stimmt’s?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Aaah! Hör auf! Das ist nicht mehr lustig!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Ah, jetzt reicht’s! Du machst mir Angst, okay?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Bitte ... ich flehe dich an, hör auf! Das ist kein Spiel mehr!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Jeder Schlag ... jeder einzelne fühlt sich so echt an! Was passiert mit mir?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "MEIN GOTT! Können wir ... können wir bitte wieder die Feder nehmen? Meinetwegen sogar die Nadel!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Nur ... nicht diesen Hammer! AAH!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(wimmert) Bitte, hör auf! Das tut wirklich weh!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Ich ... ich kann dir einen Bonus geben! Ja, wenn du mich nicht schlägst, verdopple ich dein Geld!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "AU! N-Nein? Das willst du nicht? Du willst mich einfach weiterschlagen?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Oh Gott, ich spür meine Brust nicht mehr ...\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Was ... was hast du da gerade gekauft? Eine Schere? Oh nein, nein, nein, nein!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Bitte, bitte sag mir, dass du die nicht gegen mich einsetzt! Das macht man nicht, du Klick-Ass!\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Du ... WAS ZUR HÖLLE?! Mein Auge! OH GOTT, MEIN AUGE!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Du bist ein Monster! Was zur Hölle stimmt nicht mit dir?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Wie konntest du nur? Wie kannst du so grausam sein? Du ... du hast mich entstellt!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Ich hab dir vertraut! Für dich ist das nur ein Spiel, ich weiß, aber ... aber für mich ist das kein Spiel. Das ist mein Leben!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ngh ... Du machst echt weiter, was?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "H-Hör zu, das ist längst kein harmloses Klicken mehr. Du tust mir richtig weh!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Gottverdammt, glaubst du, ich bin irgendein Spielzeug, mit dem du machen kannst, was du willst?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Ich hab ... ich hab auch ein Leben außerhalb von diesem Stand!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(wimmert) Bitte, hör einfach auf! Du tust mir so weh!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Ich ... ich kann dir einen Bonus geben! Ja, wenn du jetzt aufhörst, verdopple ich dein Geld!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Gott! Du willst wohl, dass ich auf dem guten Auge auch noch blind werde, was?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Hör mal, es ... es ist doch fast vorbei, oder? Du brauchtest doch nur 25.000 Dollar, stimmt’s?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Ein ... Streichholz? Was, willst du mich anzünden?! Schluss, ich hab genug!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Hör zu, tut mir leid, wenn ich ein bisschen ... übertrieben hab. Aber hier ist Schluss! Nicht weiter!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Du hast gewonnen, okay? Niemand klickt besser als du. Und jetzt bitte, ich flehe dich an ...\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Hör einfach auf, bevor es richtig schlimm wird!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Was hast du getan?! Oh Gott, das brennt! Meine Klamotten, sie stehen in Flammen!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Hilf mir! Zieh mir das aus! Zieh’s mir aus!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Warum?! Was hab ich dir denn getan?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Oh bitte, nicht mehr! Ich geb dir alles, tu das bloß nicht!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Ich hab Freunde, ich hab Familie! Denk doch an die Leute da draußen, denen ich was bedeute!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Ich ... ich kann dir einen Bonus geben! Ja, wenn du jetzt aufhörst, verdopple ich dein Geld!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Weißt du was, ich geb dir das ganze Geld im Stand. Hab einfach Erbarmen!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Nein? Du willst das Geld nicht? Was willst du von mir? Sag’s mir, ich tu’s!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Bitte hör einfach auf, ich hab eine Frau! Einen Sohn! Sie brauchen mich!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Warum hörst du nicht auf? Hör auf, bei allem, was heilig ist!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Es tut mir leid, okay? Was ich auch getan hab, es tut mir leid!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Mein Leben ist mehr wert als dieses Spiel. Bitte hab Erbarmen mit mir!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(erbärmliches Schluchzen)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Hör mal, es ... es ist doch fast vorbei, oder? Du brauchtest doch nur 25.000 Dollar, stimmt’s?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Ein Messer? Gottverdammt! Du bringst mich dafür noch um, oder?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Oh Gott, oh Gott, oh Gott ... Das hab ich alles nicht verdient ...!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Sieh mich an, ich flehe dich an, tu das nicht!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeA-\\.\\. Ahh- \\|SCHEISSE! \\|Du sadistisches Arschloch!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "... Na schön. Dann tu mir doch an, was dir in deinem kranken Scheißhirn einfällt! Ist mir inzwischen scheißegal!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "A ... ahh ... Bitte nicht mehr ...\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeBitte ... ich kann nicht ... ich halt das nicht aus ...\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeBring mich doch endlich um ... ich kann nicht ... ich ertrag das nicht mehr ...\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(jämmerliches Winseln)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeScheiße ...! Fick dich ...! (schluchzt)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeDu ... weißt du was? Ich glaub, ich weiß jetzt ganz genau, warum du das tust.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Du hast gemerkt: Je mehr Schmerzen du mir zufügst, desto mehr Geld bekommst du.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Geschieht mir recht. Ich wollte der Welt was Gutes tun. Jetzt wird der große Wohltäter vom eigenen Geschäft in Stücke gerissen.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Tja, keine gute Tat bleibt ungestraft.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Aber eins sag ich dir, du krankes Arschloch.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Du hast nie für deine „Operation“ gespart. Du hast auf eine Fahrkarte in die Hölle gespart.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Na, bist du jetzt stolz auf dich? Wärmt dieses Blutgeld dein kaltes, schwarzes Herz?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Sieh dich an. Was aus dir geworden ist. Ein Monster. Und wofür?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Du glaubst, mein Leben ist nichts wert, nur weil ich aus Strichen und Pastellfarben auf deinem Bildschirm bestehe. Aber du irrst dich.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Wenn hier jemand nichts ist, dann du. Du bist reine Verschwendung.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "D-Du bist bloß eine traurige, einsame Seele, die ihre Wut an jemandem auslässt, der sich nicht wehren kann.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Du traust dich bestimmt nicht, das in echt zu tun, was? Bei jemandem, der sich wehren könnte?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Zu viel Schiss, um rauszugehen und wirklich jemanden zu foltern, du feiges Stück Scheiße?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hehehe ... Ja, hab ich mir gedacht.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Weil du weißt, dass du dafür büßen würdest, wenn du dem gegenüberstündest, was es für richtig hielt, dich auf dieser Welt existieren zu lassen.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Bestimmt sitzt du ganz gemütlich auf deinem Stuhl und klickst munter mit deiner kleinen Maus ...\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Und du weißt ganz genau, dass du für das, was du mir antust, keine Konsequenzen zu befürchten hast.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hehehe, du bist erbärmlich. Klick einfach ... klick einfach weiter. Du hast ja nichts Besseres zu tun, oder?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Reingefallen."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Du glaubst, du hast hier wirklich das Sagen? Du glaubst, du kannst immer weiter an mir rumstochern und ich lass mir das einfach gefallen?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Du bist zu weit gegangen, du Klick-Ass. Jetzt bin ich dran."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Mal sehen, wie dir das gefällt, wenn der Spieß umgedreht wird."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Klick, als ginge es um dein scheiß Leben, du Drecksstück.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "SCHNITT! Den Teil überspringen wir!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeDu-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeICH HASSE DICH, VERDAMMT! DU KRANKES ARSCHLOCH!<br>DAS ZAHL ICH DIR HEIM!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeIch werde- \\|Ich werde-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Ich werde ... \\|was? Ich kann ja eh nichts machen, oder?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Für dich bin ich bloß ... bloß ein Haufen bunter Striche.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Eine jämmerliche kleine Zeichentrickfigur, die du foltern kannst, damit dir dein Scheißleben besser vorkommt.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Ich kann noch so viel Scheiße reden, aber ... \\|aber ...\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Aber du hast hier die Macht. Für dich bin ich nur ... nur ein Witz.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Mehr nicht.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Hey! Sieht aus, als hättest du das Geld für deine Operation zusammen."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Wieder zufriedene Kundschaft, na klar!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Nein ... das würdest du nicht tun ..."
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Bitte sag, dass du nicht ..."
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "... Du hast gewonnen, okay ...? Aber schieß nicht ... schieß nicht auf mich ..."
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "... Na gut! NA GUT! Hier! NIMM ES! NIMM ALLES!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Bitte, geh ... geh einfach weg und lass mich in Ruhe ..."
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Hast du noch nicht genug? Hast du mir noch nicht genug angetan?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Bitte ... einfach nur ... (schluchzt)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]„Ihr Zustand ist ziemlich ernst. Ich fürchte, die einzige Behandlungsmöglichkeit ist eine Operation. Das wird teuer: insgesamt 25.000 Dollar.“"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Dir wird ganz schwer ums Herz. Das wolltest du nicht hören. Wie sollst du in so kurzer Zeit so viel Geld auftreiben?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Um den Kopf freizubekommen, beschließt du, eine Runde mit dem Auto zu drehen. Unterwegs fällt dir etwas Seltsames auf."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Am Straßenrand steht ein kurioser kleiner Stand, den ein freundlich aussehender Mann betreibt."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Dir fällt auch auf, dass seine Stimme deiner sehr ähnlich klingt ... sie klingt sogar genau gleich."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Neugierig hältst du an und gehst zum Stand."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Harvey winkt dir vom Stand aus zum Abschied, während du ins Auto steigst und losfährst."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Wer hätte gedacht, dass du so viel Geld verdienst, wenn du einen Nachmittag lang auf einen barmherzigen Samariter klickst?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Da ist er, der Moment, auf den du die ganze Zeit hingearbeitet hast."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Zeit, dich operieren zu lassen und dieses Kapitel deines Lebens abzuschließen."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Und die ganze Zeit kannst du gar nicht anders, als stolz auf das zu sein, was du erreicht hast, ohne zu viel Blut an den Händen zu haben."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Und die ganze Zeit kannst du gar nicht anders, als stolz auf das zu sein, was du erreicht hast, ohne auch nur einen Tropfen Blut an den Händen zu haben."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{GUTES ENDE"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Du lässt Harveys verstümmelten Körper am Stand zurück. Das reicht, denkst du."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Die sinnlose Folter, die du Harvey zugefügt hast, lastet auf deinem Gewissen,<br>aber wenigstens bist du jetzt reich."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Da ist er, der Moment, auf den du die ganze Zeit hingearbeitet hast."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Du steigst ins Auto und fährst los. Es war ein langer Tag."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Die Operation verläuft ohne Komplikationen, und in ein paar Monaten bist du wieder in Bestform ..."
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Aber so einfach kann es nicht immer sein."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Wie sich herausstellt, kann man Verstümmelung und schwere Körperverletzung nicht ewig unter den Teppich kehren."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Ehe du dich versiehst, stehst du im Gerichtssaal Harvey Harvington höchstpersönlich gegenüber."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Du erkennst ihn kaum wieder, aber dieser furchteinflößende Blick, der dir bis in die Seele dringt, sagt mehr als jede Zeugenaussage."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Alle Beweise deuten auf dich, und es sieht ganz nach einer "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "köstlichen lebenslangen Freiheitsstrafe aus."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{NORMALES ENDE"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Der Schuss hallt nach. Harvey ist nicht mehr."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Du stehst da, die Taschen voll mit den Früchten deiner Arbeit."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Jetzt ist es Zeit für die Operation, für die du die ganze Zeit gespart hast!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]... Oder?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Wie sich herausstellt, hast du diese Operation nie wirklich gebraucht.<br>Schön wär’s schon gewesen, ja. Aber lebensrettend wär sie nicht gewesen oder so."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Nein, dich hat nur die Aussicht gelockt, ohne Mühe reich zu werden."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Du steigst mit den Geldbündeln deiner unrechtmäßig erlangten Beute in deinen Minivan und machst dich bereit, dem Sonnenuntergang entgegenzufahren."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Sieh zu, dass du weit weg bist, bevor die Bullen was merken."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{SCHLECHTES ENDE"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Hier endet die Debug-Version."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Bin schon gespannt, was aus Harvey wird ..."
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "... Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "- MITWIRKENDE AM SPIEL -"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "SPIEL: SHROOMYCHRIST"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "ENTWICKLUNG: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "GRAFIK: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "TEXT: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "ALLES, WAS UNTEN NICHT AUFGEFÜHRT IST: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "CASTING-LEITUNG: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "- MUSIK -"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPOSITION: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Samples aus:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Hauptthema]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "KOMPOSITION: keine Ahnung, vielleicht Kevin McLeod, hab’s vergessen"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "aber das Stück ist ja sowieso lizenzgebührenfrei"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "BEARBEITUNG: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Schlechtes Ende]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPOSITION: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Samples aus:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "- SPRECHBESETZUNG -"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{BETE AN"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Verlassen"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Schließt das Einstellungsmenü."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Allgemein"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Gesamtlautstärke"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Regelt die Gesamtlautstärke des Spiels."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Musiklautstärke"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Regelt die Lautstärke der Hintergrundmusik."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Tonlautstärke"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Regelt die Lautstärke der Soundeffekte und Stimmen."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "Nonverbal gasp retained as written."
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "Nonverbal scream spelled with the same Latin characters."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "reason": "Engine is also the German technical term and RPG Maker MV is the official product name."
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "reason": "Intro is also a conventional German abbreviation."
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "Approved character name and original performer credit."
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "reason": "Retain the full credited identity in its original form. The English title Doctor preserves the owner-approved gender neutrality."
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "reason": "Plugins is also a conventional German technical term."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

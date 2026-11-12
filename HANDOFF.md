@@ -186,7 +186,31 @@ Runtime receipt `dist/probe.VBdeUIt4/probe-result.json`, SHA-256
 `08eb2692401211142cb8a541e7f0ad9c28140bc1e3faa49855741700408ac9ca`.
 Probe source SHA-256 `0d8e7d0836eb0a47785ef1fb4f3ac104353fadf469f11a5577d3325dab6b3ad8`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=fr tests/run-crossOver-probe.command`.
-The next text locale is German (`de`).
+
+German (`de`) passed editorial review, packaging, and runtime checks. It
+accounts for 194 translations and 20 preserved strings. The approved glossary
+layer SHA-256 is
+`fb629a21bc0e1554bc99976fc6c57c67500a6c9690f5ef4630eb262e7544d6a8`.
+Harvey addresses the player as `Klick-Ass` at the stand, during his plea, and
+after the reversal to carry the recurring address without assigning gender.
+The full English Doctor credit preserves the original name and unspecified
+gender. Independent reviewer `german_diff_review` (`gpt-6.1-sol`, high,
+session `01a1cd47-70d5-7ff1-850f-953bb52ba1a9`) reviewed the
+[214-ID closure](review/de-c01.json) and passed the
+[33-ID correction delta](review/de-c02.json).
+
+Build `dist/de-fb4fb6a3ac503ec0`, pack SHA-256
+`0fc0d3ebb9e5a4e539c9b7c07a443df309b3107786f3059b7718fddb64fdae34`.
+All 485 files passed archive verification. The original Comic Kids face
+covers all 84 printable code points. CrossOver rendered 168 dialogue rows
+including nine shaking-text groups with no overflow or extra pages, advanced
+the introduction, and displayed settings, help, and scrolling credits. All
+seven changed files match the tested game. The probe covers message groups,
+and complete story playthroughs remain outside this check.
+Runtime receipt `dist/probe.6Dqraf2U/probe-result.json`, SHA-256
+`396e6d76da091b3a2a95fb41df0b9d62a3e9e5a3a4063fe1ae5b01437722698e`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=de tests/run-crossOver-probe.command`.
+The next text locale is Italian (`it`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -236,5 +260,17 @@ with the pinned fonts and OFL license staged in the directory specified by
 `dist/probe.XWPw5y6J/probe-result.json`, SHA-256 `a960c4b55bfff53e29e1919535d65de62d3cb74255d13f81b869408e2f42e1d1`.
 Probe SHA-256 `933440e26475ef8a2025d51fd8b93ef149f150664918774d489e2f447ef1ede1`.
 Wrapper SHA-256 `24392c93b984f2eef6bb94e39bb158e626611801ff985eb77497ff45fb5adb8c`.
-The fixture covers plain-text layout. Shipping integration still needs to
-handle engine control sequences, font-size changes, and all real corpus rows.
+The later control-aware fixture exercises the same four fonts in the game’s
+576 px dialogue bitmap. The layout retained grapheme order, dispatched color
+code 1, drew icon 80, changed from 28 px to 40 px and back, and retained the
+15- and 60-frame waits. Each sample occupied two or three lines and fit its
+first page. The unstyled dialogue, help, and credit fixtures also passed.
+Runtime receipt `dist/probe.tZQdd0nb/probe-result.json`, SHA-256
+`aa484b927826a487fb6dded8f2596ecce4cac0a12974a58c3a00486a419d87f1`.
+Probe source SHA-256 `07ed14a4d2f47e34c39329a09b14c5e38fc441abbc72e71fffb3969fb4390f7f`.
+Wrapper SHA-256 `6ab8fe96a40dd0c46f45ca27203e2dc26818748fbd0537ac97ae54925991c11d`.
+This probe inserts wrapping after the game converts escape codes. Player build
+integration still needs font binding, message and menu hooks, and verification
+of pagination, shake rendering, and all translated rows. A longer styled
+fixture crossed the page boundary at this width, so the single-page fixture
+does not establish style continuity across pages.
