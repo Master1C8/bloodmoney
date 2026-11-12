@@ -221,4 +221,58 @@ function installShapedCredits(WindowScroll, profileForText) {
     };
 }
 
-module.exports = { installShapedCredits, installShapedHelp, installShapedMessage, wrapWithWaits };
+function drawOptionLabel(window, index, profile, statusWidth, iconWidth) {
+    const raw = window.commandName(index);
+    const converted = window.convertEscapeCharacters(raw).replace(/\x1b[.|]/gu, "");
+    const match = /^\x1bI\[(\d+)\]([^\x1b\r\n\f]+)$/iu.exec(converted);
+    if (!match) throw new Error("Shaped option needs one leading icon");
+    const [, icon, text] = match;
+    const rect = window.itemRectForText(index);
+    const bitmap = window.contents;
+    window.resetFontSettings();
+    window.changePaintOpacity(window.isCommandEnabled(index));
+    const { fontFace, fontSize } = bitmap;
+    bitmap.fontFace = profile.fontFace;
+    const slot = rect.width - statusWidth;
+    const gap = iconWidth + 6;
+    const width = slot - gap - 4;
+    const height = window.lineHeight();
+    while (bitmap.fontSize > 16 && (window.textWidth(text) > width ||
+        requiredLineHeight(bitmap, text, { ...profile, lineHeight: 0 }) > height)) {
+        bitmap.fontSize--;
+    }
+    if (window.textWidth(text) > width ||
+        requiredLineHeight(bitmap, text, { ...profile, lineHeight: 0 }) > height) {
+        throw new Error("Shaped option label exceeds its row");
+    }
+    const rtl = profile.direction === "rtl";
+    window.drawIcon(Number(icon), rect.x + (rtl ? slot - iconWidth - 2 : 2), rect.y + 2);
+    const context = bitmap._context;
+    const savedDirection = context.direction;
+    try {
+        context.direction = profile.direction;
+        bitmap.drawText(text, rect.x + (rtl ? 2 : gap), rect.y, width, height, rtl ? "right" : "left");
+    } finally {
+        context.direction = savedDirection;
+        bitmap.fontFace = fontFace;
+        bitmap.fontSize = fontSize;
+    }
+}
+
+function installShapedOptionLabels(WindowOptions, WindowCategory, iconWidth, profileForText) {
+    const drawName = WindowOptions.prototype.drawOptionsName;
+    const drawCategory = WindowCategory.prototype.drawItem;
+    WindowOptions.prototype.drawOptionsName = function(index) {
+        const profile = profileForText(this.commandName(index));
+        if (!profile) return drawName.call(this, index);
+        drawOptionLabel(this, index, profile, this.statusWidth(), iconWidth);
+    };
+    WindowCategory.prototype.drawItem = function(index) {
+        const profile = profileForText(this.commandName(index));
+        if (!profile) return drawCategory.call(this, index);
+        drawOptionLabel(this, index, profile, 0, iconWidth);
+    };
+}
+
+module.exports = { installShapedCredits, installShapedHelp, installShapedMessage,
+    installShapedOptionLabels, wrapWithWaits };

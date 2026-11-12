@@ -792,6 +792,20 @@ Runtime receipt `dist/probe.8aCF4aO9/probe-result.json`, SHA-256
 Probe source SHA-256 `1f3c2b2155746cd4f96584bdd926b39908fec5e4d83d485a484716a36c4b766b`.
 Message adapter SHA-256 `a8fb202ec7273075a6e8424fbe22ff7703e7befeaff8547f4d82e38abf35b438`.
 
-The adapter is loaded only by the probe. Remaining integration work includes
-icon-bearing settings labels, visual order of mixed-direction spans, and
-full-corpus metrics.
+The settings-label fixture exercised the actual category, exit, and
+Master Volume rows in YEP Options Core. All five scripts dispatched
+the original icons 87, 16, and 80. The adapter placed the icon and shaped
+label in separate areas inside each row and reserved the native gauge
+region. The gauge drew with its normal font after the shaped label.
+The fixture selected the largest font size that fit each row from 16 px
+through the stock 28 px. The observed sizes were 20 px for Arabic and
+Persian, 28 px for Hebrew, 25 px for Hindi, and 23 px for Thai.
+The same run passed credits, options help, and dialogue fixtures.
+Runtime receipt `dist/probe.aEUwLSun/probe-result.json`, SHA-256
+`6f211d09769ee1be6a0e0dc9f749b8c37c2ef628e0fe8a8cece36580f0d632fa`.
+Probe source SHA-256 `ab27285bc4f457fbdcfbdef4d81cf4dfaa6a4b1e67bf9a6c3af213160b9c2a8e`.
+Message adapter SHA-256 `dcb5b38b99a221a18d4000a46a3c26714886b31c6e975f5545f790e578b7a389`.
+
+The adapter is loaded only by the probe. Remaining work includes verifying
+the visual order of mixed-direction spans, enabling the adapter in player
+builds, and testing each complete corpus.

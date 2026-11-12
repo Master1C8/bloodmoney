@@ -6,7 +6,8 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const { wrapShapedLines, visibleLine } = require(path.join(www, "shaped-lines.js"));
-    const { installShapedCredits, installShapedHelp, installShapedMessage } = require(path.join(www, "shaped-message.js"));
+    const { installShapedCredits, installShapedHelp, installShapedMessage,
+        installShapedOptionLabels } = require(path.join(www, "shaped-message.js"));
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const samples = {
         ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
@@ -460,6 +461,79 @@
             profile = null;
             entry.HelpDesc = originalHelp;
             Bitmap.prototype.drawText = drawText;
+        }
+        checkOptionsLabels(scene, fonts);
+    }
+
+    function checkOptionsLabels(scene, fonts) {
+        const { _categoryWindow: category, _optionsWindow: options } = scene;
+        const cases = [
+            ["category", category, category._list.findIndex(entry => entry.name.startsWith("\\i[87]")), 87],
+            ["exit", category, category.findSymbol("cancel"), 16],
+            ["volume", options, options.findSymbol("masterVolume"), 80]
+        ];
+        if (cases.some(([, , index]) => index < 0)) throw new Error("Missing settings label fixture");
+        const iconWidth = Window_Base._iconWidth;
+        let profile;
+        let target;
+        let painted;
+        let icon;
+        let gauge;
+        const drawText = Bitmap.prototype.drawText;
+        const drawIcon = Window_Base.prototype.drawIcon;
+        const drawGauge = options.drawOptionsGauge;
+        installShapedOptionLabels(Window_Options, category.constructor, iconWidth, text => profile?.raw === text ? profile : null);
+        Bitmap.prototype.drawText = function(text, x, y, width, height, align) {
+            if (target && this === target.contents && text === profile.label) {
+                painted = { text, x, y, width, height, align, direction: this._context.direction,
+                    fontFace: this.fontFace, fontSize: this.fontSize };
+            }
+            return drawText.call(this, text, x, y, width, height, align);
+        };
+        Window_Base.prototype.drawIcon = function(id, x, y) {
+            if (this === target) icon = { id, x, y };
+            return drawIcon.call(this, id, x, y);
+        };
+        options.drawOptionsGauge = function(index, rate, ...args) {
+            gauge = { index, rate, fontSize: this.contents.fontSize, fontFace: this.contents.fontFace };
+            return drawGauge.call(this, index, rate, ...args);
+        };
+        try {
+            for (const [locale, [script, direction, sample]] of Object.entries(samples)) {
+                const label = Array.from(new Intl.Segmenter(locale, { granularity: "grapheme" }).segment(sample))
+                    .slice(0, 10).map(part => part.segment).join("").trimEnd();
+                const rows = {};
+                for (const [name, window, index, id] of cases) {
+                    const record = window._list[index];
+                    const original = record.name;
+                    const rect = window.itemRectForText(index);
+                    const slotEnd = rect.x + rect.width - (name === "volume" ? options.statusWidth() : 0);
+                    profile = { locale, direction, label, fontFace: fonts.get(script).family, raw: "\\i[" + id + "]" + label };
+                    target = window;
+                    painted = icon = gauge = null;
+                    record.name = profile.raw;
+                    try {
+                        window.redrawItem(index);
+                    } finally {
+                        record.name = original;
+                    }
+                    const rtl = direction === "rtl";
+                    if (!painted || painted.direction !== direction || painted.fontFace !== profile.fontFace ||
+                        painted.align !== (rtl ? "right" : "left") || painted.y !== rect.y ||
+                        !icon || icon.id !== id || icon.x < rect.x || icon.x + iconWidth > slotEnd ||
+                        (rtl ? painted.x + painted.width > icon.x : icon.x + iconWidth > painted.x) ||
+                        (name === "volume" && (!gauge || gauge.index !== index ||
+                            gauge.fontSize !== options.standardFontSize() || gauge.fontFace !== options.standardFontFace()))) {
+                        throw new Error("Shaped settings label failed: " + JSON.stringify({ locale, name, painted, icon, gauge, rect }));
+                    }
+                    rows[name] = { painted, icon, gauge };
+                }
+                result.samples[locale].optionsLabels = rows;
+            }
+        } finally {
+            Bitmap.prototype.drawText = drawText;
+            Window_Base.prototype.drawIcon = drawIcon;
+            delete options.drawOptionsGauge;
         }
     }
 
