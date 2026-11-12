@@ -40,20 +40,18 @@ def check(engine, archive, workspace, crossover=None):
             def windows(path):
                 return "Z:" + str(path).replace("/", "\\")
 
-            def call(action, *args, error=None, folder=None):
+            def call(locale, *, error=None, folder=None):
                 folder = folder or game
+                status = Path(tmp) / "status.txt"
+                status.unlink(missing_ok=True)
+                command = [str(engine), "install", str(folder), locale, "--status", str(status)]
                 if crossover:
-                    status = Path(tmp) / "status.txt"
-                    status.unlink(missing_ok=True)
-                    result = subprocess.run([str(crossover), "--bottle", "BLOODMONEY",
-                                             "--cx-app", windows(engine), action, windows(folder),
-                                             *args, "--status", windows(status)],
-                                            capture_output=True, timeout=90)
-                    output = status.read_text() if status.exists() else result.stderr.decode(errors="replace")
-                else:
-                    result = subprocess.run([str(engine), action, str(folder), *args],
-                                            capture_output=True, text=True, timeout=20)
-                    output = result.stdout
+                    command = [str(crossover), "--bottle", "BLOODMONEY", "--cx-app",
+                               windows(engine), "install", windows(folder), locale,
+                               "--status", windows(status)]
+                result = subprocess.run(command, capture_output=True, timeout=90)
+                output = (status.read_text(encoding="utf-8") if status.exists()
+                          else result.stderr.decode(errors="replace"))
                 if error:
                     assert output.startswith("ERROR\n") and error in output, output
                 else:
@@ -71,40 +69,34 @@ def check(engine, archive, workspace, crossover=None):
                 for target, data in keep.items():
                     assert target.read_bytes() == data, target
 
-            if not crossover:
-                assert call("inspect", folder=game.parent).splitlines()[1] == "en"
-            else:
-                # Install calls exercise the Windows GUI helper's status-file protocol.
-                call("install", "en", folder=game.parent)
+            call("en", folder=game.parent)
             verify("en")
-            call("install", "ru")
+            call("ru")
             verify("ru")
             snapshot = {path: (game / path).stat().st_mtime_ns for path in originals if expected("ru", path)}
-            call("install", "ru")
+            call("ru")
             assert snapshot == {path: (game / path).stat().st_mtime_ns for path in snapshot}
 
             # Simulate interruption after the journal and the first atomic replacement.
             changed = next(path for path in originals if locales["ar"].get(path) and expected("ru", path))
             state.write_text(json.dumps({"Active": "ru", "Pending": "ar"}))
             (game / changed).write_bytes(payload.read(locales["ar"][changed]))
-            call("install", "ru")
+            call("ru")
             verify("ru")
             assert json.loads(state.read_text()) == {"Active": "ru", "Pending": ""}
 
             target = game / changed
             good = target.read_bytes()
             target.write_bytes(b"User modification")
-            call("install", "ar", error="Unexpected game file")
+            call("ar", error="Unexpected game file")
             assert target.read_bytes() == b"User modification"
             target.write_bytes(good)
             verify("ru")
 
             # Verify every target from a different active locale, then restore stock.
             order = ["ar", "ja", "es"] + sorted(locales.keys() - {"en", "ar", "ja", "es"})
-            if crossover:
-                order = order[:3]  # Native macOS covers the complete locale matrix.
             for locale in order + ["en"]:
-                call("install", locale)
+                call(locale)
                 verify(locale)
             print(f"Verified {len(order)} locale switches, restore, retry, recovery, and conflict protection")
 

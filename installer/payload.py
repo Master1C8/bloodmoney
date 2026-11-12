@@ -55,9 +55,6 @@ def generate(archive, build):
         out.writestr("manifest.json", json.dumps(manifest, sort_keys=True))
         for key, data in sorted(blobs.items()):
             out.writestr(key, data)
-    (build / "Languages.json").write_text(json.dumps([
-        {"runtimeCode": code, "nativeLanguageName": label} for code, label in languages.items()
-    ], ensure_ascii=False))
     for variable, values in (("runtimeCodes", languages), ("languages", languages.values())):
         declarations = ",\n    ".join("L" + json.dumps(value, ensure_ascii=False) for value in values)
         with (build / "languages.h").open("w" if variable == "runtimeCodes" else "a") as header:

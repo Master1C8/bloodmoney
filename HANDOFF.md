@@ -1101,30 +1101,25 @@ reference was unavailable at finalization.
 
 The Sonic installer source was the archived canonical checkout
 `/Volumes/KINGSTONMAC/old projects/The Murder of Sonic the Hedgehog Localization`
-at `d9213cfbc4b650f73be80e46c54a340f26fd941a`. BLOODMONEY! keeps its SwiftUI
-picker, phase controls and launch action on macOS and its Win32 sidebar,
-game-folder picker and background worker on Windows. The game icon comes from
-the pinned Windows archive. Steam discovery and Unity payload handling were
-replaced with itch.io release validation, CrossOver discovery/launch, and the
-existing RPG Maker MV packer. A common offline engine applies the selected
-language on both platforms, keeps an original-file backup by SHA-256, and uses a
-persistent journal to roll back interrupted changes. Both apps include all 30
-locales and can restore the original English files.
+at `d9213cfbc4b650f73be80e46c54a340f26fd941a`. BLOODMONEY! ships a Windows
+installer with the Sonic installer's Win32 sidebar, game-folder picker and
+background worker. It uses the game icon from the pinned itch.io archive and
+builds its payload with the RPG Maker MV packer. The offline engine keeps an
+original-file backup by SHA-256 and uses a persistent journal to roll back
+interrupted changes. The installer includes all 30 locales and can restore the
+original English files.
 
-Installer source is in `installer/`. `dist/installer/` holds both archives
-and their SHA-256 manifest. A rebuild needs the archive and pinned fonts already
-specified above. The verified build tool was Go 1.26.11 for darwin/arm64 from
+Installer source is in `installer/`. `dist/installer/` holds
+`BLOODMONEY-Windows.zip` and its SHA-256 manifest. A rebuild needs the archive
+and pinned fonts already specified above. The verified build tool was Go
+1.26.11 for darwin/arm64 from
 `https://go.dev/dl/`, SHA-256
 `e3a42e67a7a8acf450ebada2b074c7ca863000ca514907b7185b45e8f5cdff57`.
 
-The packaged macOS engine applied all 30 locales on an isolated fixture made
-from the pinned archive. The packaged Windows engine applied Arabic, Japanese
-and Spanish on a separate fixture under CrossOver. Both restored English and
-verified retry, interruption recovery, conflict rejection, and preservation of
-fixture saves and unrelated files. The universal macOS app passed signature
-verification and started from the delivered archive. Native Windows and an
-installer-launched game session were not run in this cycle. See
-`dist/installer/SHA256SUMS.txt` for archive hashes.
+The packaged Windows engine passed all 30 locale switches, English
+restoration, retry, interruption recovery and conflict protection under
+CrossOver on a disposable fixture from the pinned archive. Native Windows
+testing remains pending. See `dist/installer/SHA256SUMS.txt` for the archive hash.
 
 The cleanup removed 16,049 byte-identical copies of original game files from
 completed inactive probes and older unreferenced locale builds
