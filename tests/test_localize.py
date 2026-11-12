@@ -69,6 +69,18 @@ class LocalizeTests(unittest.TestCase):
             original + russian_binding.replace(b"U+2026;", b"U+0490-0491, U+2026;"),
         )
 
+    def test_hungarian_font_adds_the_ellipsis_to_the_extended_latin_range(self):
+        with ZipFile(self.archive_path) as archive:
+            hu, latin = {}, {}
+            localize.font_patches(archive, hu, "hu", "bundled-hungarian")
+            localize.font_patches(archive, latin, "tr", "bundled-latin-extended")
+        binding = b"unicode-range: U+0100-017F;"
+        self.assertIn(binding, latin[localize.FONT_CSS])
+        self.assertEqual(
+            hu[localize.FONT_CSS],
+            latin[localize.FONT_CSS].replace(binding, b"unicode-range: U+0100-017F, U+2026;"),
+        )
+
     def test_unknown_id_and_stale_source_fail_before_packaging(self):
         key = "Map002/1/1/9"
         changes = copy.deepcopy(self.pack)

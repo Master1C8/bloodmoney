@@ -19,28 +19,18 @@ ZIP_PREFIX = "Click Me/"
 PLUGIN_FILE = "www/js/plugins.js"
 FONT_CSS = "www/fonts/gamefont.css"
 FONT_PROFILES = {
-    "bundled-cyrillic": (
-        b'\n\n@font-face {\n'
-        b'    font-family: GameFont;\n'
-        b'    src: url("mplus-1m-regular.ttf");\n'
-        b'    unicode-range: U+0400-045F, U+2026;\n'
-        b'}\n'
-    ),
-    "bundled-ukrainian": (
-        b'\n\n@font-face {\n'
-        b'    font-family: GameFont;\n'
-        b'    src: url("mplus-1m-regular.ttf");\n'
-        b'    unicode-range: U+0400-045F, U+0490-0491, U+2026;\n'
-        b'}\n'
-    ),
-    "bundled-latin-extended": (
-        b'\n\n@font-face {\n'
-        b'    font-family: GameFont;\n'
-        b'    src: url("mplus-1m-regular.ttf");\n'
-        b'    unicode-range: U+0100-017F;\n'
-        b'}\n'
-    ),
+    "bundled-cyrillic": b"U+0400-045F, U+2026",
+    "bundled-ukrainian": b"U+0400-045F, U+0490-0491, U+2026",
+    "bundled-latin-extended": b"U+0100-017F",
+    "bundled-hungarian": b"U+0100-017F, U+2026",
 }
+BUNDLED_FONT_BINDING = (
+    b'\n\n@font-face {\n'
+    b'    font-family: GameFont;\n'
+    b'    src: url("mplus-1m-regular.ttf");\n'
+    b'    unicode-range: %s;\n'
+    b'}\n'
+)
 PLUGIN_HEADER = re.compile(r"\A(//[^\r\n]*[\r\n]+)*\s*var \$plugins\s*=\s*")
 MAP = re.compile(r"www/data/Map\d{3}\.json\Z")
 CONTROLS = re.compile(r"\\(?:Shake|[A-Za-z]+\[[^\]\r\n]*\]|[{}.!|><^$\\]|[A-Za-z]+)|<[^<>]+>|[\r\n]", re.I)
@@ -325,7 +315,7 @@ def font_patches(z, patches, locale, profile):
         return
     font_css = z.read(ZIP_PREFIX + FONT_CSS)
     if profile != "noto-cjk":
-        patches[FONT_CSS] = font_css + FONT_PROFILES[profile]
+        patches[FONT_CSS] = font_css + BUNDLED_FONT_BINDING % FONT_PROFILES[profile]
         return
 
     patches.update(cjk_resources(ROOT, locale, font_css))
