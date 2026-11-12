@@ -233,7 +233,29 @@ outside the probe.
 Runtime receipt `dist/probe.HV4gZLl0/probe-result.json`, SHA-256
 `ff3571bcf76762ebbc5334fdfaf891087a7068ef4395cbd155963116f116acb6`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=it tests/run-crossOver-probe.command`.
-The next text locale is Dutch (`nl`).
+
+Dutch (`nl`) passed editorial review, packaging, and runtime checks. It
+accounts for 194 translations and 20 preserved strings. The approved glossary
+layer SHA-256 is
+`0e65525a19530e42635afc4264b782cf969d6448f962bf24e5516d87dc7912d3`.
+Harvey’s recurring address uses `maatje` in the pitch, plea, and reversal.
+The credit uses the approved neutral Dutch title `Dokter Farfenfarffer` and
+retains Noel Thrappas. Independent reviewer `dutch_diff_review`
+(`gpt-6.1-sol`, high, session `01a1cd5b-6973-7482-916e-142b5888dd20`)
+reviewed the [214-ID closure](review/nl-c01.json) and passed the
+[six-ID correction delta](review/nl-c02.json).
+
+Build `dist/nl-087e86776a6f3eb6`, pack SHA-256
+`ef386137d4d2798a3656b142f683672f9087d665f05555e852560df1598f7db0`.
+All 485 files passed archive verification. Comic Kids covers all 77
+printable code points. CrossOver rendered 168 dialogue rows, including nine
+shaking-text groups, with no overflow or extra pages. The introduction
+advanced and the settings, help, and scrolling credits rendered. All seven
+changed files match the tested game.
+Runtime receipt `dist/probe.2ajlv1ao/probe-result.json`, SHA-256
+`464938e86f6828f4bea26523d4029d9bfec66dc16a830d1c8d3077fb52384763`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=nl tests/run-crossOver-probe.command`.
+The next text locale is Polish (`pl`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
