@@ -15,6 +15,7 @@
     const courtBoundary = joinedCourtText[0].trimEnd().split(/\s+/).pop() + " " + joinedCourtText[1].trimStart().split(/\s+/)[0];
     fs.writeFileSync(output, JSON.stringify({ status: "started" }) + "\n");
     const draws = new WeakMap();
+    const shakingDraws = new WeakMap();
     const original = Bitmap.prototype.drawText;
     Bitmap.prototype.drawText = function (text, x, y, maxWidth, ...rest) {
         const entries = draws.get(this) || [];
@@ -24,7 +25,6 @@
         }
         return original.call(this, text, x, y, maxWidth, ...rest);
     };
-
     const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
     async function wait(label, predicate, timeout = 45000) {
         const deadline = Date.now() + timeout;
@@ -52,7 +52,7 @@
     }
 
     function checkDialogueLayout(message) {
-        const layout = { groups: 0, rows: 0, additionalPages: [], overflow: [] };
+        const layout = { groups: 0, rows: 0, shakingGroups: 0, additionalPages: [], overflow: [] };
         const savedWidth = $gameSystem._messageWidth;
         try {
             for (let map = 1; map <= 6; map++) {
@@ -83,8 +83,11 @@
                             }
                             let bitmap = message.contents;
                             let pages = 1;
+                            let paintedShakingText = false;
                             function inspect() {
-                                const drawn = draws.get(bitmap) || [];
+                                const shaking = shakingDraws.get(bitmap) || [];
+                                paintedShakingText ||= shaking.some(row => row.y >= 0 && row.y < bitmap.height);
+                                const drawn = [...(draws.get(bitmap) || []), ...shaking];
                                 if (drawn.some((row) => row.y < bitmap.height && row.x + row.width > bitmap.width + 1)) {
                                     layout.overflow.push(id);
                                 }
@@ -102,6 +105,10 @@
                                 }
                             }
                             inspect();
+                            if (paintedShakingText) layout.shakingGroups++;
+                            if (lines.some(line => /\\Shake/i.test(line)) && !paintedShakingText) {
+                                throw new Error("Shaking text did not reach the message window: " + id);
+                            }
                             if (pages > 1) layout.additionalPages.push(id);
                             layout.groups++;
                             layout.rows += lines.length;
@@ -122,6 +129,23 @@
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene, 120000);
         console.info("[BLOODMONEY QA] Title scene ready");
+        // PluginManager installs the shaking hook asynchronously before the title.
+        const originalShake = Window_Message.prototype.createShakingCharacter;
+        Window_Message.prototype.createShakingCharacter = function (state, char, width, ...rest) {
+            const result = originalShake.call(this, state, char, width, ...rest);
+            const sprite = this._shakingSprites[this._shakingSprites.length - 1];
+            const painted = draws.get(sprite.bitmap)?.[0];
+            if (painted?.text === char) {
+                const entries = shakingDraws.get(this.contents) || [];
+                entries.push({
+                    x: sprite._xBase - this.standardPadding(),
+                    y: sprite._yBase - this.standardPadding(),
+                    width: painted.width
+                });
+                shakingDraws.set(this.contents, entries);
+            }
+            return result;
+        };
         result.renderer = Graphics.isWebGL() ? "WebGL" : "Canvas";
         result.viewport = [Graphics.width, Graphics.height];
         const faces = await document.fonts.load("28px GameFont", amountText);

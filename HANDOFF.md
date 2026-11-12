@@ -160,7 +160,45 @@ It does not play through every story route.
 Runtime receipt `dist/probe.52UtISph/probe-result.json`, SHA-256
 `73d696fa078d96944301e8f125f136e2e6168d8697ad6bbe3978a65d89ea1b18`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=pt-BR tests/run-crossOver-probe.command`.
-The next text locale is French (`fr`).
+
+French (`fr`) passed independent review, packaging, and runtime checks.
+It accounts for all 214 inventory IDs with 196 translations and 18 preserved
+strings. The approved French glossary layer SHA-256 is
+`ef3b97841f6024a1146979df02f1e9bb3822e74b03138437cddc9b8bb83d9afc`.
+The narrator uses `vous` and Harvey uses `tu`. The fake-out uses
+« C’était du bluff. » to retain the deception without gendered agreement.
+The original English Doctor credit preserves the full name and unspecified
+gender. Independent reviewer `french_diff_review` (`gpt-6.1-sol`, high,
+session `01a1cd3b-440c-7483-bf3a-0bb43dc09dbb`) reviewed the
+[214-ID closure](review/fr-c01.json) and passed the
+[46-ID correction delta](review/fr-c02.json).
+
+Build `dist/fr-ad73e8460b278fcb`, pack SHA-256
+`d206f563c29db7d9cfcb03a8df6e5be4aa56b17b4084bcca115bff44d424c35d`.
+The verifier checked all 485 files. The shipped Comic Kids font covers all
+95 used code points checked, including the nonbreaking spaces in the four
+amounts. The seven changed files match the tested game. CrossOver rendered
+168 dialogue rows, advanced the introduction and displayed settings, help,
+and scrolling credits. The probe detected no overflow or extra pages and
+measured the nominal sprite positions of all nine shaking-text groups.
+Full route playthrough remains outside the probe.
+Runtime receipt `dist/probe.VBdeUIt4/probe-result.json`, SHA-256
+`08eb2692401211142cb8a541e7f0ad9c28140bc1e3faa49855741700408ac9ca`.
+Probe source SHA-256 `0d8e7d0836eb0a47785ef1fb4f3ac104353fadf469f11a5577d3325dab6b3ad8`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=fr tests/run-crossOver-probe.command`.
+The next text locale is German (`de`).
+
+The expanded dialogue probe also passed against the four previously accepted
+builds. Each rendered 168 rows, including all nine shaking-text groups, with no
+overflow or extra pages. Their map and plugin files, font stylesheets, and
+packs matched the corresponding player builds.
+
+| Locale | Runtime receipt | SHA-256 |
+| --- | --- | --- |
+| `ru` | `dist/probe.pNjF7Y98/probe-result.json` | `de340423741be4f6a7d594b50b7b5af00ea04814d8c9fe49ef0baf51f5dd85c7` |
+| `es` | `dist/probe.ulxsPb5o/probe-result.json` | `698f583466c6dbdd95876fac8a5df74917fdf99d7839b1f11be6ea128c28703b` |
+| `es-419` | `dist/probe.kEkYuvQb/probe-result.json` | `db7411e1225342e9b7f59257af418a33cbc3534b8aab16b7331b9bd4f827a18a` |
+| `pt-BR` | `dist/probe.NrwIJHIe/probe-result.json` | `9cd25c25552d3d0965c41a03c78495875b414a17367ef29451c53b9fb4d520f3` |
 
 The initial script probe ran the actual RPG Maker MV 1.6.1 message, options help
 and scroll windows under NW.js 0.100.0 in CrossOver at 1280 × 720. Its source
