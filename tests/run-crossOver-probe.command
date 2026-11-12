@@ -51,7 +51,8 @@ if sys.argv[5] == "renderer-cjk":
 elif sys.argv[5] == "renderer-shaping":
     manifest = json.loads(Path("renderers/shaping-fonts.json").read_bytes())
     stage_fonts(manifest, (record for script in manifest["scripts"].values() for record in script.values()))
-    shutil.copy2("renderers/shaped-lines.js", probe / "www/shaped-lines.js")
+    for renderer in ("shaped-lines.js", "shaped-message.js"):
+        shutil.copy2("renderers/" + renderer, probe / "www" / renderer)
 PY
 printf 'Probe working folder: %s\n' "$probe"
 windows_game="Z:${probe//\//\\}"

@@ -534,7 +534,20 @@ Runtime receipt `dist/probe.kNq3HyMz/probe-result.json`, SHA-256
 Probe source SHA-256 `dc236458865c515f64e526b64ed5c50b2ac81c41cc2d20739a2f1b62160fb539`.
 Wrapper SHA-256 `b8b128bbdda0dc40fdce6614f15f90b6235a5aad78a6d31af365b3eb7dc8b369`.
 
-The next gate is integration with the event interpreter and window layout,
-including control-aware line breaking, pagination, progression, inline styles, and
-shaking text. Verify the order of mixed-direction spans and full-corpus
-metrics before accepting these locales.
+The event probe ran two synthetic messages per script through the stock
+RPG Maker interpreter. For all five scripts, the dialogue window drew a
+partial shaped run before completing it, honored 15- and 60-frame waits, and
+advanced to the next message through the normal input path. Canvas used
+right-to-left direction for Arabic, Persian, and Hebrew, and left-to-right
+direction for Hindi and Thai. The message window's normal text padding kept
+the ink inside both horizontal edges. The harness resets the startup message
+state before running the event sequence.
+Runtime receipt `dist/probe.RDZhNVWm/probe-result.json`, SHA-256
+`7ab055137c22c857222c3ef5fdfa8a70e7435cd6924ad0072c56774ac679d2ee`.
+Probe source SHA-256 `270580eb1ad9bb05575362e7917db2e803a7c895bf830c772364bba503359d0b`.
+Message adapter SHA-256 `b33e62ab019b68a8335edd62d7133bed06d000a808116f4198e2f917515b98a6`.
+
+The message adapter is loaded only by the probe. Remaining integration work
+includes inline styles, shaking, help, credits, and native pagination.
+Verify the visual order of mixed-direction spans and full-corpus metrics
+before accepting these locales.

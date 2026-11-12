@@ -6,6 +6,7 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const { wrapShapedLines, visibleLine } = require(path.join(www, "shaped-lines.js"));
+    const { installShapedMessage } = require(path.join(www, "shaped-message.js"));
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const samples = {
         ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
@@ -146,6 +147,77 @@
         }
     }
 
+    async function checkProgression(message, sample, family, profile) {
+        const interpreter = $gameMap._interpreter;
+        const startWait = message.startWait;
+        const standardFace = message.standardFontFace;
+        const drawText = Bitmap.prototype.drawText;
+        const waits = [];
+        let longest = 0;
+        let readingDirection;
+        const marker = "Next message.";
+        const command = (code, parameters = []) => ({ code, indent: 0, parameters });
+        // The base game's initial map can already have a partially typed message.
+        message.terminateMessage();
+        message._textState = null;
+        message.pause = false;
+        message._waitCount = 0;
+        interpreter.clear();
+        Input._currentState.ok = false;
+        message.standardFontFace = () => family;
+        message.startWait = function(duration) {
+            waits.push(duration);
+            return startWait.call(this, duration);
+        };
+        Bitmap.prototype.drawText = function(text, ...args) {
+            if (this === message.contents && typeof text === "string" && text.length > longest) {
+                longest = text.length;
+                readingDirection = this._context.direction;
+            }
+            return drawText.call(this, text, ...args);
+        };
+        try {
+            interpreter.setup([
+                command(101, ["", 0, 0, 2]),
+                command(401, [sample + "\\.\\|<br>" + sample]),
+                command(230, [1]),
+                command(101, ["", 0, 0, 2]),
+                command(401, [marker]),
+                command(0)
+            ], 0);
+            const prefix = await wait("shaped dialogue typewriter", () => {
+                const state = message._textState;
+                return state && state.text.startsWith(profile.prefix) &&
+                    state.index > 0 && state.index < state.text.length && {
+                    index: state.index, length: state.text.length, lineHeight: state.height
+                };
+            });
+            await wait("shaped dialogue pause", () => message.pause && !message._textState);
+            const image = ink(message.contents);
+            if (!waits.includes(15) || !waits.includes(60) || longest <= 1 ||
+                readingDirection !== profile.direction || prefix.lineHeight !== profile.lineHeight ||
+                image.bounds[3] < prefix.lineHeight || image.bounds[2] < image.bounds[0] ||
+                image.bounds[0] <= 0 || image.bounds[2] >= message.contents.width - 1) {
+                throw new Error("Shaped event check failed: " +
+                    JSON.stringify({ waits, prefix, image, longest, readingDirection }));
+            }
+            const event = { prefix, waits: [...waits], bounds: image.bounds, longest, readingDirection };
+            Input._currentState.ok = true;
+            await wait("next event message", () => $gameMessage.allText().includes(marker));
+            return { ...event, advanced: true };
+        } finally {
+            Input._currentState.ok = false;
+            message.terminateMessage();
+            message._textState = null;
+            message.pause = false;
+            message._waitCount = 0;
+            interpreter.clear();
+            message.standardFontFace = standardFace;
+            delete message.startWait;
+            Bitmap.prototype.drawText = drawText;
+        }
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
@@ -163,6 +235,9 @@
         scroll.startMessage();
         const windows = { dialogue: scene._messageWindow, help: new Window_Help(2), credits: scroll };
         const fonts = new Map();
+        let activeProfile;
+        installShapedMessage(Window_Message, text =>
+            activeProfile && text.startsWith(activeProfile.prefix) ? activeProfile : null);
         result.samples = {};
         for (const [locale, [script, direction, text]] of Object.entries(samples)) {
             if (!fonts.has(script)) {
@@ -179,6 +254,13 @@
             records.wrappedDialogue = checkWrappedDialogue(
                 windows.dialogue, locale, text, direction, face.family, records.dialogue.lineHeight);
             result.samples[locale] = records;
+        }
+        scroll.terminateMessage();
+        for (const [locale, [script, direction, text]] of Object.entries(samples)) {
+            const records = result.samples[locale];
+            activeProfile = { locale, direction, lineHeight: records.dialogue.lineHeight, prefix: text.slice(0, 2) };
+            records.eventProgression = await checkProgression(windows.dialogue, text, fonts.get(script).family, activeProfile);
+            activeProfile = null;
         }
         result.status = "pass";
     }
