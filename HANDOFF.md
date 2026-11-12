@@ -742,31 +742,41 @@ advanced and credits scrolled. Runtime receipt
 `a2ebd01ff7651f717f9cc15cc014afdc5b21ccc28a1b38bbc7d3693d9c86d0d0`.
 Run with `BLOODMONEY_PROBE_LOCALE=hi tests/run-crossOver-probe.command`.
 
-Thai (`th`) has a complete working draft in `dist/th-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`4241dc39af9626507730a7e0feb0ffe244b159b09462bd3fb5a408070739a253`.
-The approved glossary layer SHA-256 is
+Thai (`th`) passed editorial review, packaging, and runtime checks with
+201 translations and 13 preserved strings. The approved glossary layer
+SHA-256 is
 `a64abd26f121670c9b5d2b94d4c0d208e4c54ab0179138c606c8026a02e2e565`.
-The pinned Noto Sans Thai face covers all 120 used code points. The
-490-file draft passed CrossOver layout and direction checks for 168
-dialogue rows and nine settings strings. The intro advanced and credits
-scrolled. Runtime receipt `dist/th-author-probe/probe-result.json`,
-SHA-256 `f7e02aa9adcfc04ecc77c800fe5f07b62d4563c2a8d93a89a3569beff1e141ca`.
-Editorial review and checks of the reviewed pack are pending.
+Independent reviewer `thai_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce4a-ae37-7790-bd54-dc881808e588`) reviewed the
+[214-ID closure](review/th-c01.json) and passed the
+[70-ID correction delta](review/th-c02.json), including eight edits.
 
-Filipino (`fil`) has a complete working draft in
-`dist/fil-author-baseline.json` with 198 translations and 16 preserved
-strings, SHA-256
-`e5600bb97462918fe844da95be31c444912763f189bb5f1d3ac33098d4fba0a1`.
-The approved glossary layer SHA-256 is
+Build `dist/th-b1eb79b6ef85652b`, pack SHA-256
+`f7ed44f2ccd7b4c3e191154c8bd5ee124b214e85b64f4158a081737e0e971da3`.
+The verifier checked all 490 files. All 168 dialogue rows, nine shaking
+groups, and nine settings strings passed CrossOver layout and direction
+checks. The intro advanced and credits scrolled. Runtime receipt
+`dist/probe.AsQXwB9e/probe-result.json`, SHA-256
+`a9a02c442b00716f9b6c7099b06846ae2afea02b36355b61afbf54a554b82aeb`.
+Run with `BLOODMONEY_PROBE_LOCALE=th tests/run-crossOver-probe.command`.
+
+Filipino (`fil`) passed editorial review, packaging, and runtime checks
+with 198 translations and 16 preserved strings. The approved glossary
+layer SHA-256 is
 `ce9a05968a1c2b6a9a1f3b49409a912976ee0997fd4e68063b358c4c4196db0d`.
-The bundled font profile covers all 66 used code points. The 485-file
-draft passed reinsertion, exact protected-value comparison, and the
-CrossOver check of 168 dialogue rows, intro progression, settings, help,
-and scrolling credits. Runtime receipt
-`dist/fil-author-probe/probe-result.json`, SHA-256
-`0a4ca1ea069732938b610f50fa1ae078888c7119adca129342a5412ea8283071`.
-Editorial review and checks of the reviewed pack are pending.
+Independent reviewer `filipino_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce4b-949a-7502-88cc-eb9dbba42d2e`) reviewed the
+[214-ID closure](review/fil-c01.json) and passed the
+[152-ID correction delta](review/fil-c02.json), including 13 edits.
+
+Build `dist/fil-5d25e717967078cf`, pack SHA-256
+`3ec8024a1735ca2521099f9ade6dabbd7daf1dfc3c8325f246b055396008f07e`.
+The verifier checked all 485 files. All 168 dialogue rows and nine shaking
+groups passed CrossOver layout and direction checks. The intro advanced,
+settings and help displayed, and credits scrolled. Runtime receipt
+`dist/probe.WwDoJnMb/probe-result.json`, SHA-256
+`bff0d567e04c9a56118c240c41122b10c4f58570530cebd07d7f803ddf31dc09`.
+Run with `BLOODMONEY_PROBE_LOCALE=fil tests/run-crossOver-probe.command`.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -1050,3 +1060,39 @@ the wait on the preceding row. The complete five-locale synthetic probe also
 passed on the revised renderer. Runtime receipt
 `dist/probe.bJfXdZEY/probe-result.json`, SHA-256
 `a7d7f7993886af3a5d6301dcbb4e54ef419ef1c991175f45159d0a1557a1f687`.
+
+## Final catalog verification
+
+The 30 locale packs match the approved glossary catalog. They account for
+6,420 source text slots, with 5,957 translations and 463 preserved strings.
+For every locale, the installed build matched the pinned source archive and
+exact patch bytes. The final review receipt matched the pack and glossary
+hashes. All displayed code points were covered by their assigned fonts.
+The verified patch paths preserve the original texture and audio files.
+
+Each locale has a CrossOver receipt that matches the reviewed pack and
+installed patch files. All 168 dialogue rows and nine shaking groups
+per locale passed layout and drawing-order checks. The probes advanced the
+intro, opened settings and help, and scrolled credits. The five shaped
+locales also passed direction and fit checks for all nine settings strings.
+
+The following locales were rerun with the explicit drawing-order check.
+
+| Locale | Runtime receipt | SHA-256 |
+| --- | --- | --- |
+| `ru` | `dist/probe.WEJoKnMn/probe-result.json` | `7f4e1443160d3f55095f03c68000dc591c04ab84989590a49352c7a0135c4129` |
+| `es` | `dist/probe.a7owLZVB/probe-result.json` | `a26159d89c9c84e3784abe0f410e59562c613b2ac55714d518147311bc54fc1d` |
+| `es-419` | `dist/probe.O9cqWl0A/probe-result.json` | `d593a915842539e73feebe0edb3b725eace9d5838af0b7bae7d4a108b8e7267b` |
+| `pt-BR` | `dist/probe.FQyxvyiY/probe-result.json` | `3b1504c63301a068559b168c05437b899abe283d5959dcb609a485ed2654ce1a` |
+| `fr` | `dist/probe.qaBhVhe0/probe-result.json` | `16a63b05b979cd0fdfdf5bba0268d9c0cb53d920552fade124a3f70bada4788d` |
+| `de` | `dist/probe.WlRrFyLi/probe-result.json` | `ded0b03e040642062ae1964c2a103b7665358e31023b191fdce309845be6ecf9` |
+| `it` | `dist/probe.GGVm8j6J/probe-result.json` | `4b65afe71216a9a7ea3d63f8a0e3987bc2397bf3d26d7b6276bba8239c0234ce` |
+| `nl` | `dist/probe.jZBMdfcn/probe-result.json` | `3e5c8cd4948fef0ffa7eaa010f2a9ccf539bfda955cad3cf4a787e425c676b72` |
+| `pl` | `dist/probe.1G9QAzJU/probe-result.json` | `89736f8d25d496af0fb0bd502ee69b5054f0b2acf542c7862dbd85a5ee78791b` |
+| `cs` | `dist/probe.Tz6cGHyQ/probe-result.json` | `cf4ae3e11e6ada397944fee52d94fc054397b1b2b65264e86d6a26c665c40188` |
+| `tr` | `dist/probe.B5k5pVjU/probe-result.json` | `bf448767de925130678116ac5d43d6af5357a58061d645bebc0a4c213fced8de` |
+
+The 11 Python regression tests passed. Local builds remain available through
+the locale picker. Source-only archival is pending because the required
+`/Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md`
+reference was unavailable at finalization.

@@ -2,11 +2,9 @@
 
 The builder targets SHROOMYCHRIST's Windows RPG Maker MV 1.0 release. It takes the
 original itch.io ZIP and an explicit UTF-8 locale pack. It creates a separate
-installation with Russian dialogue, narration, three endings, settings, and credits.
-The Russian pack covers 201 translated slots and 13 credited names, titles or other
-identifiers that retain their source spelling. It uses the bundled M+ 1m face for
-Cyrillic and the ellipsis, with Comic Kids for the original Latin characters.
-The builder requires the original ZIP.
+installation for each of the 30 VN Revival locales, with localized dialogue,
+narration, three endings, settings, and credits. Each pack accounts for 214
+source text slots. The builder requires the original ZIP.
 
 Run from this directory with Python 3.9 or newer:
 
@@ -18,14 +16,12 @@ python3 localize.py build --archive "$BLOODMONEY_ARCHIVE" --locale ru
 python3 localize.py verify --archive "$BLOODMONEY_ARCHIVE" --locale ru
 ```
 
-On this Mac, open **Launch BLOODMONEY Russian.command** after building.
-Use **Launch BLOODMONEY Localized.command** to choose another built locale.
+On this Mac, open **Launch BLOODMONEY Localized.command** and choose a locale.
 From Terminal, pass a locale code as the first argument to select it directly.
-It uses the existing BLOODMONEY CrossOver bottle and the same graphics settings
-as the English launcher. The Russian installation has its own NW.js profile and
-game save directory. Allow time for the initial CrossOver start and game asset
-preload. The original textures include English text on the title screen, shop
-and signs. Voices use the original audio with Russian dialogue text.
+**Launch BLOODMONEY Russian.command** selects Russian. Each installation has
+its own NW.js profile and save directory in the existing BLOODMONEY CrossOver
+bottle. The title screen, shop, and signs use the original English textures.
+Voices use the original audio with localized dialogue text.
 
 ## Locale packs
 
@@ -46,6 +42,10 @@ gives the pinned URLs and SHA-256 hashes. The builder verifies both files,
 packages the renderer, and loads the shaped face alongside the original
 game font.
 
+Japanese, Korean, Simplified Chinese, and Traditional Chinese use the
+`noto-cjk` profile. Stage the matching font and OFL license from the
+[CJK font manifest](renderers/cjk-fonts.json) before rebuilding.
+
 The builder rejects an unsupported archive, unknown locale pack or ID,
 duplicates, stale source, and changed engine controls. It reopens each
 serialized patch, compares each target, and checks every protected value
@@ -63,8 +63,9 @@ The pinned source and layout checks apply only to this release.
 
 ## Runtime probe
 
-Run `tests/run-crossOver-probe.command` on this Mac. It checks the verified
-Russian build in a disposable copy with a separate NW.js profile and loads
+Run `BLOODMONEY_PROBE_LOCALE=ru tests/run-crossOver-probe.command` on this Mac.
+Replace `ru` with the desired locale code. It checks the verified
+build in a disposable copy with a separate NW.js profile and loads
 the runtime diagnostic after `main.js`. It drives the Options and New Game
 handlers, advances the first dialogue, sends each message group through the
 actual window renderer, and runs the scrolling credits through the game

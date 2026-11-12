@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "th",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-shaped",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "สวัสดี! ผมชื่อฮาร์วีย์ ฮาร์วิงตัน ยินดีต้อนรับสู่แผงของผม! คลิกผมทีหนึ่ง ผมให้หนึ่งดอลลาร์\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "ข้อเสนอน่าสนใจใช่ไหมล่ะ?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "ก่อนเริ่มขอแนะนำนิดหนึ่ง ผมบอกเสมอว่าทุกคลิกเหมือนคาถาเล็ก ๆ ยิ่งคุณเชื่อ คาถาก็ยิ่งช่วยคุณได้มาก\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "คลิกต่อไปแล้วดูว่าจะเกิดอะไรขึ้น!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "เดี๋ยวก่อน ทำไมผมรู้สึก… อ๊าาาาาาาาาาาาาาาาา!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "โอ๊ะโอ (รอสักสองสามวินาทีนะ!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "เอ้า คุณทำได้!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "ทุกคลิกพาคุณเข้าใกล้ความยิ่งใหญ่อีกก้าว!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "ต่อเลย กำลังไปได้สวย!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "พลังอยู่ที่ปลายนิ้วคุณ!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "โอ้ ดูสิ! เห็นปุ่มร้านค้าข้างบนนั่นไหม?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "พอปุ่มเรืองแสงสีเหลือง แปลว่ามีของใหม่เจ๋ง ๆ ให้ซื้อ ไปดูสิ เพื่อน!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "ฮ่า ๆ พอแล้ว! ล้อเล่นน่า คลิกต่อเลย!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "ว้าว เริ่มจับทางได้แล้วนี่!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "ฮิฮิ จั๊กจี้นะ!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "คลิกแบบนี้ทำให้วันนี้ของผมดีขึ้นเยอะเลย!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "ทุกคลิกพาคุณเข้าใกล้ความยิ่งใหญ่อีกก้าว!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "โอ้ ดูสิ คุณได้… เข็ม! ฮิฮิ ล-ลองดูกันว่าจะเป็นยังไง!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "โอ๊ย โอเค ๆ! ไม่ค่อยจั๊กจี้แล้วนะ แต่คุณยังคลิกไม่ยั้งเลย!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "ว้าว คุณ เอ่อ… ทำผมเจ็บจนเกินขีดที่ผมทนไหวแล้วนะ!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "ผมชื่นชม… ความทุ่มเทของคุณมั้ง? เออ เรียกแบบนั้นก็ได้! โอ๊ย…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "อั่ก! จ-จำไว้ด้วยว่าผมก็อยู่ในนี้! แต่คลิกต่อเถอะ ทำได้ดีมาก… ละมั้ง?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "โอ๊ย เริ่มไม่สนุกแล้วนะ! แต่เอาเถอะ ตอนนี้คุณได้เงินเกินพันดอลลาร์แล้ว น่าภูมิใจนะ!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "คือผมแค่คิดว่า เราพักแล้วลองอย่างอื่นกันดีไหม? แบบ… ไม่รู้สิ เอาหมอนตีกันหรืออะไรที่ไม่ค่อย… แหลม?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "ผ-ผมว่าคุณเป็นคนเล่น คุณก็ตัดสินใจเอง! ถ้าคิดว่ารับไหวก็คลิกต่อเลย!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "ฮิฮิ… มองอีกแบบ นี่… นี่ก็เหมือนฝังเข็มนะ! ฝังเข็มที่… เจ็บมาก ๆ\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "อึ่ก ตอนนี้เจ็บมากขึ้นจริง ๆ แล้ว ถ-ถ้าคลิกช้าลงหน่อยได้ไหม…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…มือคุณคงเมื่อยมากแล้ว! ล-ลองอย่างอื่นกันไหม? อะไรที่ไม่ค่อย… แหลม\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "บ-บอกว่าค่าผ่าตัดเท่าไรนะ? 25,000 เหรอ? …โอ้ อ-อีกนิดเดียว!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "นั่นมัน… โอ้! คุณซื้อค้อนเหรอ? จ-จะเอาไปทำอะไร?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "ฟังนะ เราสนุกกับเข็มกันพอแล้ว แต่อย่าเล่นแรงเกินไปเลย ตกลงไหม?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "คุณคงไม่ได้คิดจะ… คือ คุณจะไม่ทำจริง ๆ ใช่ไหม?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "อึ่ก! พระเจ้า! นั่น… นั่นไม่ใช่ที่ผมหมายถึง!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "คุณคงไม่ได้จะใช้ค้อนต่อจริง ๆ ใช่ไหม? บอกผมทีว่าจะไม่ใช้มันอีก!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "คุณแค่… ลองใช้ดูเฉย ๆ ใช่ไหม? ใช่ไหม?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "อ๊าก! หยุดนะ! มันไม่ตลกแล้ว!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "อา พอแล้ว! คุณทำให้ผมกลัวจริง ๆ นะ โอเคไหม?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "ได้โปรด… ผมขอร้อง หยุดเถอะ! มันไม่ใช่เกมแล้ว!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "โดนตีทีไร… ผมรู้สึกได้จริง ๆ ทุกที! เกิดอะไรขึ้นกับผม?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "พระเจ้า! ก-กลับไปใช้ขนนกได้ไหม ขอร้องล่ะ? เข็มยังได้เลย!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "ขอแค่… ไม่ใช้ค้อนนี่! อ๊าก!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(ครางเบา ๆ) ได้โปรด หยุดเถอะ! ผมเจ็บจริง ๆ!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "ผมจะ… ผมให้โบนัสได้นะ! ใช่ ถ้าคุณไม่ตีผม ผมจะให้เงินเพิ่มเป็นสองเท่า!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "อั่ก! ม-ไม่เหรอ? ไม่เอาเหรอ? อยากตีผมต่ออย่างเดียวเลยเหรอ?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "พระเจ้า ผมไม่รู้สึกที่หน้าอกแล้ว…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "คุณ… คุณเพิ่งซื้ออะไร? กรรไกรเหรอ? โอ้ ไม่ ไม่ ไม่ ไม่!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "ได้โปรด ขอร้องล่ะ บอกทีว่าจะไม่ใช้กรรไกรกับผม! ทำแบบนั้นไม่ได้นะ เพื่อน!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "อึ่ก!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "คุณ… อะไรวะเนี่ย?! ตาผม! พระเจ้า ตาผม!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "คุณมันปีศาจ! เป็นบ้าอะไรของคุณวะ?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "ทำได้ยังไง? ทำไมถึงใจร้ายขนาดนี้? ค-คุณทำให้ผมเสียโฉมแล้ว!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "ผมไว้ใจคุณ! ผมรู้ว่าสำหรับคุณนี่เป็นแค่เกม แต-แต่สำหรับผมมันไม่ใช่เกม นี่คือชีวิตผม!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "อึ่ก… คุณจะทำต่อจริง ๆ ใช่ไหม?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "ฟ-ฟังนะ นี่ไม่ใช่การคลิกเล่น ๆ แล้ว คุณทำผมเจ็บหนักเลย!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "บ้าชะมัด คิดว่าผมเป็นแค่ของเล่นที่จะทำอะไรก็ได้หรือไง?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "ผมมี… ผมมีชีวิตนอกแผงนี้ด้วยนะ!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(ครางเบา ๆ) ขอร้องล่ะ หยุดเถอะ! คุณทำให้ผมเจ็บเหลือเกิน!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "ผมจะ… ผมให้โบนัสได้นะ! ใช่ ถ้าคุณหยุดตอนนี้ ผมจะให้เงินเพิ่มเป็นสองเท่า!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "พระเจ้า! พยายามจะทำให้ตาข้างที่ยังดีของผมบอดด้วยใช่ไหม?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "ฟังนะ ม-มันใกล้จบแล้วใช่ไหม? คุณต้องการแค่ 25,000 ดอลลาร์เอง ไม่ใช่เหรอ?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "ไม้… ขีดเหรอ? อะไรนะ จะเผาผมหรือไง?! พอแล้ว ผมทนไม่ไหวแล้ว!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "ฟังนะ ขอโทษถ้าผมทำเป็น… เรื่องใหญ่ไปหน่อย แต่แบบนี้ผมรับไม่ไหวแล้ว! พอเถอะ!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "คุณชนะแล้ว ตกลงไหม? ไม่มีใครคลิกเก่งกว่าคุณแล้ว ตอนนี้ได้โปรด ผมขอร้อง…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "หยุดเถอะ ก่อนเรื่องจะเลวร้ายจริง ๆ!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "คุณทำอะไรลงไป?! พระเจ้า แสบไปหมด! เสื้อผ้าผม ไฟไหม้เสื้อผ้าผม!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "ช่วยผมด้วย! เอาออกไป! เอาออกจากตัวผมที!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "ทำไม?! ผมไปทำอะไรให้คุณกันแน่?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "โอ้ ได้โปรด พอเถอะ! ผมให้อะไรก็ได้ แค่อย่าทำแบบนี้!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "ผมมีเพื่อน มีครอบครัว! นึกถึงคนข้างนอกที่เป็นห่วงผมบ้างสิ!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "ผมจะ… ผมให้โบนัสได้นะ! ใช่ ถ้าคุณหยุดตอนนี้ ผมจะให้เงินเพิ่มเป็นสองเท่า!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "เอางี้ ผมให้เงินทั้งหมดที่แผงเลย ขอแค่เมตตาผมบ้าง!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "ไม่เหรอ? ไม่อยากได้เงินนี่เหรอ? อยากได้อะไรจากผม? บอกมาแล้วผมจะทำ!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "ได้โปรดหยุดเถอะ ผมมีเมีย! มีลูกชาย! พวกเขาต้องการผม!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "ทำไมไม่ยอมหยุด? เห็นแก่สิ่งศักดิ์สิทธิ์ทั้งหลาย หยุดเถอะ!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "ผมขอโทษ โอเคไหม? ไม่ว่าผมจะทำอะไรลงไป ผมขอโทษ!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "ชีวิตผมมีค่ากว่าเกมนี้ ได้โปรด เมตตาผมเถอะ!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(สะอื้นอย่างน่าเวทนา)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "ฟังนะ ม-มันใกล้จบแล้วใช่ไหม? คุณต้องการแค่ 25,000 ดอลลาร์เอง ไม่ใช่เหรอ?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "มีดเหรอ? บ้าชะมัด! คุณจะฆ่าผมเพราะเรื่องนี้จริง ๆ ใช่ไหม?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "พระเจ้า พระเจ้า พระเจ้า… ผมไม่สมควรต้องเจออะไรแบบนี้เลย…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "มองผมสิ ขอร้องล่ะ อย่าทำแบบนี้เลย!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shakeอ๊า-\\.\\. อ๊าก- \\|เหี้ยเอ๊ย! \\|ไอ้สารเลว โรคจิตชอบทรมานคนอื่น!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…เออ เอาเลย จะทำเหี้ยอะไรกับกูก็ทำ กูไม่สนแล้ว!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "อ… อ๊า… พอเถอะ…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shakeขอร้อง… กูไม่ไหว… กูทนไม่ไหวแล้ว…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shakeฆ่ากูซะที… กูไม่ไหว… กูทนไม่ได้แล้ว…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(ครางอย่างน่าเวทนา)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shakeเหี้ยเอ๊ย…! มึงมันเหี้ย…! (สะอื้น)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shakeมึง… รู้ไหม? กูว่ากูรู้แล้วว่าทำไมมึงถึงทำแบบนี้\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "มึงรู้แล้วว่ายิ่งทำให้กูเจ็บมากเท่าไร มึงก็ยิ่งได้เงินมากเท่านั้น\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "สมควรแล้วที่กูเจอแบบนี้ อุตส่าห์ลองทำดีให้โลก กูก็แค่คนใจบุญที่กำลังถูกกิจการตัวเองฉีกเป็นชิ้น ๆ\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "สงสัยทำดีทีไรก็ต้องโดนลงโทษทุกทีสินะ\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "แต่กูจะบอกอะไรให้ ไอ้เหี้ยโรคจิต\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "เงินที่มึงเก็บไว้น่ะ ไม่ใช่ค่าผ่าตัดหรอก มันคือค่าตั๋วลงนรกต่างหาก\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "ตอนนี้พอใจในตัวเองหรือยัง? เงินเปื้อนเลือดนี่ทำให้หัวใจที่เย็นชาและดำมืดของมึงอุ่นขึ้นไหม?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "ดูตัวเองสิ กลายเป็นปีศาจไปแล้ว เพื่ออะไรล่ะ?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "มึงคิดว่าชีวิตกูไม่มีค่า แค่เพราะกูเป็นเส้นกับสีพาสเทลที่วาดอยู่บนจอมึง แต่คิดผิดแล้ว\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "มึงต่างหากที่ไม่มีค่า ชีวิตมึงต่างหากที่สูญเปล่า\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "ม-มึงก็แค่คนเหงาที่น่าสมเพช เอาความโกรธมาลงกับคนที่สู้กลับไม่ได้\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "กูพนันได้เลยว่ามึงไม่กล้าทำแบบนี้จริง ๆ หรอก ใช่ไหม? กับคนที่สู้กลับได้น่ะ?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "ป๊อดเกินกว่าจะออกไปทรมานคนจริง ๆ ล่ะสิ?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "ฮิฮิฮิ… เออ กูว่าแล้ว\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "เพราะมึงรู้ว่าพอต้องเผชิญหน้ากับอะไรก็ตามที่เห็นควรให้มึงมีตัวตนอยู่บนโลกนี้ มึงจะต้องชดใช้หนักแค่ไหน\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "กูพนันได้เลยว่ามึงนั่งสบายอยู่บนเก้าอี้ คลิกเมาส์ตัวจิ๋วของมึงไปเรื่อย ๆ…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "ทั้งที่รู้เต็มอกว่าจะไม่ต้องรับผลอะไรจากสิ่งที่ทำกับกู\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "ฮิฮิฮิ มึงมันน่าสมเพช ก็… ก็คลิกต่อไปสิ ไม่มีอะไรดีกว่านี้ให้ทำแล้วใช่ไหม?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "หลงกลแล้วสิ"
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "คิดว่ามึงคุมเกมจริง ๆ เหรอ? คิดว่าจะแทงจะจิ้มกูต่อไปแบบนี้ แล้วกูจะยอมทนเฉย ๆ เหรอ?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "มึงทำเกินไปแล้ว เพื่อน ทีนี้ตากูบ้าง"
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "มาดูกันว่าพอสลับบทกันแล้วมึงจะชอบแค่ไหน"
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "คลิกให้สุดตีนเหมือนชีวิตมึงขึ้นอยู่กับทุกคลิกสิ ไอ้สารเลว\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "คัต! เราข้ามช่วงนี้ไป!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shakeมึง-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\Shakeอ๊าาาาาาาาาาาา อ๊าาาาาาาาาาาา อ๊าาาาาาาาาาาาาก!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shakeกูโคตรเกลียดมึง ไอ้เหี้ยโรคจิต!<br>กูจะให้มึงชดใช้!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shakeกูจะ- \\|กูจะ-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "กูจะ… \\|ทำอะไร? กูทำอะไรไม่ได้เลยใช่ไหม?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "สำหรับมึง กูเป็นแค่… แค่เส้นสีไม่กี่เส้น\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "การ์ตูนตัวเล็ก ๆ น่าสมเพชที่มึงจะทรมานยังไงก็ได้ จะได้รู้สึกดีขึ้นกับชีวิตห่วย ๆ ของมึงเอง\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "กูจะพูดเหี้ยอะไรเท่าไรก็ได้ แต่… \\|แต่…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "แต่คนที่มีอำนาจตรงนี้คือมึง สำหรับมึง กูเป็นแค่… แค่ตัวตลก\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "ไม่มีอะไรมากกว่านั้น\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "เฮ้! ดูเหมือนคุณจะหาเงินได้พอจ่ายค่าผ่าตัดแล้วนะ"
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "แน่นอน ลูกค้าพอใจอีกหนึ่งราย!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "ไม่… คุณคงไม่…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "ได้โปรด บอกผมทีว่าคุณจะไม่…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…คุณชนะแล้ว โอเคไหม…? แค่อย่า… อย่ายิงผม…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…ก็ได้! ก็ได้! นี่! เอาไป! เอาไปให้หมด!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "ได้โปรด ไปซะ… ไปแล้วปล่อยให้ผมอยู่คนเดียว…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "ยังไม่พออีกเหรอ? คุณทำให้ผมทรมานไม่พออีกหรือไง?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "ได้โปรด… แค่… (สะอื้น)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“อาการของคุณค่อนข้างร้ายแรง เกรงว่าทางเดียวที่จะรักษาได้คือการผ่าตัด ค่าใช้จ่ายจะสูงทีเดียว รวม 25,000 ดอลลาร์”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]ใจคุณหล่นวูบ นี่ไม่ใช่สิ่งที่อยากได้ยินเลย จะหาเงินมากขนาดนั้นในเวลาสั้น ๆ ได้ยังไง?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]คุณตัดสินใจขับรถออกไปให้หัวโล่ง แต่ระหว่างทางกลับมีอะไรแปลก ๆ สะดุดตา"
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]เป็นแผงเล็ก ๆ น่ารักริมถนน มีชายท่าทางเป็นมิตรเป็นคนขาย"
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]คุณอดสังเกตไม่ได้ว่าเสียงเขาคล้ายเสียงคุณมาก… เหมือนกันเป๊ะเลยด้วยซ้ำ"
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]ด้วยความสงสัย คุณจอดรถข้างทางแล้วเดินไปที่แผง"
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]ฮาร์วีย์โบกมือลาจากแผง ขณะที่คุณขึ้นรถแล้วขับออกไป"
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]ใครจะคิดว่าแค่คลิกชาวสะมาเรียผู้ใจดีอยู่บ่ายเดียว จะได้เงินมากขนาดนี้?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]ในที่สุด เวลาที่คุณพยายามไขว่คว้ามาตลอดก็มาถึง"
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]ได้เวลาเข้ารับการผ่าตัด แล้วปิดบทนี้ของชีวิตเสียที"
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]ตลอดทางคุณอดภูมิใจไม่ได้ที่ทำสำเร็จโดยมือไม่เปื้อนเลือดมากนัก"
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]ตลอดทางคุณอดภูมิใจไม่ได้ที่ทำสำเร็จโดยมือไม่เปื้อนเลือดแม้แต่หยดเดียว"
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{ฉากจบดี"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]คุณทิ้งร่างแหลกยับของฮาร์วีย์ไว้ที่แผง พอแล้ว คุณคิด"
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]เรื่องที่คุณทรมานฮาร์วีย์อย่างไร้เหตุผลยังหนักอึ้งอยู่ในใจ<br>แต่อย่างน้อยตอนนี้คุณก็รวยแล้ว"
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]ในที่สุด เวลาที่คุณพยายามไขว่คว้ามาตลอดก็มาถึง"
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]คุณขึ้นรถแล้วขับออกไป วันนี้ช่างยาวนาน"
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]การผ่าตัดผ่านไปโดยไม่มีภาวะแทรกซ้อน แค่อีกสองเดือนคุณก็จะกลับมาแข็งแรงเต็มที่…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]แต่เรื่องต่าง ๆ คงง่ายขนาดนั้นไม่ได้เสมอไป"
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]ที่แท้การทำลายอวัยวะและการทำร้ายร่างกายจนบาดเจ็บสาหัสไม่ใช่เรื่องที่จะกลบเกลื่อนได้ตลอดไป"
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]รู้ตัวอีกที คุณก็อยู่ในห้องพิจารณาคดี เผชิญหน้ากับฮาร์วีย์ ฮาร์วิงตันตัวจริง"
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]คุณแทบจำเขาไม่ได้ แต่สายตาน่ากลัวที่จ้องลึกเข้ามาข้างในบอกอะไรได้มากกว่าคำให้การใด ๆ"
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]หลักฐานทั้งหมดชี้มาที่คุณ ดูท่าคุณจะได้ลิ้มรส "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "โทษจำคุกตลอดชีวิตรสเลิศเสียแล้ว"
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ฉากจบปกติ"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]เสียงปืนดังขึ้น และฮาร์วีย์ก็ไม่อยู่แล้ว"
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]คุณยืนอยู่ตรงนั้น กระเป๋าอัดแน่นด้วยผลจากน้ำพักน้ำแรงของตัวเอง"
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]เอาละ ได้เวลาเข้ารับการผ่าตัดที่คุณอุตส่าห์เก็บเงินไว้จ่ายมาตลอดเสียที!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…ใช่ไหมล่ะ?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]ที่แท้คุณไม่เคยจำเป็นต้องผ่าตัดตั้งแต่แรก<br>ถ้าได้ผ่าก็คงดีอยู่หรอก แต่ถึงไม่ผ่าก็ไม่ได้ถึงขั้นเสียชีวิต"
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]เปล่าเลย คุณก็แค่หาทางรวยแบบง่าย ๆ ต่างหาก"
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]คุณขึ้นรถมินิแวนพร้อมเงินเป็นปึก ๆ ที่ได้มาโดยมิชอบ เตรียมขับออกไปในแสงตะวันยามเย็น"
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]ไปให้ไกลก่อนตำรวจจะสังเกตเห็นดีกว่า"
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ฉากจบแย่"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "นี่คือจุดจบของบิลด์ดีบัก"
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "อดใจรอดูไม่ไหวแล้วว่าฮาร์วีย์จะออกมาเป็นยังไง…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…เด็กซ์เตอร์!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— รายชื่อทีมสร้างเกม —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "เกม: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "เอนจิน: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "พัฒนา: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "งานศิลป์: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "เขียนบท: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "งานอื่นทั้งหมดที่ไม่ได้ระบุด้านล่าง: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "กำกับการคัดเลือกนักแสดง: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— ดนตรี —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[บทนำ]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ผู้แต่งเพลง: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "ตัวอย่างเสียงจาก:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[เพลงหลัก]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "ผู้แต่งเพลง: ไม่รู้สิ อาจจะ Kevin McLeod มั้ง ลืมไปแล้ว"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "แต่ยังไงเพลงนี้ก็ใช้ได้โดยไม่ต้องจ่ายค่ารอยัลตีอยู่ดี"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "ตัดต่อ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[ฉากจบแย่]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ผู้แต่งเพลง: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "ตัวอย่างเสียงจาก:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— นักพากย์ —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "ฮาร์วีย์ ฮาร์วิงตัน: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "หมอฟาร์เฟนฟาร์ฟเฟอร์: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— ปลั๊กอิน —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{จงบูชา"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]ออก"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "ออกจากเมนูการตั้งค่า"
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]ทั่วไป"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]ระดับเสียงหลัก"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "ปรับระดับเสียงโดยรวมของเกม"
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]ระดับเสียงเพลง"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "ปรับระดับเสียงเพลงประกอบ"
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]ระดับเสียงเอฟเฟกต์และเสียงพูด"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "ปรับระดับเสียงเอฟเฟกต์และเสียงพูดของตัวละคร"
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

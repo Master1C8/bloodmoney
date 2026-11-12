@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "fil",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-ellipsis",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Uy! Ako si Harvey Harvington. Tuloy ka sa puwesto ko! Tuwing iki-click mo ako, bibigyan kita ng isang dolyar.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Sulit na alok, di ba?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Tip lang bago tayo magsimula. Lagi kong sinasabi na parang munting mga orasyon ang pag-click. Mas marami silang magagawa para sa iyo kung mas paniniwalaan mo sila.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Mag-click ka lang nang mag-click at tingnan mo kung anong mangyayari!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Sandali, bakit parang… IIIIIIIIIIIIIIIIIIIIIIIIIIIII!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Naku. (Maghintay nang ilang segundo!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Sige, kaya mo iyan!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Sa bawat click, lumalapit ka nang isang hakbang sa kadakilaan!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Tuloy lang, ang ganda ng takbo mo!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Nasa mga dulo ng daliri mo ang kapangyarihan!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Uy, tingnan mo! Nakikita mo ba ang button ng tindahan sa taas?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Pag umilaw iyon nang dilaw, may bago at astig na puwedeng bilhin. Silipin mo, kaibigan!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Haha, tama na! Biro lang, tuloy mo!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Wow, nakukuha mo na ang diskarte rito!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hihi, nakakakiliti!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Pinasaya ng mga click mo ang araw ko!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Sa bawat click, lumalapit ka nang isang hakbang sa kadakilaan!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Uy, tingnan mo! May nakuha kang… karayom! Hehe, t-tingnan natin kung anong mangyayari!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Aray, sige, sige! Hindi na ito basta kiliti, pero tuloy na tuloy ka pa rin!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Wow, eh… mukhang lagpas na ito sa kaya kong tiising sakit!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Hanga ako sa… tiyaga mo? Sige, iyon na nga ang itawag natin! Aray…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Ah! T-tandaan mong nandito rin ako! Pero mag-click ka pa, ang galing mo… yata?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Aray, hindi na ito gaanong masaya! Pero teka, lampas isang libong dolyar na ang pera mo. May maipagmamalaki ka na!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Naisip ko lang, baka puwedeng magpahinga muna at sumubok ng iba? Halimbawa… ewan, magbatuhan ng unan o sumubok ng hindi gaanong… matulis?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "I-ikaw nga pala ang manlalaro, kaya ikaw ang masusunod! Ituloy mo kung sa tingin mo kaya mo!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hehe… Kung tutuusin, para itong… parang acupuncture! Acupuncture na sobrang… sakit.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Ungh, grabe na ang sakit. P-puwede bang bagalan mo nang kaunti…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Siguradong pagod na ang mga kamay mo! P-paano kung sumubok tayo ng iba? Iyong hindi gaanong… matulis.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "M-magkano nga ulit ang operasyon mo? 25,000? …Ayun, m-malapit na!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Iyan… Uy! Bumili ka ng martilyo? A-anong gagawin mo riyan?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Makinig ka, alam kong nag-enjoy tayo sa karayom, pero huwag naman tayong sumobra, ha?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Hindi mo naman talagang gustong… Ibig kong sabihin, hindi mo gagawin, di ba?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Ghhk! Diyos ko! Hindi… hindi iyan ang ibig kong sabihin!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Hindi mo naman talaga itutuloy ang paggamit niyan, di ba? Sabihin mong hindi mo na gagamitin iyan!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Sinusubukan mo lang… kung paano iyan gumagana? Iyon lang, di ba?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Ah! Tama na! Hindi na ito nakakatawa!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Ah, tama na! Tinatakot mo ako, ha?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Pakiusap… nagmamakaawa ako, tama na! Hindi na ito laro!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Bawat hampas… ramdam ko ang bawat isa, totoong-totoo! Anong nangyayari sa akin?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "Diyos ko! P-puwede bang balikan na lang natin ang balahibo? Kahit karayom na lang!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Basta… huwag itong martilyo! AAH!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(mahinang daing) Pakiusap, tama na! Ang sakit-sakit na!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "B-bibigyan kita ng bonus! Oo, basta huwag mo akong hampasin, dodoblehin ko ang pera mo!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "Ah! A-ayaw mo? Ayaw mo niyan? Gusto mo lang akong hampasin nang hampasin?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Diyos ko, hindi ko na maramdaman ang dibdib ko…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Ano… ano ang binili mo ngayon? Gunting? Naku, hindi, hindi, hindi, hindi!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Pakiusap, pakiusap, sabihin mong hindi mo gagamitin sa akin iyan! Bawal na bawal iyan, kaibigan!\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Ikaw… ANO BA IYAN, PUTA?! Mata ko! DIYOS KO, MATA KO!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Halimaw ka! Anong lintik na problema mo?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Paano mo nagawa iyan? Paano ka naging ganito kalupit? S-sinira mo ang mukha ko!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Nagtiwala ako sa iyo! Alam kong laro lang ito para sa iyo, p-pero sa akin hindi ito laro. Buhay ko ito!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ungh… Talagang itutuloy mo ito, ano?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "M-makinig ka, hindi na ito basta inosenteng pag-click. Sinasaktan mo na talaga ako!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Bwisit, akala mo laruan lang ako na puwede mong paglaruan?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "May… may buhay ako sa labas ng puwestong ito!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(mahinang daing) Pakiusap, tumigil ka na! Sobra mo na akong sinasaktan!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "B-bibigyan kita ng bonus! Oo, kung titigil ka na ngayon, dodoblehin ko ang pera mo!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Diyos ko! Sinusubukan mong bulagin pati ang maayos ko pang mata, ha?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Sandali, m-malapit nang matapos, di ba? 25,000 dolyar lang naman ang kailangan mo, di ba?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Isang… posporo? Ano, susunugin mo ako?! Tama na, hindi ko na kaya!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Makinig ka, pasensiya na kung medyo… madrama ako, pero hanggang dito na lang! Tama na!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Panalo ka na, ayos na? Wala nang mas magaling mag-click sa iyo! Ngayon, pakiusap, nagmamakaawa ako…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Tumigil ka na bago pa lumala talaga ang lahat!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Anong ginawa mo?! Diyos ko, nasusunog ako! Ang mga damit ko, nagliliyab!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Tulungan mo ako! Tanggalin mo! Tanggalin mo sa katawan ko!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Bakit?! Ano ba ang ginawa ko sa iyo?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Pakiusap, tama na! Ibibigay ko ang kahit ano, huwag mo lang gawin ito!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "May mga kaibigan ako, may pamilya! Isipin mo ang mga nagmamalasakit sa akin sa labas ng puwestong ito!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "B-bibigyan kita ng bonus! Oo, kung titigil ka na ngayon, dodoblehin ko ang pera mo!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Sige, ibibigay ko na ang lahat ng pera sa puwesto! Maawa ka lang!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Hindi? Ayaw mo ng perang ito? Anong gusto mo sa akin? Sabihin mo at gagawin ko!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Pakiusap, tumigil ka na, may misis ako! May anak akong lalaki! Kailangan nila ako!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Bakit ayaw mong tumigil? Alang-alang sa Diyos, tama na!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Patawad, sige na? Anuman ang nagawa ko, patawad!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Mas mahalaga ang buhay ko kaysa sa larong ito, pakiusap, maawa ka sa akin!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(kaawa-awang paghikbi)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Sandali, m-malapit nang matapos, di ba? 25,000 dolyar lang naman ang kailangan mo, di ba?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Kutsilyo? Bwisit! Papatayin mo ako dahil dito, di ba?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Diyos ko, Diyos ko, Diyos ko… Hindi ko naman ito deserve…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Tingnan mo ako, nagmamakaawa ako, huwag mong gawin ito!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeA-\\.\\. Aah- \\|PUTANG INA! \\|Hayop ka, tuwang-tuwa kang manakit!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Sige na nga. Gawin mo sa akin ang kahit anong kagaguhang maisip ng baluktot mong utak! Wala na akong pakialam!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "A… aah… Tama na…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakePakiusap… Hindi ko kaya… Hindi ko na kaya…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakePatayin mo na lang ako… Hindi ko kaya… Hindi ko na matiis…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(kaawa-awang mga ungol)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeBwisit…! Putang ina mo…! (humihikbi)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeIkaw… Alam mo? Mukhang alam ko na kung bakit mo ito ginagawa.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Naisip mong habang lalo mo akong sinasaktan, lalo kang kumikita.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Buti nga sa akin. Sinubukan kong gumawa ng mabuti sa mundo. Ako lang pala ang tagatulong na niluluray ng sarili niyang raket.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Mukhang talagang may parusa ang bawat mabuting gawa.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Pero may sasabihin ako sa iyo. Putang ina mo, ang baluktot ng utak mo.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Hindi ka naman talaga nag-iipon para sa “operasyon” mo. Nag-iipon ka para sa tiket papuntang impiyerno.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Masaya ka na ba sa sarili mo? Pinapainit ba ng perang may bahid ng dugo ang malamig at maitim mong puso?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Tingnan mo ang kinalabasan mo. Isang halimaw. At para saan?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Akala mo walang halaga ang buhay ko dahil mga linya at kulay pastel lang ako na iginuhit sa screen mo. Pero mali ka.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Ikaw ang walang halaga. Buhay mo ang nasayang.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "I-ikaw, malungkot ka lang at nag-iisa, kaya sa taong hindi makalaban mo ibinubuhos ang galit mo.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Tiyak na takot kang gawin ito sa totoong buhay, di ba? Sa taong kayang lumaban?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Wala kang lakas ng loob na lumabas at magpahirap ng totoong tao, hayop ka?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hehehe… Oo, sabi ko na nga ba.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Dahil alam mong malaki ang babayaran mo kapag nakaharap mo ang anumang nagpasyang hayaan kang mabuhay sa mundong ito.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Siguradong komportable ka diyan sa upuan mo, click nang click gamit ang maliit mong mouse…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Alam na alam mong walang masamang mangyayari sa iyo dahil sa ginagawa mo sa akin.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hehehe, kaawa-awa ka. Mag-click… mag-click ka lang, wala ka namang mas magandang gawin, di ba?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Nauto ka."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Akala mo ba ikaw talaga ang may kontrol? Akala mo puwede mo akong tusuk-tusukin nang ganyan at titiisin ko lang?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Sobra ka na, kaibigan. Ako naman ngayon."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Tingnan natin kung gaano mo magugustuhan kapag nagpalit tayo ng papel."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Mag-click ka, putang ina, na para bang nakasalalay rito ang buhay mo, hayop ka.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "CUT! Lalaktawan natin ang bahaging ito!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeIkaw-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakePUTANG INA, GALIT NA GALIT AKO SA IYO, HAYOP KA!<br>PAGBABAYARAN MO ITO!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeGagawin ko- \\|Gagawin ko-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Gagawin ko… \\|ano nga ba? Wala naman akong magagawa, di ba?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Para sa iyo, isa lang akong… isa lang akong bungkos ng makukulay na linya.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Isang maliit at kaawa-awang cartoon na puwede mong pahirapan para gumaan ang pakiramdam mo sa sarili mong lintik na buhay.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Puwede akong dumakdak ng puro kagaguhan hangga’t gusto ko, pero… \\|Pero…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Pero ikaw ang may kapangyarihan dito. Isa lang akong… isa lang akong biro para sa iyo.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Wala nang iba.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Uy! Mukhang nakuha mo na ang perang kailangan mo para sa operasyon."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Isa na namang nasiyahang customer, siyempre!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Hindi… Hindi mo gagawin…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Pakiusap, sabihin mong hindi mo gagawin…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Panalo ka na, di ba…? Huwag… Huwag mo lang akong barilin…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Sige! SIGE! Heto! KUNIN MO! KUNIN MO LAHAT!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Pakiusap, umalis ka na… Umalis ka na at iwan mo na lang ako…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Hindi ka pa ba kuntento? Hindi pa ba sapat ang ipinadanas mo sa akin?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Pakiusap… basta… (humihikbi)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“Medyo malubha ang kalagayan mo. Nangangamba akong operasyon lang ang maaaring makagamot dito. Mahal iyon. 25,000 dolyar lahat.”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Nanlumo ka. Hindi ito ang gusto mong marinig. Paano ka makakalikom ng ganoong kalaking halaga sa napakaikling panahon?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Nagpasya kang magmaneho para luminaw ang isip mo, pero may kakaibang bagay na umagaw ng pansin mo sa daan."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Isa itong maliit at kaaya-ayang puwesto sa gilid ng kalsada, na pinatatakbo ng isang lalaking mukhang palakaibigan."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Napansin mo rin na halos katunog ng boses mo ang boses niya… magkapareho pa nga."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Dahil sa kuryosidad, itinabi mo ang kotse at nilapitan ang puwesto."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Kumaway si Harvey mula sa puwesto habang sumasakay ka sa kotse mo at nagmamanehong palayo."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Sino ang mag-aakalang kikita ka ng ganito kalaki sa pag-click sa isang mabuting Samaritano nang isang hapon?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Ito na ang sandaling pinagsikapan mong marating sa buong panahong ito."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Oras na para magpaopera at tapusin ang kabanatang ito ng buhay mo."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Habang nasa daan, hindi mo maiwasang ipagmalaki ang nagawa mo nang walang masyadong dugo sa mga kamay mo."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Habang nasa daan, hindi mo maiwasang ipagmalaki ang nagawa mo nang walang ni isang patak ng dugo sa mga kamay mo."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{MAGANDANG WAKAS"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Iniwan mo sa puwesto ang niluray na katawan ni Harvey. Tama na iyon, naisip mo."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Bumibigat ang loob mo sa walang saysay na pagpapahirap na ginawa mo kay Harvey,<br>pero kahit paano, mayaman ka na ngayon."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Ito na ang sandaling pinagsikapan mong marating sa buong panahong ito."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Sumakay ka sa kotse at nagmanehong palayo. Napakahaba ng araw na ito."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Natapos ang operasyon nang walang komplikasyon, at sa loob lang ng dalawang buwan, lubos kang gagaling…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Pero hindi naman laging ganoon kasimple ang lahat."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Hindi pala habang-buhay maitatago ang pagwasak sa katawan ng isang tao at ang malubhang pinsala sa katawan na idinulot mo."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Bago mo pa namalayan, nasa hukuman ka na, kaharap mismo si Harvey Harvington."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Halos hindi mo na siya makilala, pero higit pa sa anumang testimonya ang sinasabi ng nakakatakot niyang titig na tumatagos sa kaluluwa mo."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Ikaw ang itinuturo ng lahat ng ebidensiya, at mukhang naghihintay sa iyo ang "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "napakasarap na hatol na habambuhay na pagkakakulong."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{KARANIWANG WAKAS"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Umalingawngaw ang putok ng baril, at sa isang iglap, wala na si Harvey."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Nakatayo ka roon, puno ang mga bulsa mo ng bunga ng pinaghirapan mo."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Ngayon, oras na para magpaopera gamit ang perang matagal mo nang iniipon!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Di ba?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Lumalabas na hindi mo pala talaga kailangan ang operasyong iyon.<br>Maganda sanang maoperahan ka, oo, pero hindi naman buhay mo ang nakataya."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Hindi, ang gusto mo lang talaga ay yumaman nang walang kahirap-hirap."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Sumakay ka sa minivan mo dala ang mga bungkos ng perang nakuha mo sa maling paraan, handang magmaneho patungo sa papalubog na araw."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Mas mabuting makalayo ka bago pa mapansin ng mga pulis."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{MASAMANG WAKAS"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Dito nagtatapos ang debug build."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Sabik na akong makita kung ano ang kalalabasan ni Harvey…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— MGA KREDITO NG LARO —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "LARO: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "ENGINE NG LARO: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "PAGBUO NG LARO: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "SINING: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "MANUNULAT: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "LAHAT NG IBA PANG HINDI NAKALISTA SA IBABA: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "DIREKTOR NG CASTING: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— MUSIKA —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Pambungad]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPOSITOR: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Mga sample mula sa:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Pangunahing Tema]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "KOMPOSITOR: ewan, baka si Kevin McLeod, nakalimutan ko na"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "pero hindi naman kailangang magbayad ng royalty para gamitin ang kantang ito"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "PAG-EDIT: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Masamang Wakas]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPOSITOR: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Mga sample mula sa:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— MGA VOICE ACTOR —"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Doktor Farfenfarffer: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— MGA PLUGIN —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{SUMAMBA"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Lumabas"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Lumabas sa menu ng Mga Setting."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Pangkalahatan"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Pangkalahatang lakas ng tunog"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Inaayos ang pangkalahatang lakas ng tunog ng laro."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Lakas ng musika"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Inaayos ang lakas ng background music."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Lakas ng tunog"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Inaayos ang lakas ng mga sound effect at boses ng mga tauhan."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "The nonlexical gasp is readable in Filipino; preserve its pauses."
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "The nonlexical scream is readable in Filipino; preserve its rhythm, grouping and pauses."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "The approved Filipino character name and the credited performer retain their original spelling."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}
