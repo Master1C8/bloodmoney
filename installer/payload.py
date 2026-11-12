@@ -49,7 +49,6 @@ def generate(archive, build):
                         blobs[key] = data
                         locale[path] = key
                 locales[code] = locale
-            (build / "GameIcon.png").write_bytes(game.read(members["www/icon/icon.png"]))
     manifest = {"identity": identity, "original": files, "locales": locales}
     with ZipFile(HERE / "engine" / "payload.zip", "w", compression=ZIP_DEFLATED, compresslevel=9) as out:
         out.writestr("manifest.json", json.dumps(manifest, sort_keys=True))

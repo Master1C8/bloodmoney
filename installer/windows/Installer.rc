@@ -1,3 +1,4 @@
 #include <windows.h>
-101 ICON "Game.ico"
+101 ICON "Installer.ico"
+102 BITMAP "Sidebar.bmp"
 1 RT_MANIFEST "Installer.manifest"

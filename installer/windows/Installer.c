@@ -10,6 +10,7 @@
 
 #define APP_TITLE L"BLOODMONEY! — VN Revival"
 #define IDI_APP 101
+#define IDB_SIDEBAR 102
 #define ID_LANGUAGE 1001
 #define ID_INSTALL 1002
 #define ID_PROGRESS 1003
@@ -44,8 +45,7 @@ static HFONT headingFont;
 static HFONT bodyFont;
 static HFONT smallFont;
 static HFONT brandFont;
-static HICON appIcon;
-static BOOL ownsAppIcon;
+static HBITMAP sidebarArt;
 static HWND languageCombo;
 static HWND installButton;
 static HWND chooseGameButton;
@@ -105,7 +105,15 @@ static void paintInterface(HWND window) {
     SelectObject(dc, oldPen);
     DeleteObject(iconBrush);
     DeleteObject(iconPen);
-    if (appIcon) DrawIconEx(dc, 56, 56, appIcon, 132, 132, 0, NULL, DI_NORMAL);
+    if (sidebarArt) {
+        HDC artDC = CreateCompatibleDC(dc);
+        if (artDC) {
+            HGDIOBJ previous = SelectObject(artDC, sidebarArt);
+            BitBlt(dc, 54, 54, 136, 136, artDC, 0, 0, SRCCOPY);
+            SelectObject(artDC, previous);
+            DeleteDC(artDC);
+        }
+    }
 
     RECT brand = {38, 224, 210, 256};
     drawTextLine(dc, brandFont, COLOR_GOLD, L"VN REVIVAL", brand, DT_CENTER | DT_SINGLELINE | DT_VCENTER);
@@ -493,7 +501,7 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             DeleteObject(bodyFont);
             DeleteObject(smallFont);
             DeleteObject(brandFont);
-            if (appIcon && ownsAppIcon) DestroyIcon(appIcon);
+            if (sidebarArt) DeleteObject(sidebarArt);
             PostQuitMessage(0);
             return 0;
     }
@@ -507,10 +515,11 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE previous, PWSTR commandLine, i
     INITCOMMONCONTROLSEX controls = { sizeof(controls), ICC_STANDARD_CLASSES | ICC_PROGRESS_CLASS };
     InitCommonControlsEx(&controls);
     HRESULT oleResult = OleInitialize(NULL);
-    appIcon = (HICON)LoadImageW(instance, MAKEINTRESOURCEW(IDI_APP), IMAGE_ICON,
-        256, 256, LR_DEFAULTCOLOR);
-    ownsAppIcon = appIcon != NULL;
+    HICON appIcon = LoadIconW(instance, MAKEINTRESOURCEW(IDI_APP));
     if (!appIcon) appIcon = LoadIconW(NULL, IDI_APPLICATION);
+    HICON smallIcon = (HICON)LoadImageW(instance, MAKEINTRESOURCEW(IDI_APP), IMAGE_ICON,
+        GetSystemMetrics(SM_CXSMICON), GetSystemMetrics(SM_CYSMICON), LR_SHARED);
+    sidebarArt = LoadBitmapW(instance, MAKEINTRESOURCEW(IDB_SIDEBAR));
 
     WNDCLASSEXW windowClass = {0};
     windowClass.cbSize = sizeof(windowClass);
@@ -518,7 +527,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE previous, PWSTR commandLine, i
     windowClass.hInstance = instance;
     windowClass.hCursor = LoadCursorW(NULL, IDC_ARROW);
     windowClass.hIcon = appIcon;
-    windowClass.hIconSm = appIcon;
+    windowClass.hIconSm = smallIcon ? smallIcon : appIcon;
     windowClass.hbrBackground = NULL;
     windowClass.lpszClassName = L"VNRevivalBloodmoneyInstaller";
     if (!RegisterClassExW(&windowClass)) return 1;

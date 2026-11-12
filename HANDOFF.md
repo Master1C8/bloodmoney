@@ -1103,8 +1103,9 @@ The Sonic installer source was the archived canonical checkout
 `/Volumes/KINGSTONMAC/old projects/The Murder of Sonic the Hedgehog Localization`
 at `d9213cfbc4b650f73be80e46c54a340f26fd941a`. BLOODMONEY! ships a Windows
 installer with the Sonic installer's Win32 sidebar, game-folder picker and
-background worker. It uses the game icon from the pinned itch.io archive and
-builds its payload with the RPG Maker MV packer. The offline engine keeps an
+background worker. The installer embeds a coin-and-drop icon and a separate
+sidebar illustration from `installer/windows/artwork/`. Its translation
+payload comes from the RPG Maker MV packer. The offline engine keeps an
 original-file backup by SHA-256 and uses a persistent journal to roll back
 interrupted changes. The installer includes all 30 locales and can restore the
 original English files.
@@ -1132,6 +1133,11 @@ still starting. The same process subsequently opened a responsive
 `BLOODMONEY!` window without a relaunch or compatibility flags, after
 several minutes of first-launch startup. The game was left running with
 Russian installed. This check covers Windows on ARM under Parallels.
+
+The installer artwork update was checked in Windows 11 ARM64 under Parallels
+using the rebuilt ZIP. Windows loaded all six icon sizes and the separate
+sidebar bitmap, and the installer window showed both assets. The rebuilt ZIP
+SHA-256 is `3c8d01dace894b306a8f57d480e1dc3f81894a65cb6c7784f12e05418050e81e`.
 
 The cleanup removed 16,049 byte-identical copies of original game files from
 completed inactive probes and older unreferenced locale builds
