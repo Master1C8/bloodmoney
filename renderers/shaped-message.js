@@ -59,6 +59,14 @@ function requiredLineHeight(bitmap, text, profile) {
     return Math.ceil(height);
 }
 
+function applyLeadingStyle(window, style) {
+    const state = { text: style, index: 0 };
+    while (state.index < style.length) {
+        state.index++;
+        window.processEscapeCharacter(window.obtainEscapeCode(state), state);
+    }
+}
+
 function installShapedMessage(WindowMessage, profileForText) {
     const prototype = WindowMessage.prototype;
     const newPage = prototype.newPage;
@@ -74,20 +82,39 @@ function installShapedMessage(WindowMessage, profileForText) {
             if (!profile) return;
             const padding = this.textPadding();
             const width = this.contents.width - state.left - 2 * padding;
-            state.text = wrapWithWaits(state.text, profile.locale, width, text => this.textWidth(text));
-            const lineHeight = requiredLineHeight(this.contents, state.text, profile);
+            const [, leadingBreaks, style] = /^(\n*)((?:\x1b(?:C\[\d+\]|[{}]))*)/iu.exec(state.text);
+            const bitmap = this.contents;
+            const { fontSize, textColor } = bitmap;
+            const blankHeight = this.lineHeight();
+            let lineHeight;
+            try {
+                applyLeadingStyle(this, style);
+                const body = state.text.slice(leadingBreaks.length + style.length);
+                const wrapped = wrapWithWaits(body, profile.locale, width, text => this.textWidth(text));
+                lineHeight = requiredLineHeight(bitmap, wrapped, profile);
+                state.text = leadingBreaks + style + wrapped;
+            } finally {
+                bitmap.fontSize = fontSize;
+                bitmap.textColor = textColor;
+            }
             if (lineHeight > this.contents.height) throw new Error("Shaped line exceeds message window height");
-            layout = { ...profile, x: state.left + padding, width, lineHeight, row: null };
+            layout = { ...profile, x: state.left + padding, width, lineHeight,
+                leadingBreaks: leadingBreaks.length, blankHeight, style, row: null };
             states.set(state, layout);
+        } else if (layout && state.index > layout.leadingBreaks) {
+            applyLeadingStyle(this, layout.style);
         }
         if (!layout) return;
-        state.height = layout.lineHeight;
+        state.height = state.index < layout.leadingBreaks ? layout.blankHeight : layout.lineHeight;
         this._wordWrap = false;
         layout.row = null;
     };
     prototype.calcTextHeight = function(state, all) {
         const layout = states.get(state);
-        return layout && !all ? layout.lineHeight : calcTextHeight.call(this, state, all);
+        if (!layout || all) return calcTextHeight.call(this, state, all);
+        // The engine measures the next row before consuming the newline.
+        const nextIndex = state.index + (state.text[state.index] === "\n" ? 1 : 0);
+        return nextIndex < layout.leadingBreaks ? layout.blankHeight : layout.lineHeight;
     };
     prototype.processNormalCharacter = function(state) {
         const layout = states.get(state);

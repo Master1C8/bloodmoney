@@ -17,17 +17,26 @@ from pathlib import Path
 import hashlib
 import json
 import shutil
+import subprocess
 import sys
 
 source, probe, script, pack = map(Path, sys.argv[1:5])
+
+def copy_game_file(src, dst):
+    if sys.platform == "darwin":
+        # APFS clones keep the probe's writes independent without duplicating large media.
+        subprocess.run(["/bin/cp", "-cp", src, dst], check=True)
+        return dst
+    return shutil.copy2(src, dst)
+
 for entry in source.iterdir():
     if entry.name.startswith(".") or entry.suffix in (".log", ".dxvk-cache"):
         continue
     if entry.is_dir():
         ignored = shutil.ignore_patterns("save") if entry.name == "www" else None
-        shutil.copytree(entry, probe / entry.name, ignore=ignored)
+        shutil.copytree(entry, probe / entry.name, ignore=ignored, copy_function=copy_game_file)
     else:
-        shutil.copy2(entry, probe / entry.name)
+        copy_game_file(entry, probe / entry.name)
 index = probe / "www/index.html"
 page = index.read_text()
 if page.count("</body>") != 1:

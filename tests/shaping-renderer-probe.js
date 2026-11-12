@@ -244,6 +244,59 @@
         }
     }
 
+    async function checkLeadingStyle(message, sample, family, profile) {
+        const interpreter = $gameMap._interpreter;
+        const standardFace = message.standardFontFace;
+        const processEscape = message.processEscapeCharacter;
+        const drawText = Bitmap.prototype.drawText;
+        const blankHeight = message.lineHeight();
+        const expectedSize = Math.min(message.standardFontSize() + Number(Yanfly.Param.MSGFontSizeChange),
+            Number(Yanfly.Param.MSGFontChangeMax));
+        const expectedColor = message.textColor(1);
+        const applied = [];
+        let draw;
+        const command = (code, parameters = []) => ({ code, indent: 0, parameters });
+        message.standardFontFace = () => family;
+        message.processEscapeCharacter = function(code, state) {
+            const result = processEscape.call(this, code, state);
+            if (state === this._textState && ["C", "{", "}"].includes(code)) applied.push(code);
+            return result;
+        };
+        Bitmap.prototype.drawText = function(text, x, y, width, height, ...args) {
+            if (this === message.contents && text === sample && y >= 0 && y < this.height) {
+                draw = { y, height, fontSize: this.fontSize, color: this.textColor,
+                    direction: this._context.direction };
+            }
+            return drawText.call(this, text, x, y, width, height, ...args);
+        };
+        try {
+            interpreter.setup([
+                command(101, ["", 0, 0, 2]),
+                command(401, ["<br>\\c[1]\\{" + sample]),
+                command(0)
+            ], 0);
+            await wait("styled shaped dialogue", () => draw && message.pause && !message._textState);
+            const { bounds } = ink(message.contents);
+            if (applied.join(",") !== "C,{" ||
+                draw.y !== blankHeight || draw.fontSize !== expectedSize || draw.color !== expectedColor ||
+                draw.direction !== profile.direction || bounds[0] <= 0 || bounds[2] >= message.contents.width - 1 ||
+                bounds[1] < draw.y || bounds[3] >= draw.y + draw.height ||
+                bounds[3] >= message.contents.height) {
+                throw new Error("Shaped dialogue style check failed: " + JSON.stringify({ draw, bounds, blankHeight, applied }));
+            }
+            return { ...draw, bounds, applied };
+        } finally {
+            message.terminateMessage();
+            message._textState = null;
+            message.pause = false;
+            message._waitCount = 0;
+            interpreter.clear();
+            message.standardFontFace = standardFace;
+            delete message.processEscapeCharacter;
+            Bitmap.prototype.drawText = drawText;
+        }
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
@@ -286,6 +339,10 @@
             const records = result.samples[locale];
             activeProfile = { locale, direction, lineHeight: records.dialogue.lineHeight, prefix: text.slice(0, 2) };
             records.eventProgression = await checkProgression(windows.dialogue, text, fonts.get(script).family, activeProfile);
+            const styledText = Array.from(new Intl.Segmenter(locale, { granularity: "grapheme" }).segment(text))
+                .slice(0, 12).map(part => part.segment).join("").trimEnd();
+            activeProfile = { ...activeProfile, prefix: "\n\x1bc[1]\x1b{" };
+            records.leadingStyle = await checkLeadingStyle(windows.dialogue, styledText, fonts.get(script).family, activeProfile);
             activeProfile = null;
         }
         result.status = "pass";

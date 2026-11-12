@@ -667,6 +667,22 @@ Runtime receipt `dist/probe.CDI56EG0/probe-result.json`, SHA-256
 Probe source SHA-256 `85ed5f18b8a51d22e1a60e3bd8b8a4d5e3e82e9d35253762a1d2c3517fdf6081`.
 Message adapter SHA-256 `bee92f6a7fdb3e13e8ea786074a9a6244987e1486de94d621e8786a14f7b8ce8`.
 
+The styled-dialogue fixture starts with the game's explicit line break,
+color 1 and one font-size increase. The interpreter dispatched both native
+style controls for Arabic, Persian, Hebrew, Hindi, and Thai. Each shaped
+run drew at 40 px below the original 36 px blank row, in the expected
+direction and within its assigned bounds. The same run passed the existing
+two-page progression tests. Style replay after a page break has not been
+exercised with a styled multi-page fixture.
+Runtime receipt `dist/probe.IrDvuMco/probe-result.json`, SHA-256
+`f0dc8352f6ae51a5f380a2e820caa7a5de5ef88b965e8832b670b2ab636be562`.
+Probe source SHA-256 `e399d8462d179cc3ab47296fd746ea6f2dde701c752198bcddb732c7e26a88c8`.
+Message adapter SHA-256 `a8ba29a4f035d7b2564ef288c8839d732d2610a88d6d4c30435e56a16e8df419`.
+The runner now uses macOS copy-on-write copies where the filesystem supports
+them. For this run all 485 archive paths had distinct inodes and byte
+parity with the base build, with the expected script injection into its
+own `www/index.html`.
+
 The message adapter is loaded only by the probe. Remaining integration work
-includes inline styles, shaking, help, and credits. Verify the visual order
-of mixed-direction spans and full-corpus metrics before accepting these locales.
+includes shaking, help, and credits. Verify the visual order of mixed-direction
+spans and full-corpus metrics before accepting these locales.
