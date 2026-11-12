@@ -1118,8 +1118,20 @@ and pinned fonts already specified above. The verified build tool was Go
 
 The packaged Windows engine passed all 30 locale switches, English
 restoration, retry, interruption recovery and conflict protection under
-CrossOver on a disposable fixture from the pinned archive. Native Windows
-testing remains pending. See `dist/installer/SHA256SUMS.txt` for the archive hash.
+CrossOver on a disposable fixture from the pinned archive. See
+`dist/installer/SHA256SUMS.txt` for the archive hash.
+
+On 2026-11-12, the shipped x64 installer ran in Windows 11 ARM64 under
+Parallels. The installer ZIP SHA-256 was
+`ef1f7984f51e73d81757572ceb526504c85968d87bbd496e0d7e24bb49d76fed`.
+The installer's Russian selection produced an active `ru` receipt with no
+pending changes. All 30 expected file hashes or absences matched on a fresh
+game copy. The installer's **Launch game** button started that copy of
+`BLOODMONEY!.exe`. The initial window check timed out while the process was
+still starting. The same process subsequently opened a responsive
+`BLOODMONEY!` window without a relaunch or compatibility flags, after
+several minutes of first-launch startup. The game was left running with
+Russian installed. This check covers Windows on ARM under Parallels.
 
 The cleanup removed 16,049 byte-identical copies of original game files from
 completed inactive probes and older unreferenced locale builds
