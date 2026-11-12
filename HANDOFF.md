@@ -717,6 +717,20 @@ Runtime receipt `dist/probe.QAei6aJN/probe-result.json`, SHA-256
 Probe source SHA-256 `96a7c732a25f4dca21750dd262b1036cd09a4247405bba065160fe1035bc61e0`.
 Message adapter SHA-256 `459f3a6416372407555a8ebc9f1dae60e747b4443f8845a6e9f82ebe168246a9`.
 
-The message adapter is loaded only by the probe. Remaining integration work
-includes help and credits. Verify the visual order of mixed-direction spans
-and full-corpus metrics before accepting these locales.
+The settings help fixture exercised the actual YEP options menu and
+`Window_Help.refresh`. Selecting Master Volume fed the synthetic
+description through its normal `HelpDesc` path. The global punctuation
+plugin also emits pauses for static windows, where the stock help renderer
+ignores them. The adapter removes those generated waits before shaping.
+All five samples drew as complete runs in the assigned font, direction,
+and alignment, with ink inside the help bitmap. This probe covers help
+descriptions. Option labels with icons and full-corpus fit still need testing.
+The same run passed the dialogue pagination, leading styles, and shaking tests.
+Runtime receipt `dist/probe.rxNrGMyX/probe-result.json`, SHA-256
+`b9c8cc3d37c7d79c52249846d7cce3dde3ca34d247b13a245e1ec31cfcf90266`.
+Probe source SHA-256 `20b352d97d11bcf0b43072708c52eca1a46530a1fc06dabf722e7df8255fe66a`.
+Message adapter SHA-256 `7dbf3ad2738e6b8909b9bc4ed0770e814e03a6b8c26f8518609956605f74cc29`.
+
+The adapter is loaded only by the probe. Remaining integration work includes
+credits, icon-bearing settings labels, visual order of mixed-direction spans,
+and full-corpus metrics.

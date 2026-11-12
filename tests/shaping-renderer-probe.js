@@ -6,7 +6,7 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const { wrapShapedLines, visibleLine } = require(path.join(www, "shaped-lines.js"));
-    const { installShapedMessage } = require(path.join(www, "shaped-message.js"));
+    const { installShapedHelp, installShapedMessage } = require(path.join(www, "shaped-message.js"));
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const samples = {
         ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
@@ -358,6 +358,51 @@
         }
     }
 
+    async function checkOptionsHelp(fonts) {
+        let profile;
+        installShapedHelp(Window_Help, text => profile && text === profile.sample ? profile : null);
+        SceneManager.push(Scene_Options);
+        const scene = await wait("options help window", () => SceneManager._scene instanceof Scene_Options &&
+            SceneManager._sceneStarted && SceneManager._scene._helpWindow && SceneManager._scene);
+        scene.onCategoryOk();
+        const { _helpWindow: help, _optionsWindow: options } = scene;
+        const index = options.findSymbol("masterVolume");
+        const entry = options._symbolData.masterVolume;
+        if (index < 0 || !entry) throw new Error("Master volume help is unavailable");
+        const originalHelp = entry.HelpDesc;
+        const drawText = Bitmap.prototype.drawText;
+        let painted;
+        Bitmap.prototype.drawText = function(text, x, y, width, height, align) {
+            if (this === help.contents && text === profile?.sample) {
+                painted = { text, x, y, width, height, align, direction: this._context.direction,
+                    fontFace: this.fontFace };
+            }
+            return drawText.call(this, text, x, y, width, height, align);
+        };
+        try {
+            for (const [locale, [script, direction, sample]] of Object.entries(samples)) {
+                profile = { locale, direction, sample, fontFace: fonts.get(script).family,
+                    lineHeight: result.samples[locale].help.lineHeight };
+                painted = null;
+                entry.HelpDesc = JSON.stringify(sample);
+                options.select(index);
+                options.updateHelp();
+                const { bounds } = ink(help.contents);
+                if (!painted || painted.fontFace !== profile.fontFace || painted.direction !== direction ||
+                    painted.align !== (direction === "rtl" ? "right" : "left") || painted.y !== 0 ||
+                    bounds[0] <= 0 || bounds[2] >= help.contents.width - 1 ||
+                    bounds[1] < 0 || bounds[3] >= painted.height) {
+                    throw new Error("Shaped options help failed: " + JSON.stringify({ locale, painted, bounds }));
+                }
+                result.samples[locale].optionsHelp = { ...painted, bounds };
+            }
+        } finally {
+            profile = null;
+            entry.HelpDesc = originalHelp;
+            Bitmap.prototype.drawText = drawText;
+        }
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
@@ -408,6 +453,7 @@
             records.shaking = await checkShaking(windows.dialogue, text, fonts.get(script).family, activeProfile);
             activeProfile = null;
         }
+        await checkOptionsHelp(fonts);
         result.status = "pass";
     }
     write();

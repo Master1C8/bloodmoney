@@ -151,4 +151,35 @@ function installShapedMessage(WindowMessage, profileForText) {
     };
 }
 
-module.exports = { installShapedMessage, wrapWithWaits };
+function installShapedHelp(WindowHelp, profileForText) {
+    const refresh = WindowHelp.prototype.refresh;
+    WindowHelp.prototype.refresh = function() {
+        const profile = profileForText(this._text);
+        if (!profile) return refresh.call(this);
+
+        this.resetFontSettings();
+        const bitmap = this.contents;
+        bitmap.fontFace = profile.fontFace;
+        const padding = this.textPadding();
+        const width = bitmap.width - 2 * padding;
+        // Punctuation waits are generated globally, but static windows do not pause.
+        const converted = this.convertEscapeCharacters(this._text).replace(/\x1b[.|]/gu, "");
+        const lines = wrapShapedLines(converted, profile.locale, width, text => this.textWidth(text));
+        const lineHeight = requiredLineHeight(bitmap, lines.join("\n"), profile);
+        if (lines.length * lineHeight > bitmap.height) throw new Error("Shaped help exceeds its window");
+        const context = bitmap._context;
+        const savedDirection = context.direction;
+        try {
+            context.direction = profile.direction;
+            bitmap.clear();
+            for (const [index, line] of lines.entries()) {
+                bitmap.drawText(visibleLine(line), padding, index * lineHeight, width, lineHeight,
+                    profile.direction === "rtl" ? "right" : "left");
+            }
+        } finally {
+            context.direction = savedDirection;
+        }
+    };
+}
+
+module.exports = { installShapedHelp, installShapedMessage, wrapWithWaits };
