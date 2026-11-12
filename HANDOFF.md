@@ -324,5 +324,15 @@ Runtime receipt `dist/probe.OXaXo1bL/probe-result.json`, SHA-256
 `8950b1d0f132a432652355b58202954f300d3fad2c826b10178e37f8b6805a2d`.
 Probe source SHA-256 `fc058827481969112cc2b1e70b9a3f53c10797de10f5281615d1e6d546e993dc`.
 Message hook SHA-256 `9fcb50680c87345b08eecd066846f39e7d0512a121a79eab20bac0c1bea556ad`.
-Player packaging, help and credit hooks, shaking text, and layout of the
-translated corpus remain open.
+
+The same hook module now wraps text through the original options-help and
+scrolling-credit entry points. On all four regional fonts, help samples
+wrapped to two lines. The styled credits kept a blank line, rendered at
+40 px and 28 px, and scrolled in order. Every line fit within the 1244 px
+bitmap. The controlled and paginated dialogue fixtures passed again.
+Runtime receipt `dist/probe.J6JMoRId/probe-result.json`, SHA-256
+`8d84464dbafe401c0c2eb7779669d7320aa2ec546b945e76dd73fa2d90d53a98`.
+Probe source SHA-256 `1b06d8437d29f7564be8a5a5a3ab44374b089c2b3358a5a4ef9783a2798051e1`.
+Hook module SHA-256 `e311a9f57d14a1ac314a2d6150b986966ab66fc84a77ba2772d0077d9136def5`.
+Player packaging, shaking text, and layout of the translated corpus remain
+open.

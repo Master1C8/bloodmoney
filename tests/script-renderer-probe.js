@@ -4,9 +4,8 @@
     const path = require("path");
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
-    const wrapModule = path.join(www, "cjk-lines.js");
-    const wrapping = fs.existsSync(wrapModule) ? require(wrapModule) : null;
-    const wrap = wrapping?.wrapCjkLine;
+    const cjkModule = path.join(www, "cjk-message.js");
+    const cjkMode = fs.existsSync(cjkModule);
     const samples = {
         latin: "«AV» Příliš žluťoučký; İ ı Ş ğ. 25 000 $",
         greek: "«Άλφα» ΐ ΰ • 25 000 $",
@@ -157,6 +156,30 @@
         }
         return { pages: pages.length, pausedBetweenPages, rightEdges };
     }
+    function checkStyledCredits(scroll, id, sample) {
+        const raw = "\\C[1]\\{" + sample.slice(0, 8) + "\\}" + sample.slice(8) + "\n\n" + sample;
+        $gameMessage.setScroll(2, false);
+        $gameMessage.add(raw);
+        scroll.startMessage();
+        try {
+            const bitmap = scroll.contents;
+            const layout = describe(bitmap, sample.repeat(2));
+            const runs = draws.get(bitmap) || [];
+            const sizes = [...new Set(runs.map(run => run.size))];
+            const rows = [...new Set(runs.map(run => run.y))];
+            const blankLine = rows.some((y, index) => index > 0 && y - rows[index - 1] >= 2 * scroll.lineHeight());
+            const y = scroll.origin.y;
+            scroll.updateMessage();
+            const scrolling = scroll.origin.y > y;
+            if (!layout.logicalOrder || !layout.xAscending || layout.rightEdge > bitmap.width + 1 ||
+                sizes.length < 2 || !blankLine || !scrolling) {
+                throw new Error("CJK styled credits failed: " + JSON.stringify({ id, layout, sizes, rows, scrolling }));
+            }
+            return { ...layout, sizes, blankLine, scrolling };
+        } finally {
+            scroll.terminateMessage();
+        }
+    }
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title && SceneManager._sceneStarted && SceneManager._scene);
         result.viewport = [Graphics.width, Graphics.height];
@@ -170,12 +193,14 @@
         const help = new Window_Help(2);
         const scroll = scene._scrollTextWindow;
         $gameSystem._messageWidth = 612;
-        if (wrap) {
-            const { installCjkMessageWrapping } = require(path.join(www, "cjk-message.js"));
+        if (cjkMode) {
+            const { installCjkMessageWrapping, installCjkStaticWrapping } = require(cjkModule);
             installCjkMessageWrapping(Window_Message, Window_Base, Yanfly.Param);
+            installCjkStaticWrapping(Window_Help, Window_Base, Yanfly.Param);
+            installCjkStaticWrapping(Window_ScrollText, Window_Base, Yanfly.Param);
         }
         result.samples = {};
-        const fixtures = wrap ? Object.entries(wrapSamples) :
+        const fixtures = cjkMode ? Object.entries(wrapSamples) :
             Object.entries(samples).map(([id, sample]) => [id, [null, sample]]);
         for (const [id, [fontCode, sample]] of fixtures) {
             if (fontCode) {
@@ -187,30 +212,22 @@
                     window.resetFontSettings();
                 }
             }
-            function prepared(window, padding = 0) {
-                if (!wrap) return sample;
-                const measure = text => Array.from(text).reduce((width, char) =>
-                    width + window.contents.measureTextWidth(char), 0);
-                const lines = wrap(sample, window.contentsWidth() - padding, measure);
-                if (lines.join("") !== sample) throw new Error("CJK wrap altered source graphemes");
-                return lines.join("\n");
-            }
             message.terminateMessage();
             $gameMessage.addText(sample);
             message.startMessage();
             finishMessage(message, id);
             const dialogue = describe(message.contents, sample);
             draws.delete(help.contents);
-            help.setText(prepared(help, help.textPadding()));
+            help.setText(sample);
             const optionsHelp = describe(help.contents, sample);
             message.terminateMessage();
             $gameMessage.setScroll(2, false);
-            $gameMessage.add(prepared(scroll, scroll.textPadding()));
+            $gameMessage.add(sample);
             scroll.startMessage();
             const credits = describe(scroll.contents, sample);
             scroll.terminateMessage();
             if (!dialogue.chunks || !optionsHelp.chunks || !credits.chunks) throw new Error("Missing draw calls: " + id);
-            if (wrap) {
+            if (cjkMode) {
                 for (const surface of [dialogue, optionsHelp, credits]) {
                     if (!surface.logicalOrder || surface.rightEdge > surface.bitmapWidth + 1) {
                         throw new Error("CJK layout failed: " + id + " " + JSON.stringify(surface));
@@ -219,6 +236,8 @@
                 result.samples[id] = { dialogue, optionsHelp, credits,
                     controlledDialogue: checkControlledDialogue(message, id, controlledSamples[id]),
                     paginatedDialogue: checkPaginatedDialogue(message, id, controlledSamples[id]) };
+                message.terminateMessage();
+                result.samples[id].styledCredits = checkStyledCredits(scroll, id, sample);
                 for (const face of document.fonts) {
                     if (face.family === "ProbeCJK") document.fonts.delete(face);
                 }
