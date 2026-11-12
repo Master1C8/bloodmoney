@@ -698,24 +698,42 @@ The intro advanced and credits scrolled. Runtime receipt
 `32da81c763f97306dbba1f7156d0c64b10e81991519822763b095e77e783bbe7`.
 Run with `BLOODMONEY_PROBE_LOCALE=fa tests/run-crossOver-probe.command`.
 
-Hebrew (`he`) has a complete working draft in `dist/he-author-baseline.json`
-with 199 translations and 15 preserved strings, SHA-256
-`485b6e0f45b570ee866dcb5561cc680af9d41f89715ddd4040b930fd10a7fe7c`.
-The approved glossary layer SHA-256 is
+Hebrew (`he`) passed editorial review, packaging, and runtime checks with
+201 translations and 13 preserved strings. The approved glossary layer
+SHA-256 is
 `f751578bf8e215b1066ebbf613b955b2a47252a0dea68aba825a9593d97ad390`.
-The pinned Noto Sans Hebrew face covers all 90 used code points. The
-490-file draft passed CrossOver layout and direction checks for 168
-dialogue rows and all nine settings strings. The intro advanced and
-credits scrolled. Runtime receipt `dist/he-author-probe/probe-result.json`,
-SHA-256 `8d9a74229564ee63a7d8bf3a051bf4b51fd2c15cc6fc5e9e284e9a8ed84db190`.
-Editorial review and checks of the reviewed pack are pending.
+Independent reviewer `hebrew_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce35-c095-7513-8236-4ab831283c43`) reviewed the
+[214-ID closure](review/he-c01.json) and passed the
+[156-ID correction delta](review/he-c02.json), including 17 edits.
+The worship cue uses the infinitive as a neutral command, and two
+nonlexical cries use Hebrew script with the source timing and grouping.
 
-Hindi (`hi`) has a 40-line special-scene draft in `dist/hi-special.txt`,
-SHA-256 `5011c4b0e9f9b1e7e4f739586acf121ca9d4347c6c5a134682552f1a2d56ab98`.
+Build `dist/he-f446a61deadf95b6`, pack SHA-256
+`3d1156bb9fb722d74fc9eafb73507c76d3b2d83f06fdb2cb596aa672dd7517de`.
+The verifier checked 490 files and all 13 patches match the CrossOver
+probe copy. The pinned Noto Sans Hebrew face covers all 88 used code
+points and loaded in CrossOver. All 168 dialogue rows, nine shaking
+groups and nine settings strings passed layout and direction checks.
+The intro advanced and credits scrolled. The receipt now includes the
+exact pack hash. Runtime receipt `dist/probe.ATsPNMfA/probe-result.json`,
+SHA-256 `725790a56894f39db49e19f3a51711d62d5147c5668236af971f6c3703ad212e`.
+Run with `BLOODMONEY_PROBE_LOCALE=he tests/run-crossOver-probe.command`.
+
+Hindi (`hi`) has a complete working draft in `dist/hi-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`6986547c4d0b9916c35e6f5f06e478d3f0d8d80f0475e08b989185c71acb1ac2`.
 The approved glossary layer SHA-256 is
 `9dbb024e088ef41c5af91648ccaef6060349e939fd1f47b0fcd9ab980a6650c0`.
-The draft covers the recurring lines, ending variants and credits cues,
-with matching engine controls. The ordinary corpus remains to be drafted.
+The pinned Noto Sans Devanagari face covers all 119 used code points.
+The first CrossOver run found that the scream at `Map001/1/18/86` exceeded
+the 564 px line width. Its original three groups measured 588.7, 588.7 and
+659.4 px. The revised cue keeps three groups and three pauses and shortens
+the repeated letters. The 490-file draft then passed all 168 dialogue rows,
+nine settings strings, intro progression and credits. Runtime receipt
+`dist/hi-author-probe-v2/probe-result.json`, SHA-256
+`e5348d4c7bad22d2d4d8246ed04b957e9c5442e2130b5040d2896fa9819457b3`.
+Editorial review and checks of the reviewed pack are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no

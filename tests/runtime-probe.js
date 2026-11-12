@@ -3,10 +3,17 @@
     console.info("[BLOODMONEY QA] Probe script loaded");
     const fs = require("fs");
     const path = require("path");
+    const crypto = require("crypto");
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
-    const pack = JSON.parse(fs.readFileSync(path.join(www, "probe-pack.json"), "utf8"));
-    const result = { locale: pack.locale, engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
+    const packBytes = fs.readFileSync(path.join(www, "probe-pack.json"));
+    const pack = JSON.parse(packBytes.toString("utf8"));
+    const result = {
+        locale: pack.locale,
+        packSha256: crypto.createHash("sha256").update(packBytes).digest("hex"),
+        engine: Utils.RPGMAKER_VERSION,
+        nw: process.versions.nw
+    };
     const textAt = id => pack.entries[id]?.target ?? pack.keep[id].source;
     const withoutControls = value => value.replace(/<br>|\\(?:[a-z]+\[\d+\]|[{}])/gi, "");
     const amountText = withoutControls(textAt("Map002/1/1/9"));

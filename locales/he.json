@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "he",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-shaped",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "היי! קוראים לי הארווי הארווינגטון. כיף שבאת לדוכן שלי! על כל קליק עליי, מגיע לך דולר ממני.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "נשמע כמו אחלה עסקה, נכון?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "טיפ קטן לפני שמתחילים: אני תמיד אומר שקליקים הם כמו לחשים קטנים. ככל שהאמונה שלך בהם גדלה, הם עושים בשבילך יותר.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "עוד קליקים, ונראה מה יקרה!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "רגע, למה אני מרגיש כל כך… איייייייייייייייייייייייייייי!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "אוי ואבוי. (לחכות כמה שניות!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "יאללה, זה לגמרי אפשרי!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "כל קליק מקרב אותך צעד אחד לגדולה!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "עוד קצת! איזה רצף מעולה!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "הכוח נמצא בקצות האצבעות שלך!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "הו, הנה! רואים את כפתור החנות שם למעלה?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "כשהוא מתחיל לזהור בצהוב, סימן שיש פריט מגניב חדש שאפשר לקנות. נו, שווה להציץ!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "חה חה, מספיק! לא, אני סתם צוחק, אפשר להמשיך!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "וואו, מתחיל ממש ללכת לך!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "חיחי, זה מדגדג!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "הקליקים האלה עשו לי את היום!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "כל קליק מקרב אותך צעד אחד לגדולה!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "הו, הנה! יש לך… מחט! חה חה, נ-נראה מה יקרה!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "איי, בסדר, בסדר! זה כבר לא ממש דגדוג, אבל הקליקים שלך עדיין במלוא הכוח!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "וואו, אממ… נראה שהקליקים האלה עוברים ממש את סף הכאב שלי!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "אני מעריך את ה… מסירות שלך? בטח, נקרא לזה ככה! איי…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "אח! ר-רק לזכור שגם אני פה! אבל אפשר להמשיך עם הקליקים, הולך לך מצוין… נראה לי?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "איי, זה כבר לא ממש כיף! אבל רגע, יש לך יותר מאלף דולר עכשיו, בהחלט יש במה להתגאות!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "אני רק אומר, אולי ניקח הפסקה וננסה משהו אחר? נגיד… אין לי מושג, מלחמת כריות או משהו פחות… מחודד?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "כ-כנראה שההחלטה בידיים שלך, זה המשחק שלך! אם נדמה לך שיש לך כוח לעמוד בזה, אפשר להמשיך!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "חה חה… במובן מסוים זה… זה קצת כמו דיקור סיני! דיקור סיני ממש… כואב.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "אוף, זה מתחיל ממש ממש לכאוב. א-אפשר אולי להאט קצת…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…הידיים שלך בטח ממש עייפות! א-אולי ננסה משהו אחר? משהו פחות… מחודד.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "כ-כמה אמרת שהניתוח הזה עולה? 25,000? …הו, א-אנחנו כמעט שם!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "זה… הו! קנית פטיש? מ-מה התוכנית עם הדבר הזה?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "היה לנו כיף עם המחט, אבל לא צריך להשתגע פה, בסדר?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "אין מצב שבאמת… כלומר, זה לא הולך לקרות, נכון?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "גח! אלוהים! זה… לא לזה התכוונתי!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "המכות עם הפטיש לא באמת יימשכו, נכון? בבקשה, רק הבטחה שאין עוד מכות עם זה!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "זו רק… בדיקה של הפטיש, זה הכול? נכון?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "איי! די! זה כבר לא מצחיק!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "אה, מספיק! זה מפחיד אותי, בסדר?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "בבקשה… אני מתחנן, די! זה כבר לא משחק!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "כל מכה… כל אחת מהן מרגישה כל כך אמיתית! מה קורה לי?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "אלוהים! א-אפשר בבקשה לחזור לנוצה? מצדי אפילו למחט!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "רק… לא הפטיש הזה! אאח!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(יבבה) בבקשה, די! זה ממש כואב לי!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "אני… אני יכול לתת לך בונוס! כן, אם לא אקבל עוד מכה, אכפיל את הכסף שלך!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "אה! ל-לא? אין לך עניין בזה? רק להמשיך להכות אותי?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "אלוהים, אני כבר לא מרגיש את החזה שלי…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "מה… מה קנית עכשיו? מספריים? אוי לא, לא, לא, לא!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "בבקשה, בבקשה, רק להבטיח לי שאין לך כוונה לגזור אותי במספריים! זה ממש מחוץ לתחום, בחייך!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "גח!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "מה… מה זה לעזאזל?! העין שלי! אלוהים, העין שלי!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "איזו מפלצת! מה לעזאזל לא בסדר אצלך?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "איך אפשר? איך אפשר להתנהג בכזאת אכזריות? ע-עיוותת לי את הצורה!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "סמכתי עליך! אני יודע שבשבילך זה רק משחק, א-אבל בשבילי זה לא משחק. אלה החיים שלי!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "אח… זה באמת הולך להימשך, נכון?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "ר-רגע, אלה כבר לא סתם קליקים תמימים. זה פוגע בי קשה!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "לעזאזל, מבחינתך אני סתם צעצוע שאפשר לשחק בו?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "יש לי… יש לי חיים מחוץ לדוכן הזה!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(יבבה) בבקשה, די! הקליקים שלך מכאיבים לי כל כך!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "אני… אני יכול לתת לך בונוס! כן, רק לעצור עכשיו, ואכפיל את הכסף שלך!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "אלוהים! מה, עכשיו בא לך לעוור לי גם את העין הבריאה?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "רגע, ז-זה כמעט נגמר, נכון? היה צריך רק 25,000 דולר, לא?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "ג… גפרור? מה, עכשיו בא לך להעלות אותי באש?! זהו, נמאס לי!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "סליחה אם עשיתי קצת… יותר מדי דרמה, אבל כאן אני שם גבול! די!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "ניצחת, בסדר? אף אחד בעולם לא עושה קליקים טובים כמו שלך. ועכשיו בבקשה, אני מתחנן…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "רק לעצור לפני שהמצב באמת יחמיר!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "מה עשית?! אלוהים, זה שורף! הבגדים שלי עולים באש!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "עזרה! להוריד את זה! להוריד את זה ממני!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "למה?! מה כבר עשיתי לך?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "אוי בבקשה, די! אתן לך כל מה שבא לך, רק לא זה!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "יש לי חברים ומשפחה! מה עם כל האנשים בחוץ שאכפת להם ממני?!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "אני… אני יכול לתת לך בונוס! כן, רק לעצור עכשיו, ואכפיל את הכסף שלך!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "בעצם, אתן לך את כל הכסף בדוכן, רק לרחם עליי!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "לא? הכסף הזה לא מעניין אותך? מה צריך ממני? רק מילה אחת ואעשה את זה!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "בבקשה, די, יש לי אישה! בן! הם צריכים אותי!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "למה אין לזה סוף? למען כל מה שקדוש, די!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "אני מצטער, בסדר? לא משנה מה עשיתי, אני מצטער!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "החיים שלי שווים יותר מהמשחק הזה, בבקשה, רחמים!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(התייפחות אומללה)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "רגע, ז-זה כמעט נגמר, נכון? היה צריך רק 25,000 דולר, לא?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "סכין? לעזאזל! כל זה ייגמר במוות שלי בידיים שלך, נכון?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "אלוהים, אלוהים, אלוהים… שום דבר מזה לא מגיע לי…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "רק להביט בי! אני מתחנן, לא לעשות את זה!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shakeא-\\.\\. אאח- \\|פאק! \\|יא חלאה סדיסטית!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…אז בסדר. אפשר לעשות בי מה שמתחשק, כל חרא חולני שעולה לך בראש! כבר לא אכפת לי!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "א… אאח… די…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shakeבבקשה… אני לא יכול… אני לא יכול לסבול את זה…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shakeרק להרוג אותי כבר… אני לא יכול… אני לא מסוגל לשאת את זה…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(יבבות מעוררות רחמים)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shakeפאק…! לעזאזל איתך…! (מתייפח)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shakeרגע… בעצם, נדמה לי שעכשיו ברור לי בדיוק מה גורם לך לעשות את זה.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "הבנת שככל שהכאב שייגרם לי בגללך יגדל, כך ייכנס לך יותר כסף.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "זה העונש שמגיע לי על שניסיתי לעשות קצת טוב בעולם. כנראה אני סתם נדבן שהעסק שלו קורע אותו לגזרים.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "כנראה ששום מעשה טוב באמת לא נשאר בלי עונש.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "אבל יש לי משהו להגיד לך, יא חלאה מעוותת.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "הכסף אף פעם לא היה בשביל ה״ניתוח״ הזה. הוא היה בשביל כרטיס לגיהינום.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "עכשיו טוב לך עם עצמך? הכסף המוכתם בדם מחמם לך את הלב הקר והשחור?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "מה יצא ממך? מפלצת. ובשביל מה?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "החיים שלי נראים לך חסרי ערך רק כי אני קווים וצבעי פסטל מצוירים על המסך שלך. זאת טעות.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "אין בך כלום. אלה החיים שלך שהתבזבזו.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "א-אין בך אלא בדידות ואומללות, ואת כל הכעס שלך בחרת לפרוק על מי שלא יכול להחזיר.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "אני מתערב שבמציאות הפחד היה עוצר אותך, לא? מול מישהו שיכול להחזיר?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "אין לך פאקינג אומץ לצאת החוצה ולענות מישהו באמת?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "חה חה חה… כן, זה מה שחשבתי.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "כי ברור לך שהמחיר יהיה כבד כשיצא לך לפגוש פנים אל פנים את מה שמצא לנכון לאפשר את קיומך בעולם הזה.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "אני מתערב שנוח לך שם על הכיסא, לעשות עוד קליק ועוד קליק בעכבר הקטן הזה…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "וברור לך לגמרי שלא יקרה לך כלום בגלל מה שעובר עליי בגללך.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "חה חה חה, איזו עליבות. רק… רק להמשיך עם הקליקים, אין לך משהו טוב יותר לעשות, נכון?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "עבדתי עליך."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "נדמה לך שהשליטה באמת בידיים שלך? שאפשר להמשיך לדקור ולחטט בי ככה ואני פשוט אספוג את זה?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "זה כבר עבר כל גבול. עכשיו תורי."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "נראה כמה כיף יהיה לך כשהתפקידים יתחלפו."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "עכשיו קליקים, לעזאזל, כאילו החיים שלך תלויים בזה, יא זבל.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "קאט! על החלק הזה מדלגים!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shakeלך אני-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\Shakeאאאאאאאאאאאאאאאאאאאאאאאאאאאאאאאא אאאאאאאאאאאאאאאאאאאאאאאאאאאאאאאא אאאאאאאאאאאאאאאאאאאאאאאאאאאאאחח!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shakeאני פאקינג שונא אותך, יא חלאה חולנית!<br>אני אגרום לך לשלם על זה!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shakeאני א- \\|אני א-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "אני… \\|מה? אני לא יכול לעשות כלום, נכון?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "אני סתם… סתם אוסף קווים צבעוניים בשבילך.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "דמות מצוירת קטנה ועלובה שאפשר לענות כדי להרגיש טוב יותר עם החיים המחורבנים שלך.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "אני יכול לקשקש כמה בולשיט שבא לי, אבל… \\|אבל…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "אבל כאן הכוח בידיים שלך. אני סתם… סתם בדיחה בשבילך.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "זה הכול.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "היי! נראה שהצלחת להשיג את הכסף שהיה לך צורך בו בשביל הניתוח."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "עוד שם ברשימת הלקוחות המרוצים, כמובן!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "לא… אין מצב שזה יקרה…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "בבקשה, רק להגיד שזה לא יקרה…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…ניצחת, בסדר…? רק לא… לא לירות בי…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…טוב! טוב! הנה! לקחת את זה! לקחת הכול!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "בבקשה, רק ללכת מפה… ללכת ולהשאיר אותי לבד…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "זה עוד לא הספיק לך? לא עברתי מספיק בגללך?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "בבקשה… רק… (מתייפח)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]״המצב שלך די חמור. לצערי, נראה שניתוח הוא דרך הטיפול היחידה. הוא יקר. בסך הכול 25,000 דולר.״"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]הלב שלך צונח. אלה לא החדשות שרצית לשמוע. איך אפשר לגייס כל כך הרבה כסף בכל כך מעט זמן?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]כדי לנקות את הראש, החלטת לצאת לנסיעה. בדרך משהו משונה לוכד את תשומת ליבך."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]זה דוכן קטן ומקסים בצד הדרך, שמנהל איש שנראה ידידותי."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]אי אפשר שלא לשים לב גם שהקול שלו דומה מאוד לקול שלך… בעצם, הוא זהה."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]מתוך סקרנות עצרת בצד הדרך ופנית אל הדוכן."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]הארווי נופף לשלום מהדוכן בזמן שנכנסת לרכב ויצאת לדרך."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]מי היה מאמין שקליקים על השומרוני הטוב במשך אחר צהריים אחד יכניסו לך סכום כזה?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]הנה זה, הרגע שלקראתו התאמצת כל הזמן הזה."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]הגיע הזמן לעבור את הניתוח ולסגור את הפרק הזה בחייך."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]וכל הדרך קשה שלא להתגאות במה שהשגת בלי יותר מדי דם על הידיים."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]וכל הדרך קשה שלא להתגאות במה שהשגת בלי טיפת דם אחת על הידיים."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{סוף טוב"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]השארת את גופו המרוטש של הארווי בדוכן. זה מספיק, חשבת."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]העינויים חסרי הטעם שגרמת להארווי מכבידים עליך,<br>אבל לפחות יש לך עכשיו הרבה כסף."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]הנה זה, הרגע שלקראתו התאמצת כל הזמן הזה."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]נכנסת לרכב ויצאת לדרך. זה היה יום ארוך."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]הניתוח עובר בלי סיבוכים, ובעוד חודשיים בלבד ההחלמה שלך תהיה מלאה…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]אבל לא תמיד הכול יכול להיות פשוט כל כך."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]מתברר שאי אפשר לטאטא לנצח השחתת גוף וחבלה גופנית חמורה מתחת לשטיח."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]לפני שהספקת להבין מה קורה, כבר הגעת לאולם בית המשפט, פנים אל פנים מול הארווי הארווינגטון בכבודו ובעצמו."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]בקושי זיהית אותו, אבל המבט המבעית שלו חודר לך לנשמה ואומר יותר מכל עדות."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]כל הראיות מצביעות עליך, ונראה שמחכה לך "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "מאסר עולם עסיסי במיוחד."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{סוף רגיל"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]קול הירייה מהדהד, והארווי איננו."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]עמדת שם, והכיסים שלך מלאים בפרי עמלך."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]עכשיו הזמן לעבור את הניתוח שבשבילו חסכת כל הזמן הזה!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…נכון?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]מתברר שבעצם לא היה לך צורך בניתוח הזה מלכתחילה.<br>היה טוב אילו עברת אותו, כן, אבל הוא לא היה עניין של חיים ומוות."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]לא, מה שמשך אותך היה הכסף הקל."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]נכנסת למיניוואן שלך עם ערימות הכסף שהשגת שלא בצדק, לקראת נסיעה אל השקיעה."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]כדאי להתרחק לפני שהמשטרה תשים לב."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{סוף רע"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "כאן מסתיימת גרסת ניפוי השגיאות."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "אין לי סבלנות לחכות ולראות מה ייצא מהארווי…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…דקסטר!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— קרדיטים למשחק —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "משחק: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "מנוע: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "פיתוח: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "אמנות: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "כתיבה: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "כל דבר אחר שלא מופיע למטה: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "בימוי ליהוק: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— מוזיקה —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[פתיחה]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "לחן: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "דגימות מתוך:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[נעימה ראשית]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "לחן: לא יודע, אולי Kevin McLeod, שכחתי"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "אבל בכל מקרה לא צריך לשלם תמלוגים על השימוש בקטע הזה"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "עריכה: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[סוף רע]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "לחן: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "דגימות מתוך:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— מדבבים —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "הארווי הארווינגטון: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "דוקטור פארפנפארפר: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— תוספים —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{לסגוד"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]יציאה"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "יציאה מתפריט ההגדרות."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]כללי"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]עוצמה כללית"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "שינוי עוצמת השמע הכללית של המשחק."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]עוצמת מוזיקה"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "שינוי העוצמה של מוזיקת הרקע."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]עוצמת צלילים"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "שינוי העוצמה של אפקטי הקול ושל קולות הדמויות."
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}
