@@ -52,6 +52,7 @@ def generate(archive, build):
             package = localize.parse(game.read(members["package.json"]))
             icon = package["window"]["icon"]
             (build / "GameIcon.png").write_bytes(game.read(members[icon]))
+            (build / "SidebarSource.png").write_bytes(game.read(members["www/img/pictures/Intro2.png"]))
     manifest = {"identity": identity, "original": files, "locales": locales}
     with ZipFile(HERE / "engine" / "payload.zip", "w", compression=ZIP_DEFLATED, compresslevel=9) as out:
         out.writestr("manifest.json", json.dumps(manifest, sort_keys=True))

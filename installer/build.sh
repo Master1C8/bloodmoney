@@ -26,9 +26,9 @@ trap 'rm -rf "$work"' EXIT
 windows="$work/$win_name"
 mkdir -p "$windows"
 
-artwork="$root/installer/windows/artwork"
 magick "$build/GameIcon.png" -define icon:auto-resize=256,128,64,48,32,16 "$work/Installer.ico"
-magick "$artwork/sidebar.png" -resize 136x136 -alpha off -type TrueColor "BMP3:$work/Sidebar.bmp"
+magick "$build/SidebarSource.png" -crop 520x520+135+52 +repage \
+    -resize 136x136 -alpha off -type TrueColor "BMP3:$work/Sidebar.bmp"
 cp installer/windows/Installer.{rc,manifest} "$work/"
 (cd "$work" && "$windows_rc" Installer.rc -O coff -o InstallerResources.o)
 "$windows_cc" -std=c11 -O2 -Wall -Wextra -Werror -municode -mwindows -I"$build" \
