@@ -6,7 +6,7 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const { wrapShapedLines, visibleLine } = require(path.join(www, "shaped-lines.js"));
-    const { installShapedHelp, installShapedMessage } = require(path.join(www, "shaped-message.js"));
+    const { installShapedCredits, installShapedHelp, installShapedMessage } = require(path.join(www, "shaped-message.js"));
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const samples = {
         ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
@@ -358,6 +358,66 @@
         }
     }
 
+    async function checkCredits(scroll, fonts) {
+        let profile;
+        installShapedCredits(Window_ScrollText, text => profile && text.includes(profile.sample) ? profile : null);
+        const interpreter = $gameMap._interpreter;
+        const drawText = Bitmap.prototype.drawText;
+        const command = (code, parameters = []) => ({ code, indent: 0, parameters });
+        const title = "BLOODMONEY!";
+        let draws = [];
+        Bitmap.prototype.drawText = function(text, x, y, width, height, align) {
+            if (this === scroll.contents && profile) {
+                draws.push({ text, y, height, fontSize: this.fontSize, color: this.textColor,
+                    direction: this._context.direction, align });
+            }
+            return drawText.call(this, text, x, y, width, height, align);
+        };
+        try {
+            for (const [locale, [script, direction, sample]] of Object.entries(samples)) {
+                profile = { locale, direction, sample, fontFace: fonts.get(script).family,
+                    lineHeight: result.samples[locale].credits.lineHeight };
+                const end = Array.from(new Intl.Segmenter(locale, { granularity: "grapheme" }).segment(sample))
+                    .slice(0, 10).map(part => part.segment).join("").trimEnd();
+                draws = [];
+                interpreter.setup([
+                    command(105, [2, false]),
+                    command(405, ["\\c[1]\\{\\{" + title + "\\}\\}"]),
+                    command(405, [sample]),
+                    command(405, [""]),
+                    command(405, ["\\{\\{\\{" + end]),
+                    command(0)
+                ], 0);
+                await wait("shaped scrolling credits", () => scroll._text?.includes(sample) && draws.length >= 4);
+                const origin = scroll.origin.y;
+                const { bounds } = ink(scroll.contents);
+                const standard = scroll.standardFontSize();
+                const step = Number(Yanfly.Param.MSGFontSizeChange);
+                const max = Number(Yanfly.Param.MSGFontChangeMax);
+                const sizes = [Math.min(standard + 2 * step, max), standard, standard, Math.min(standard + 3 * step, max)];
+                const expected = [title, sample, "", end];
+                if (draws.length !== expected.length ||
+                    draws.some((row, i) => row.text !== expected[i] || row.fontSize !== sizes[i] ||
+                        row.direction !== direction || row.align !== (direction === "rtl" ? "right" : "left")) ||
+                    draws[0].color !== scroll.textColor(1) ||
+                    bounds[0] <= 0 || bounds[2] >= scroll.contents.width - 1 ||
+                    bounds[1] < 1 || bounds[3] >= scroll.contents.height ||
+                    bounds[3] < draws[3].y) {
+                    throw new Error("Shaped credits failed: " + JSON.stringify({ locale, draws, sizes, bounds }));
+                }
+                await wait("credits scroll origin advances", () => scroll.origin.y > origin);
+                result.samples[locale].creditsEvent = { draws, bounds, scrolling: true };
+                scroll.terminateMessage();
+                interpreter.clear();
+            }
+        } finally {
+            profile = null;
+            scroll.terminateMessage();
+            interpreter.clear();
+            Bitmap.prototype.drawText = drawText;
+        }
+    }
+
     async function checkOptionsHelp(fonts) {
         let profile;
         installShapedHelp(Window_Help, text => profile && text === profile.sample ? profile : null);
@@ -453,6 +513,7 @@
             records.shaking = await checkShaking(windows.dialogue, text, fonts.get(script).family, activeProfile);
             activeProfile = null;
         }
+        await checkCredits(scroll, fonts);
         await checkOptionsHelp(fonts);
         result.status = "pass";
     }

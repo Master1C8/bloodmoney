@@ -756,6 +756,20 @@ Runtime receipt `dist/probe.rxNrGMyX/probe-result.json`, SHA-256
 Probe source SHA-256 `20b352d97d11bcf0b43072708c52eca1a46530a1fc06dabf722e7df8255fe66a`.
 Message adapter SHA-256 `7dbf3ad2738e6b8909b9bc4ed0770e814e03a6b8c26f8518609956605f74cc29`.
 
+The credits fixture fed the original scrolling window through interpreter
+commands 105 and 405. All five scripts preserved the unchanged title,
+two title size increases and two resets, a blank row, and three size increases
+on the closing cue. The rows used 52, 28, 28, and 64 px type and stayed inside
+the bitmap. The game advanced the scroll origin through its usual update.
+The adapter now lets the engine consume the escape introducer itself when
+measuring styled rows. The same run passed settings help, leading dialogue
+styles, pagination, and shaking. An earlier launch exited before the probe
+script ran; the passing fixture used the verified Greek build as its base.
+Runtime receipt `dist/probe.8aCF4aO9/probe-result.json`, SHA-256
+`5c94cf516631f1f11f292ab1dd131e460e14212ca22287ed4b932419127f1a28`.
+Probe source SHA-256 `1f3c2b2155746cd4f96584bdd926b39908fec5e4d83d485a484716a36c4b766b`.
+Message adapter SHA-256 `a8fb202ec7273075a6e8424fbe22ff7703e7befeaff8547f4d82e38abf35b438`.
+
 The adapter is loaded only by the probe. Remaining integration work includes
-credits, icon-bearing settings labels, visual order of mixed-direction spans,
-and full-corpus metrics.
+icon-bearing settings labels, visual order of mixed-direction spans, and
+full-corpus metrics.

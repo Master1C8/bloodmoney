@@ -62,7 +62,6 @@ function requiredLineHeight(bitmap, text, profile) {
 function applyLeadingStyle(window, style) {
     const state = { text: style, index: 0 };
     while (state.index < style.length) {
-        state.index++;
         window.processEscapeCharacter(window.obtainEscapeCode(state), state);
     }
 }
@@ -151,35 +150,75 @@ function installShapedMessage(WindowMessage, profileForText) {
     };
 }
 
+function layoutStaticText(window, text, profile) {
+    window.resetFontSettings();
+    const bitmap = window.contents;
+    bitmap.fontFace = profile.fontFace;
+    const padding = window.textPadding();
+    const width = window.contentsWidth() - 2 * padding;
+    // Punctuation waits are generated globally, but static windows do not pause.
+    const converted = window.convertEscapeCharacters(text).replace(/\x1b[.|]/gu, "");
+    const rows = [];
+    for (const paragraph of converted.split("\n")) {
+        const prefix = /^(?:\x1b(?:C\[\d+\]|[{}]))*/iu.exec(paragraph)[0];
+        const body = paragraph.slice(prefix.length);
+        const suffix = /(?:\x1b[{}])*$/u.exec(body)[0];
+        applyLeadingStyle(window, prefix);
+        const visible = body.slice(0, body.length - suffix.length);
+        const { fontSize, textColor } = bitmap;
+        const lines = wrapShapedLines(visible, profile.locale, width, line => window.textWidth(line));
+        for (const line of lines) {
+            const height = requiredLineHeight(bitmap, line,
+                { ...profile, lineHeight: Math.max(profile.lineHeight, fontSize + 8) });
+            rows.push({ text: visibleLine(line), height, fontSize, textColor });
+        }
+        applyLeadingStyle(window, suffix);
+    }
+    return { rows, padding, width, height: rows.reduce((total, row) => total + row.height, 0) };
+}
+
+function drawStaticText(bitmap, layout, profile, y) {
+    const context = bitmap._context;
+    const savedDirection = context.direction;
+    try {
+        context.direction = profile.direction;
+        bitmap.fontFace = profile.fontFace;
+        const align = profile.direction === "rtl" ? "right" : "left";
+        for (const row of layout.rows) {
+            bitmap.fontSize = row.fontSize;
+            bitmap.textColor = row.textColor;
+            bitmap.drawText(row.text, layout.padding, y, layout.width, row.height, align);
+            y += row.height;
+        }
+    } finally {
+        context.direction = savedDirection;
+    }
+}
+
 function installShapedHelp(WindowHelp, profileForText) {
     const refresh = WindowHelp.prototype.refresh;
     WindowHelp.prototype.refresh = function() {
         const profile = profileForText(this._text);
         if (!profile) return refresh.call(this);
-
-        this.resetFontSettings();
-        const bitmap = this.contents;
-        bitmap.fontFace = profile.fontFace;
-        const padding = this.textPadding();
-        const width = bitmap.width - 2 * padding;
-        // Punctuation waits are generated globally, but static windows do not pause.
-        const converted = this.convertEscapeCharacters(this._text).replace(/\x1b[.|]/gu, "");
-        const lines = wrapShapedLines(converted, profile.locale, width, text => this.textWidth(text));
-        const lineHeight = requiredLineHeight(bitmap, lines.join("\n"), profile);
-        if (lines.length * lineHeight > bitmap.height) throw new Error("Shaped help exceeds its window");
-        const context = bitmap._context;
-        const savedDirection = context.direction;
-        try {
-            context.direction = profile.direction;
-            bitmap.clear();
-            for (const [index, line] of lines.entries()) {
-                bitmap.drawText(visibleLine(line), padding, index * lineHeight, width, lineHeight,
-                    profile.direction === "rtl" ? "right" : "left");
-            }
-        } finally {
-            context.direction = savedDirection;
-        }
+        const layout = layoutStaticText(this, this._text, profile);
+        if (layout.height > this.contents.height) throw new Error("Shaped help exceeds its window");
+        this.contents.clear();
+        drawStaticText(this.contents, layout, profile, 0);
     };
 }
 
-module.exports = { installShapedHelp, installShapedMessage, wrapWithWaits };
+function installShapedCredits(WindowScroll, profileForText) {
+    const refresh = WindowScroll.prototype.refresh;
+    WindowScroll.prototype.refresh = function() {
+        const profile = profileForText(this._text);
+        if (!profile) return refresh.call(this);
+        const layout = layoutStaticText(this, this._text, profile);
+        this._allTextHeight = layout.height + 1;
+        this.createContents();
+        this.resetFontSettings();
+        this.origin.y = -this.height;
+        drawStaticText(this.contents, layout, profile, 1);
+    };
+}
+
+module.exports = { installShapedCredits, installShapedHelp, installShapedMessage, wrapWithWaits };
