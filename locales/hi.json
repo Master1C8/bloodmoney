@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "hi",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-shaped",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "अरे, नमस्ते! मेरा नाम हार्वी हार्विंगटन है। मेरे ठेले पर तुम्हारा स्वागत है! मुझ पर हर क्लिक के बदले मैं तुम्हें एक डॉलर दूँगा।\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "बढ़िया सौदा है, है न?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "शुरू करने से पहले एक टिप। मैं हमेशा कहता हूँ कि क्लिक छोटे-छोटे जादुई मंत्र जैसे हैं। उन पर जितना यक़ीन होगा, उतना ही वे तुम्हारे काम आएँगे।\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "बस क्लिक करते रहो और देखो क्या होता है!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "एक मिनट, मुझे ऐसा क्यों लग रहा है… ईईईईईईईईईईईईईईईईईईईईईईईईईईईईई!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "अरे बाप रे। (कुछ सेकंड रुको!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "चलो, तुमसे हो जाएगा!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "हर क्लिक महानता की ओर तुम्हारा एक और क़दम है!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "लगे रहो, क्या बढ़िया लय पकड़ी है!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "ताक़त तुम्हारी उँगलियों के सिरों में है!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "अरे, देखो! ऊपर दुकान का बटन दिख रहा है?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "जब वह पीला चमकने लगे, समझो कोई नई मज़ेदार चीज़ ख़रीदने को है। ज़रा देखो तो, दोस्त!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "हा हा, बस करो! अरे, मज़ाक था, करते रहो!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "वाह, अब तो खेल पर तुम्हारी पकड़ बनने लगी है!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "ही ही, गुदगुदी होती है!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "इन क्लिकों ने मेरा दिन बना दिया!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "हर क्लिक महानता की ओर तुम्हारा एक और क़दम है!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "अरे, देखो! तुम्हें मिल गई… एक सुई! ही ही, द-देखें क्या होता है!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "आउच, ठीक है, ठीक है! अब यह गुदगुदी तो नहीं रही, पर तुम्हारा जोश बरक़रार है!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "वाह, उह… अब तो दर्द बर्दाश्त करने की मेरी हद भी पार हो रही है!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "तुम्हारी इस… लगन की दाद देनी पड़ेगी? हाँ, चलो इसे लगन ही कहें! आउच…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "आह! य-याद रहे, मैं भी यहीं हूँ! पर क्लिक करते रहो, बहुत बढ़िया… शायद?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "आउच, अब मज़ा नहीं आ रहा! लेकिन तुम्हारे पास हज़ार डॉलर से ज़्यादा हैं। ये गर्व की बात है!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "मेरा बस इतना कहना है, क्यों न थोड़ा आराम करके कुछ और आज़माएँ? जैसे… क्या पता, तकियों की लड़ाई या कुछ कम… नुकीला?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "ल-लगता है, इस खेल के खिलाड़ी तुम ही हो, तो फ़ैसला भी तुम्हारा! अगर लगता है कि तुमसे ये सँभल जाएगा, तो जारी रखो!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "ही ही… एक तरह से ये… ये एक्यूपंक्चर जैसा है! बहुत… दर्दनाक एक्यूपंक्चर।\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "उफ़, अब तो बहुत ही ज़्यादा दर्द हो रहा है। ज़-ज़रा धीरे हो जाए…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…तुम्हारे हाथ बहुत थक गए होंगे! क-क्यों न कुछ और आज़माएँ? कुछ कम… नुकीला।\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "त-तुमने क्या बताया था, उस ऑपरेशन में कितना ख़र्च आएगा? 25,000? …अरे, ब-बस थोड़ा और!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "ये तो… अरे! हथौड़ा ख़रीदा है? इ-इससे क्या करने का इरादा है?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "सुनो, सुई से हमने मज़े किए, पर अब हद से बाहर मत जाना, ठीक है?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "सचमुच ऐसा करने का इरादा नहीं… मेरा मतलब, ऐसा नहीं होगा, है न?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "घ्ख! हे भगवान! मेरा… मेरा वो मतलब नहीं था!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "इससे मुझे और मारने का इरादा तो नहीं है? कह दो कि अब इसका इस्तेमाल नहीं होगा!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "बस… आज़माकर देखना था, और कुछ नहीं? है न?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "आह! रुको! अब यह मज़ाक नहीं रहा!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "आह, बहुत हुआ! मुझे डर लग रहा है, ठीक है?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "प्लीज़… हाथ जोड़ता हूँ, रुको! यह अब खेल नहीं है!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "हर वार… एक-एक वार का दर्द कितना असली है! मुझे क्या हो रहा है?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "भगवान! क-क्या फिर से पंख इस्तेमाल करें, प्लीज़? चलो, सुई भी चलेगी!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "बस… ये हथौड़ा नहीं! आह!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(कराहते हुए) प्लीज़, रुको! इससे सचमुच दर्द हो रहा है!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "मैं… मैं तुम्हें बोनस दे सकता हूँ! हाँ, अगर तुमने मुझे नहीं मारा, तो तुम्हारे पैसे दोगुने कर दूँगा!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "आह! न-नहीं? ये मंज़ूर नहीं? बस मुझे मारते रहना है?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "हे भगवान, मुझे अपना सीना महसूस नहीं हो रहा…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "अभी… अभी क्या ख़रीदा? कैंची? अरे नहीं, नहीं, नहीं, नहीं!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "प्लीज़, प्लीज़, कह दो कि मुझ पर इसका इस्तेमाल नहीं होगा! ये बिल्कुल मना है, दोस्त!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "घ्ख!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "तुम… ये क्या बकवास है?! मेरी आँख! हे भगवान, मेरी आँख!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "तुम राक्षस हो! तुम्हें आख़िर हुआ क्या है?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "ऐसा कैसे कर दिया? इतनी बेरहमी कैसे की? त-तुमने मेरी शक्ल बिगाड़ दी!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "मैंने तुम पर भरोसा किया था! पता है तुम्हारे लिए ये बस एक खेल है, ल-लेकिन मेरे लिए ये खेल नहीं है। ये मेरी ज़िंदगी है!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "उफ़… सच में ये सब चलता रहेगा, है न?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "स-सुनो, ये अब बिना नुकसान वाले क्लिक नहीं रहे। इनसे मुझे बुरी तरह चोट लग रही है!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "धत्त, तुम्हें लगता है मैं कोई खिलौना हूँ, जिससे जैसे चाहे खेल लो?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "इस ठेले के बाहर भी मेरी… मेरी एक ज़िंदगी है!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(कराहते हुए) प्लीज़, बस करो! तुम्हारे क्लिकों से बहुत दर्द हो रहा है!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "मैं… मैं तुम्हें बोनस दे सकता हूँ! हाँ, अगर तुम अभी रुक जाओ, तो तुम्हारे पैसे दोगुने कर दूँगा!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "भगवान! अब मेरी दूसरी, सही-सलामत आँख की रोशनी भी छीनने की कोशिश है, है न?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "सुनो, य-ये अब ख़त्म होने ही वाला है, है न? तुम्हें सिर्फ़ 25,000 डॉलर चाहिए थे, है न?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "एक… माचिस की तीली? क्या, मुझे आग लगाने का इरादा है?! बस, बहुत हो गया!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "सुनो, माफ़ करना अगर मैंने कुछ… ज़्यादा नाटक किया, लेकिन मेरी हद यहीं तक है! और नहीं!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "तुम्हारी जीत हुई, ठीक है? क्लिक करने में तुम्हारा कोई जवाब नहीं! अब प्लीज़, हाथ जोड़ता हूँ…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "हालात सच में बिगड़ने से पहले रुक जाओ!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "ये क्या कर दिया?! हे भगवान, जल रहा हूँ! मेरे कपड़ों में आग लग गई है!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "मदद करो! ये हटाओ! मेरे बदन से हटाओ!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "क्यों?! मैंने आख़िर तुम्हारा क्या बिगाड़ा है?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "प्लीज़, अब और नहीं! जो चाहो दूँगा, बस ऐसा मत करो!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "मेरे दोस्त हैं, परिवार है! उनका तो ख़याल करो जिन्हें इस ठेले के बाहर मेरी परवाह है!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "मैं… मैं तुम्हें बोनस दे सकता हूँ! हाँ, अगर तुम अभी रुक जाओ, तो तुम्हारे पैसे दोगुने कर दूँगा!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "बल्कि, ठेले के सारे पैसे दे दूँगा, बस मुझ पर रहम करो!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "नहीं? ये पैसे नहीं चाहिए? मुझसे क्या चाहिए? बोलो, मैं कर दूँगा!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "प्लीज़, बस करो, मेरी पत्नी है! एक बेटा है! उन्हें मेरी ज़रूरत है!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "तुम्हें रुकने के लिए और क्या कहना पड़ेगा? भगवान के लिए, अब तो रुक जाओ!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "माफ़ कर दो, ठीक है? मैंने जो भी किया हो, माफ़ कर दो!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "मेरी ज़िंदगी की क़ीमत इस खेल से ज़्यादा है। प्लीज़, मुझ पर रहम करो!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(दीन सिसकियाँ)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "सुनो, य-ये अब ख़त्म होने ही वाला है, है न? तुम्हें सिर्फ़ 25,000 डॉलर चाहिए थे, है न?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "चाकू? धत्त तेरे की! इस सब में मेरी जान लेकर ही चैन मिलेगा, है न?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "हे भगवान, हे भगवान, हे भगवान… मैं इस सबके लायक नहीं हूँ…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "मेरी तरफ़ देखो, हाथ जोड़ता हूँ, ऐसा मत करो!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shakeआ-\\.\\. आह- \\|भाड़ में जाए! \\|दूसरों को तड़पाने में मज़ा आता है, नीच!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…ठीक है फिर। अपने सड़े दिमाग़ में जो घटियापन सूझे, सब मुझ पर आज़मा लो! मुझे अब परवाह नहीं!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "आ… आह… अब और नहीं…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shakeप्लीज़… नहीं हो रहा… मुझसे अब सहा नहीं जाता…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shakeबस मुझे मार डालो… नहीं हो रहा… मैं ये नहीं सह सकता…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(दीन कराहें)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shakeधत्त…! भाड़ में जाओ…! (सिसकते हुए)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shakeतुम… पता है? लगता है तुम्हारे ऐसा करने की वजह मुझे ठीक-ठीक समझ आ गई।\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "तुम्हें समझ आ गया कि तुम्हारे क्लिकों से मुझे जितना ज़्यादा दर्द होगा, तुम्हें उतने ज़्यादा पैसे मिलेंगे।\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "दुनिया का कुछ भला करने चला था। यही सज़ा मिलनी थी। लगता है मैं वही मददगार हूँ, जिसे उसका अपना धंधा चीर रहा है।\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "लगता है हर नेक काम की सज़ा मिलती ही है।\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "लेकिन एक बात सुन लो। तुम्हारी इस हरामज़ादगी पर लानत है।\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "उस «ऑपरेशन» के लिए पैसे जुटाने की बात शुरू से झूठ थी। ये तो नरक के टिकट के लिए पैसे थे।\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "अब ख़ुद पर नाज़ है? इस खून की कमाई से तुम्हारे ठंडे, काले दिल को ज़रा गर्मी मिली?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "देखो, तुम्हारा क्या रूप हो गया है। एक राक्षस। और किसलिए?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "तुम्हें लगता है मेरी ज़िंदगी की कोई क़ीमत नहीं, क्योंकि मैं तुम्हारी स्क्रीन पर बनी कुछ लकीरें और हल्के रंग भर हूँ। लेकिन यह ग़लत है।\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "असल में तुम्हारी कोई हस्ती नहीं। तुम्हारी ही ज़िंदगी बर्बाद हुई है।\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "त-तुम्हारी ज़िंदगी में बस उदासी और अकेलापन है। तुमने सारा ग़ुस्सा मुझ पर उतारा है, क्योंकि मैं पलटकर वार नहीं कर सकता।\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "मुझे यक़ीन है, असल दुनिया में ऐसा करने से डर लगेगा, है न? किसी ऐसे के साथ जो पलटकर वार कर सके?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "इतनी भी साली हिम्मत नहीं कि बाहर जाकर किसी असली इंसान को तड़पाओ?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "ही ही ही… हाँ, मुझे यही लगा था।\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "क्योंकि तुम्हें पता है कि जिसने तुम्हें इस दुनिया में होने लायक समझा, उससे आमना-सामना होते ही बहुत भारी क़ीमत चुकानी होगी।\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "मुझे यक़ीन है, उस कुर्सी पर तुम्हें बड़ा आराम है। उस छोटे-से माउस से बस क्लिक पर क्लिक…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "तुम्हें अच्छी तरह मालूम है कि मेरे साथ तुम्हारे इस सलूक की कोई सज़ा नहीं मिलेगी।\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "ही ही ही, तुम्हारी हालत पर तरस आता है। बस… बस क्लिक करते रहो, इससे बेहतर कुछ है भी नहीं करने को, है न?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "फँसा लिया!"
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "लगता है सचमुच सब कुछ तुम्हारे क़ाबू में है? लगता है ऐसे ही मुझे कोंचते-चुभोते रहना मुमकिन है और मैं बस सहता रहूँगा?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "हद पार हो गई, दोस्त। अब मेरी बारी है।"
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "देखते हैं, जब हमारी जगहें बदलेंगी, तब तुम्हें कितना मज़ा आएगा।"
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "क्लिक करो! ऐसे कि तुम्हारी जान इसी पर टिकी हो, हराम की औलाद!\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "कट! ये हिस्सा छोड़ देते हैं!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shakeतुम-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\Shakeआआआआआआआआआआआआआआ आआआआआआआआआआआआआआ आआआआआआआआआआआआआआहह!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shakeमुझे तुमसे बेइंतहा नफ़रत है! कैसी साली बीमार सोच है तुम्हारी!<br>मैं तुम्हें इसकी क़ीमत चुकवाऊँगा!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shakeमैं- \\|मैं-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "मैं… \\|क्या? मैं कुछ नहीं कर सकता, है न?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "तुम्हारे लिए मैं बस… बस कुछ रंगीन लकीरें हूँ।\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "एक छोटा-सा दयनीय कार्टून, जिसे तड़पाकर तुम्हें अपनी घटिया ज़िंदगी कुछ कम बुरी लग सकती है।\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "मैं जितनी चाहूँ उतनी बकवास कर सकता हूँ, लेकिन… \\|लेकिन…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "लेकिन यहाँ ताक़त तुम्हारे पास है। तुम्हारे लिए मैं बस… बस एक मज़ाक हूँ।\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "और कुछ नहीं।\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "अरे! लगता है ऑपरेशन के लिए जितने पैसे चाहिए थे, उतने जुट गए।"
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "एक और ग्राहक ख़ुश, ज़ाहिर है!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "नहीं… ऐसा नहीं हो सकता…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "प्लीज़, कह दो कि ऐसा नहीं होगा…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…तुम्हारी जीत हुई, ठीक है…? बस म-मुझ पर गोली मत चलाओ…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…ठीक है! ठीक है! ये लो! ले लो! सब ले लो!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "प्लीज़, बस जाओ… जाओ और मुझे अकेला छोड़ दो…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "तुम्हारे लिए अब भी काफ़ी नहीं हुआ? मुझे अब तक कम तड़पाया है?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "प्लीज़… बस… (सिसकते हुए)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“आपकी हालत काफ़ी गंभीर है। मुझे डर है कि ऑपरेशन के सिवा इलाज का कोई रास्ता नहीं है। ख़र्च ज़्यादा आएगा। कुल 25,000 डॉलर।”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]तुम्हारा दिल बैठ जाता है। यह तो नहीं सुनना था। इतने कम वक़्त में इतनी बड़ी रक़म कैसे जुटेगी?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]मन हल्का करने के लिए तुमने गाड़ी निकाल ली। रास्ते में एक अनोखी चीज़ पर नज़र पड़ी।"
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]सड़क के किनारे एक प्यारा-सा ठेला है। उसे चलाने वाला आदमी देखने में मिलनसार लगता है।"
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]एक बात और ध्यान खींचती है। उस आदमी की आवाज़ तुम्हारी आवाज़ से बहुत मिलती है… बल्कि हूबहू वैसी ही है।"
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]उत्सुकता में तुमने गाड़ी किनारे लगाई और ठेले की ओर रुख़ किया।"
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]तुमने गाड़ी में बैठकर उसे आगे बढ़ाया, और हार्वी ने ठेले से हाथ हिलाकर विदा दी।"
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]किसे पता था कि एक दोपहर किसी नेक सामरी पर क्लिक करने से इतने पैसे मिल जाएँगे?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]आख़िर वह पल आ ही गया जिसके लिए तुमने इतनी मेहनत की थी।"
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]अब ऑपरेशन करवाने और ज़िंदगी का यह अध्याय बंद करने का वक़्त है।"
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]और सारे रास्ते अपनी कामयाबी पर गर्व होता है। हाथों पर बहुत ज़्यादा खून लगे बिना जो यह सब हासिल हुआ।"
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]और सारे रास्ते अपनी कामयाबी पर गर्व होता है। हाथों पर खून की एक बूँद लगे बिना जो यह सब हासिल हुआ।"
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{अच्छा अंत"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]तुमने हार्वी का क्षत-विक्षत शरीर ठेले पर छोड़ दिया। बस, इतना काफ़ी है, तुम्हारे मन में आया।"
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]हार्वी को दी गई बेमतलब की यातना तुम्हारे मन पर भारी है,<br>लेकिन कम-से-कम अब तुम्हारे पास ढेर सारा पैसा है।"
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]आख़िर वह पल आ ही गया जिसके लिए तुमने इतनी मेहनत की थी।"
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]तुमने गाड़ी में बैठकर उसे आगे बढ़ा दिया। दिन बहुत लंबा रहा।"
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]ऑपरेशन बिना किसी परेशानी के हो जाता है और बस दो महीने में तुम्हारी सेहत बिल्कुल ठीक हो जाएगी…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]लेकिन बातें हमेशा इतनी आसान नहीं हो सकतीं।"
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]पता चला कि अंग-भंग और गंभीर शारीरिक क्षति की बात हमेशा के लिए दबाई नहीं जा सकती।"
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]पलक झपकते ही अदालत में ख़ुद हार्वी हार्विंगटन से तुम्हारा आमना-सामना है।"
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]उसे पहचानना मुश्किल है, लेकिन भीतर तक उतरती उसकी डरावनी निगाह किसी भी गवाही से ज़्यादा कह देती है।"
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]सारे सबूत तुम्हारी ओर इशारा कर रहे हैं, और लगता है तुम्हारे हिस्से आएगी "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "बड़ी स्वादिष्ट उम्रकैद।"
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{सामान्य अंत"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]गोली की आवाज़ गूँजती है, और इसी के साथ हार्वी नहीं रहा।"
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]तुम्हारी जेबें तुम्हारी मेहनत के फल से भरी हैं। तुम्हारे क़दम वहीं थमे हैं।"
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]चलो, अब उस ऑपरेशन का वक़्त है जिसके लिए इतने समय से पैसे जुटाए थे!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…है न?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]पता चला कि तुम्हें उस ऑपरेशन की असल में कभी ज़रूरत ही नहीं थी।<br>हाँ, हो जाता तो अच्छा था, मगर तुम्हारी जान उस पर निर्भर नहीं थी।"
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]असल में तुम्हें बस आसानी से अमीर बनने का लालच था।"
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]तुमने नाजायज़ कमाई की गड्डियाँ लेकर मिनीवैन में जगह ली और डूबते सूरज की ओर निकलने की तैयारी की।"
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]पुलिस को भनक लगने से पहले दूर निकल जाना ही बेहतर है।"
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{बुरा अंत"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "डीबग बिल्ड यहीं ख़त्म होता है।"
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "बेसब्री से इंतज़ार है कि हार्वी आख़िर कैसा निकलेगा…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…डेक्स्टर!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— खेल के निर्माण में योगदान —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "खेल: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "इंजन: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "डेवलपर: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "कला: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "लेखक: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "बाकी सब कुछ, जिसका नीचे ज़िक्र नहीं है: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "कास्टिंग निर्देशक: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— संगीत —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[शुरुआत]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "संगीतकार: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "सैंपल यहाँ से लिए गए:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[मुख्य धुन]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "संगीतकार: पता नहीं, शायद Kevin McLeod, याद नहीं"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "मगर वैसे भी इस धुन को इस्तेमाल करने के लिए रॉयल्टी नहीं देनी पड़ती"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "संपादन: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[बुरा अंत]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "संगीतकार: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "सैंपल यहाँ से लिए गए:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— आवाज़ देने वाले कलाकार —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "हार्वी हार्विंगटन: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "डॉक्टर फ़ारफ़ेनफ़ार्फ़र: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— प्लगइन —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{पूजा करो"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]बाहर जाएँ"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "सेटिंग्स मेनू से बाहर जाएँ।"
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]सामान्य"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]कुल वॉल्यूम"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "पूरे खेल का वॉल्यूम नियंत्रित करता है।"
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]संगीत का वॉल्यूम"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "बैकग्राउंड संगीत का वॉल्यूम नियंत्रित करता है।"
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]ध्वनि का वॉल्यूम"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "ध्वनि प्रभावों और किरदारों की आवाज़ों का वॉल्यूम नियंत्रित करता है।"
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

@@ -720,19 +720,52 @@ exact pack hash. Runtime receipt `dist/probe.ATsPNMfA/probe-result.json`,
 SHA-256 `725790a56894f39db49e19f3a51711d62d5147c5668236af971f6c3703ad212e`.
 Run with `BLOODMONEY_PROBE_LOCALE=he tests/run-crossOver-probe.command`.
 
-Hindi (`hi`) has a complete working draft in `dist/hi-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`6986547c4d0b9916c35e6f5f06e478d3f0d8d80f0475e08b989185c71acb1ac2`.
-The approved glossary layer SHA-256 is
+Hindi (`hi`) passed editorial review, packaging, and runtime checks with
+201 translations and 13 preserved strings. The approved glossary layer
+SHA-256 is
 `9dbb024e088ef41c5af91648ccaef6060349e939fd1f47b0fcd9ab980a6650c0`.
-The pinned Noto Sans Devanagari face covers all 119 used code points.
-The first CrossOver run found that the scream at `Map001/1/18/86` exceeded
-the 564 px line width. Its original three groups measured 588.7, 588.7 and
-659.4 px. The revised cue keeps three groups and three pauses and shortens
-the repeated letters. The 490-file draft then passed all 168 dialogue rows,
-nine settings strings, intro progression and credits. Runtime receipt
-`dist/hi-author-probe-v2/probe-result.json`, SHA-256
-`e5348d4c7bad22d2d4d8246ed04b957e9c5442e2130b5040d2896fa9819457b3`.
+Independent reviewer `hindi_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce3f-4da4-7253-bb27-4147e1cad0c2`) reviewed the
+[214-ID closure](review/hi-c01.json) and passed the
+[106-ID correction delta](review/hi-c02.json), including 17 edits.
+The scream at `Map001/1/18/86` retains three groups and three pauses,
+with fewer repeated letters to fit the 564 px line width.
+
+Build `dist/hi-55fa10630a916d2f`, pack SHA-256
+`787abc2d732e2fc609f610cd9e44655ee915ee97869f9dcbaf75bc66a9421e9f`.
+The verifier checked all 490 files and all 13 patches match the CrossOver
+probe copy. The pinned Noto Sans Devanagari face covers all 120 used code
+points and loaded in CrossOver. All 168 dialogue rows, nine shaking groups
+and nine settings strings passed layout and direction checks. The intro
+advanced and credits scrolled. Runtime receipt
+`dist/probe.W9EmA7Cn/probe-result.json`, SHA-256
+`a2ebd01ff7651f717f9cc15cc014afdc5b21ccc28a1b38bbc7d3693d9c86d0d0`.
+Run with `BLOODMONEY_PROBE_LOCALE=hi tests/run-crossOver-probe.command`.
+
+Thai (`th`) has a complete working draft in `dist/th-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`4241dc39af9626507730a7e0feb0ffe244b159b09462bd3fb5a408070739a253`.
+The approved glossary layer SHA-256 is
+`a64abd26f121670c9b5d2b94d4c0d208e4c54ab0179138c606c8026a02e2e565`.
+The pinned Noto Sans Thai face covers all 120 used code points. The
+490-file draft passed CrossOver layout and direction checks for 168
+dialogue rows and nine settings strings. The intro advanced and credits
+scrolled. Runtime receipt `dist/th-author-probe/probe-result.json`,
+SHA-256 `f7e02aa9adcfc04ecc77c800fe5f07b62d4563c2a8d93a89a3569beff1e141ca`.
+Editorial review and checks of the reviewed pack are pending.
+
+Filipino (`fil`) has a complete working draft in
+`dist/fil-author-baseline.json` with 198 translations and 16 preserved
+strings, SHA-256
+`e5600bb97462918fe844da95be31c444912763f189bb5f1d3ac33098d4fba0a1`.
+The approved glossary layer SHA-256 is
+`ce9a05968a1c2b6a9a1f3b49409a912976ee0997fd4e68063b358c4c4196db0d`.
+The bundled font profile covers all 66 used code points. The 485-file
+draft passed reinsertion, exact protected-value comparison, and the
+CrossOver check of 168 dialogue rows, intro progression, settings, help,
+and scrolling credits. Runtime receipt
+`dist/fil-author-probe/probe-result.json`, SHA-256
+`0a4ca1ea069732938b610f50fa1ae078888c7119adca129342a5412ea8283071`.
 Editorial review and checks of the reviewed pack are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
