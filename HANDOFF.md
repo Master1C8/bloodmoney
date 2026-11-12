@@ -1103,8 +1103,9 @@ The Sonic installer source was the archived canonical checkout
 `/Volumes/KINGSTONMAC/old projects/The Murder of Sonic the Hedgehog Localization`
 at `d9213cfbc4b650f73be80e46c54a340f26fd941a`. BLOODMONEY! ships a Windows
 installer with the Sonic installer's Win32 sidebar, game-folder picker and
-background worker. The installer embeds a coin-and-drop icon and a separate
-sidebar illustration from `installer/windows/artwork/`. Its translation
+background worker. The installer uses the original window icon declared by
+the game package and a separate sidebar illustration from
+`installer/windows/artwork/`. Its translation
 payload comes from the RPG Maker MV packer. The offline engine keeps an
 original-file backup by SHA-256 and uses a persistent journal to roll back
 interrupted changes. The installer includes all 30 locales and can restore the
