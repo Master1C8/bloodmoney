@@ -255,7 +255,35 @@ changed files match the tested game.
 Runtime receipt `dist/probe.2ajlv1ao/probe-result.json`, SHA-256
 `464938e86f6828f4bea26523d4029d9bfec66dc16a830d1c8d3077fb52384763`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=nl tests/run-crossOver-probe.command`.
-The next text locale is Polish (`pl`).
+
+Polish (`pl`) passed editorial review, packaging, and runtime checks. It
+accounts for 196 translations and 18 preserved strings. The approved glossary
+layer SHA-256 is
+`f558282d919d3ffc6fecd73daee677249710ea6dd43e0ae172bfc47b30ae4864`.
+Harvey uses `złotko` in the pitch, plea, and reversal without assigning
+the player a gender. The full English Doctor credit retains both names
+and the character’s unspecified gender. Independent reviewer
+`polish_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd6a-9e39-7451-8fe1-4d70b3d09f13`) reviewed the
+[214-ID closure](review/pl-c01.json) and passed the
+[31-ID correction delta](review/pl-c02.json).
+
+Build `dist/pl-15ea316128a5edb5`, pack SHA-256
+`67596cf6a58f5353b049ebcab045f22bcebdcaeffeed0dc8aabb8b70c262dd41`.
+All 485 files passed archive verification. The `bundled-latin-extended`
+profile assigns U+0100–017F to the original M+ 1m face. Both shipped faces
+loaded in CrossOver and cover all 92 used code points, including 14 drawn
+from M+ 1m. All 168 dialogue rows fit, including the nine shaking-text
+groups. The introduction advanced and settings, help, and scrolling credits
+rendered. The eight localized files and both font files match the tested game.
+Runtime receipt `dist/probe.5QbJXZlg/probe-result.json`, SHA-256
+`5660ddd2f4b50c7f31e023ee84af75aaf17bc30cd5b0df957287b9a2e6e76a13`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=pl tests/run-crossOver-probe.command`.
+
+Build keys now use the locale pack and packaged file bytes. The packer
+reused all eight previously accepted build folders after matching their
+localized files and verifying the full archive. All nine unit tests passed.
+The next text locale is Czech (`cs`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
