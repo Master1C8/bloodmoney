@@ -448,5 +448,31 @@ from all five samples without missing glyphs and recorded a different glyph
 sequence from isolated code-point rendering.
 Diagnostic `dist/shaping-font-diagnostics.json`, SHA-256
 `70f720a01c1f2b039b6a52d3b5df29a4f37bb018f2fb797ad776b8e913774456`.
-Joining, bidirectional order, word wrapping, and progression in the game
-remain unverified for these scripts.
+
+Run `BLOODMONEY_PROBE_MODE=renderer-shaping tests/run-crossOver-probe.command`
+with the pinned shaping fonts staged. In CrossOver, the probe drew complete
+synthetic text runs into the actual message, help, and scrolling-window
+bitmaps. All 15 complete-run rasters differed from isolated character
+drawing. Arabic, Persian, and Hebrew also produced different rasters under
+right-to-left and left-to-right Canvas direction with the same right
+alignment. The test compares the rendered pixels and measures their bounds.
+It does not trace the visual order of individual spans within each run.
+
+| Locale | Message line | Help line | Credit line |
+| --- | --- | --- | --- |
+| `ar` | 36 px | 42 px | 36 px |
+| `fa` | 48 px | 52 px | 48 px |
+| `he` | 36 px | 40 px | 36 px |
+| `hi` | 40 px | 44 px | 40 px |
+| `th` | 42 px | 48 px | 42 px |
+
+Each value is the tested line height for one sample. The engine’s original
+36 px height leaves insufficient space for several samples. The probe uses
+the measured ink bounds and the MV baseline formula to test the larger
+heights. Runtime receipt `dist/probe.EcI3lJqE/probe-result.json`, SHA-256
+`6ffe2a71c9731412be16fecf210921472de63bafff6e0c161d591c8076b27c79`.
+Probe source SHA-256 `d63e03cc67ac87126204494999cdbb190dd944b8a8865d9eb20bcae5f18c8fa1`.
+The next gate is integration with the event interpreter and window layout,
+including line breaking, pagination, progression, inline styles, and
+shaking text. Verify the order of mixed-direction spans and full-corpus
+metrics before accepting these locales.

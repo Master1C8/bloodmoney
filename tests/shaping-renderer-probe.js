@@ -1,0 +1,152 @@
+/* Whole-run feasibility check. Loaded only by the isolated CrossOver probe. */
+(() => {
+    const fs = require("fs");
+    const path = require("path");
+    const crypto = require("crypto");
+    const www = path.dirname(process.mainModule.filename);
+    const output = path.resolve(www, "..", "probe-result.json");
+    const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
+    const samples = {
+        ar: ["Arabic", "rtl", "اختبار: مَرْحَبًا، 25 000 $ (ABC)"],
+        fa: ["Arabic", "rtl", "آزمایش: می‌روم، ۲۵٬۰۰۰ $ (ABC)"],
+        he: ["Hebrew", "rtl", "בדיקה: שָׁלוֹם, 25 000 $ (ABC)"],
+        hi: ["Devanagari", "ltr", "हिन्दी क्ष कि कृ 25 000 ₹ (ABC)"],
+        th: ["Thai", "ltr", "น้ำ เก้า กุ้ง 25 000 ฿ (ABC)"]
+    };
+
+    function write() {
+        fs.writeFileSync(output, JSON.stringify(result, null, 2) + "\n");
+    }
+    async function wait(label, predicate) {
+        const end = Date.now() + 120000;
+        while (Date.now() < end) {
+            const value = predicate();
+            if (value) return value;
+            await new Promise(resolve => setTimeout(resolve, 100));
+        }
+        throw new Error("Timed out: " + label);
+    }
+    function ink(bitmap) {
+        const { width, height } = bitmap;
+        const pixels = bitmap._context.getImageData(0, 0, width, height).data;
+        let left = width, right = -1, top = height, bottom = -1;
+        for (let y = 0; y < height; y++) {
+            for (let x = 0; x < width; x++) {
+                if (pixels[(y * width + x) * 4 + 3]) {
+                    left = Math.min(left, x);
+                    right = Math.max(right, x);
+                    top = Math.min(top, y);
+                    bottom = Math.max(bottom, y);
+                }
+            }
+        }
+        return {
+            bounds: [left, top, right, bottom],
+            sha256: crypto.createHash("sha256").update(Buffer.from(pixels)).digest("hex")
+        };
+    }
+    function checkSurface(window, text, direction, family) {
+        const bitmap = window.contents;
+        const context = bitmap._context;
+        bitmap.fontFace = family;
+        bitmap.fontSize = window.standardFontSize();
+        const stockHeight = window.lineHeight();
+        const padding = 12;
+        const sampleY = 8;
+        const width = bitmap.width - padding * 2;
+        const align = direction === "rtl" ? "right" : "left";
+        const wholeWidth = bitmap.measureTextWidth(text);
+        const parts = Array.from(text);
+        const partWidths = parts.map(part => bitmap.measureTextWidth(part));
+        const isolatedWidth = partWidths.reduce((sum, advance) => sum + advance, 0);
+        if (wholeWidth >= width || isolatedWidth >= width) {
+            throw new Error("Sample exceeds available width: " + JSON.stringify({ family, width, wholeWidth, isolatedWidth }));
+        }
+        function capture() {
+            const sample = ink(bitmap);
+            sample.bounds[1] -= sampleY;
+            sample.bounds[3] -= sampleY;
+            return sample;
+        }
+        function whole(readingDirection, height) {
+            bitmap.clear();
+            context.direction = readingDirection;
+            bitmap.drawText(text, padding, sampleY, width, height, align);
+            return capture();
+        }
+        const savedDirection = context.direction;
+        try {
+            const stock = whole(direction, stockHeight);
+            const fitsStock = stock.bounds[1] > 0 && stock.bounds[3] < stockHeight - 1;
+            // MV places the baseline halfway through the line-height change.
+            // Leave two pixels above and below the measured ink.
+            const extra = fitsStock ? 0 : 2 * Math.max(2 - stock.bounds[1], stock.bounds[3] - stockHeight + 3);
+            const lineHeight = stockHeight + extra;
+            if (sampleY + lineHeight > bitmap.height) throw new Error("Sample line exceeds bitmap height");
+            bitmap.clear();
+            context.direction = "ltr";
+            let x = direction === "rtl" ? bitmap.width - padding - isolatedWidth : padding;
+            for (const [i, part] of parts.entries()) {
+                bitmap.drawText(part, x, sampleY, Math.max(1, partWidths[i] * 2), lineHeight, "left");
+                x += partWidths[i];
+            }
+            const isolated = capture();
+            const opposite = direction === "rtl" ? whole("ltr", lineHeight) : null;
+            const shaped = whole(direction, lineHeight);
+            const [left, top, right, bottom] = shaped.bounds;
+            if (right < left || left <= 0 || right >= bitmap.width - 1 ||
+                top <= 0 || bottom >= lineHeight - 1 ||
+                shaped.sha256 === isolated.sha256 || shaped.sha256 === opposite?.sha256) {
+                throw new Error("Whole-run check failed: " +
+                    JSON.stringify({ direction, family, lineHeight, shaped, isolated, opposite }));
+            }
+            return { direction, fontSize: bitmap.fontSize, lineHeight, wholeWidth, isolatedWidth,
+                stockLine: { height: stockHeight, bounds: stock.bounds, fits: fitsStock }, shaped, isolated, opposite };
+        } finally {
+            context.direction = savedDirection;
+        }
+    }
+
+    async function run() {
+        const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
+            SceneManager._sceneStarted && SceneManager._scene);
+        result.renderer = Graphics.isWebGL() ? "WebGL" : "Canvas";
+        result.viewport = [Graphics.width, Graphics.height];
+        title.commandNewGame();
+        const scene = await wait("game windows", () => SceneManager._scene instanceof Scene_Map &&
+            SceneManager._sceneStarted && SceneManager._scene._messageWindow && SceneManager._scene);
+        $gameMap.event(1)?.erase();
+        $gameMap._interpreter.clear();
+        scene._messageWindow.terminateMessage();
+        const scroll = scene._scrollTextWindow;
+        $gameMessage.setScroll(2, false);
+        $gameMessage.add("Line one\nLine two");
+        scroll.startMessage();
+        const windows = { dialogue: scene._messageWindow, help: new Window_Help(2), credits: scroll };
+        const fonts = new Map();
+        result.samples = {};
+        for (const [locale, [script, direction, text]] of Object.entries(samples)) {
+            if (!fonts.has(script)) {
+                const face = new FontFace("Probe" + script, "url(fonts/NotoSans" + script + ".ttf)");
+                await face.load();
+                document.fonts.add(face);
+                fonts.set(script, face);
+            }
+            const face = fonts.get(script);
+            const records = {};
+            for (const [surface, window] of Object.entries(windows)) {
+                records[surface] = checkSurface(window, text, direction, face.family);
+            }
+            result.samples[locale] = records;
+        }
+        result.status = "pass";
+    }
+    write();
+    run().catch(error => {
+        result.status = "fail";
+        result.error = String(error.stack || error);
+    }).finally(() => {
+        write();
+        nw.App.quit();
+    });
+})();

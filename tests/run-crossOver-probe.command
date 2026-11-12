@@ -8,6 +8,7 @@ mode="${BLOODMONEY_PROBE_MODE:-localization}"
 case "$mode" in
     localization) script=tests/runtime-probe.js ;;
     renderer|renderer-cjk) script=tests/script-renderer-probe.js ;;
+    renderer-shaping) script=tests/shaping-renderer-probe.js ;;
     *) printf 'Unknown probe mode\n' >&2; exit 2 ;;
 esac
 probe=$(mktemp -d "$PWD/dist/probe.XXXXXXXX")
@@ -34,16 +35,22 @@ if page.count("</body>") != 1:
 index.write_text(page.replace("</body>", '<script src="runtime-probe.js"></script></body>'))
 shutil.copy2(script, probe / "www/runtime-probe.js")
 shutil.copy2(pack, probe / "www/probe-pack.json")
-if sys.argv[5] == "renderer-cjk":
-    manifest = json.loads(Path("renderers/cjk-fonts.json").read_bytes())
-    for record in (*manifest["fonts"].values(), manifest["license"]):
+def stage_fonts(manifest, records):
+    for record in records:
         asset = Path(manifest["directory"]) / record["file"]
         payload = asset.read_bytes()
         if hashlib.sha256(payload).hexdigest() != record["sha256"]:
-            raise ValueError(f"Unexpected CJK font input: {asset}")
+            raise ValueError(f"Unexpected probe font input: {asset}")
         (probe / "www/fonts" / asset.name).write_bytes(payload)
+
+if sys.argv[5] == "renderer-cjk":
+    manifest = json.loads(Path("renderers/cjk-fonts.json").read_bytes())
+    stage_fonts(manifest, (*manifest["fonts"].values(), manifest["license"]))
     for renderer in ("cjk-lines.js", "cjk-message.js"):
         shutil.copy2("renderers/" + renderer, probe / "www" / renderer)
+elif sys.argv[5] == "renderer-shaping":
+    manifest = json.loads(Path("renderers/shaping-fonts.json").read_bytes())
+    stage_fonts(manifest, (record for script in manifest["scripts"].values() for record in script.values()))
 PY
 printf 'Probe working folder: %s\n' "$probe"
 windows_game="Z:${probe//\//\\}"
