@@ -283,7 +283,31 @@ Run local QA with `BLOODMONEY_PROBE_LOCALE=pl tests/run-crossOver-probe.command`
 Build keys now use the locale pack and packaged file bytes. The packer
 reused all eight previously accepted build folders after matching their
 localized files and verifying the full archive. All nine unit tests passed.
-The next text locale is Czech (`cs`).
+
+Czech (`cs`) passed editorial review, packaging, and runtime checks. It
+accounts for 195 translations and 19 preserved strings. The approved glossary
+layer SHA-256 is
+`81236780c32ff7c572973f53d50dd61f885951d5bc1182e4886dca36e258f60e`.
+Harvey uses `zlatíčko` in the pitch, plea, and reversal. The full English
+Doctor credit retains both names and the character’s unspecified gender.
+The final sales line refers to satisfaction with Harvey’s services, so it
+also fits the route where the player reaches the threshold without a purchase.
+Independent reviewer `czech_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd79-0652-7f32-b40b-5b561ed07916`) reviewed the
+[214-ID closure](review/cs-c01.json), [22-ID correction delta](review/cs-c02.json),
+and passed the [two-ID final delta](review/cs-c03.json).
+
+Build `dist/cs-4f3b3cc247db0d3e`, pack SHA-256
+`71de91b5f90a384554bc41d5e74e3a7882f94610e12ac6e2c38d66fe77442f35`.
+All 485 files passed archive verification. CrossOver loaded both game fonts
+and their assigned ranges cover all 98 used code points, including 14 drawn
+from M+ 1m. All 168 dialogue rows fit, including nine shaking-text groups.
+The introduction advanced and settings, help, and scrolling credits rendered.
+The eight localized files and both font files match the tested game.
+Runtime receipt `dist/probe.aBzBqaJW/probe-result.json`, SHA-256
+`551139ca06f62d71ad872224222f7bee3fd4aaf00a2350818a54de0c97b9a9d3`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=cs tests/run-crossOver-probe.command`.
+The next text locale is Japanese (`ja`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -391,5 +415,10 @@ The translated CJK packs still need corpus coverage and player-build QA.
 The next shaped-script probe has [pinned Noto font inputs](renderers/shaping-fonts.json)
 for Arabic and Persian, Hebrew, Hindi, and Thai. Font and license bytes match
 the manifest. Their cmaps cover the five synthetic samples, including mixed
-Latin text, numerals, and diacritics. Joining, bidirectional order, word
-wrapping, and progression in the game remain unverified for these scripts.
+Latin text, numerals, and diacritics. A local HarfBuzz comparison shaped words
+from all five samples without missing glyphs and recorded a different glyph
+sequence from isolated code-point rendering.
+Diagnostic `dist/shaping-font-diagnostics.json`, SHA-256
+`70f720a01c1f2b039b6a52d3b5df29a4f37bb018f2fb797ad776b8e913774456`.
+Joining, bidirectional order, word wrapping, and progression in the game
+remain unverified for these scripts.
