@@ -435,8 +435,13 @@ done:
 
 static void launchGame(HWND window) {
     wchar_t executable[MAX_PATH];
+    HMODULE ntdll = GetModuleHandleW(L"ntdll.dll");
+    const wchar_t *parameters = NULL;
+    if (ntdll && GetProcAddress(ntdll, "wine_get_version")) {
+        parameters = L"--disable-direct-composition --use-angle=d3d11 --in-process-gpu";
+    }
     if (_snwprintf_s(executable, MAX_PATH, _TRUNCATE, L"%ls\\BLOODMONEY!.exe", selectedGamePath) < 0
-        || (INT_PTR)ShellExecuteW(window, L"open", executable, NULL, selectedGamePath, SW_SHOWNORMAL) <= 32) {
+        || (INT_PTR)ShellExecuteW(window, L"open", executable, parameters, selectedGamePath, SW_SHOWNORMAL) <= 32) {
         wcscpy_s(statusMessage, 1024, L"Could not launch BLOODMONEY! from the game folder.");
         InvalidateRect(window, NULL, FALSE);
     }

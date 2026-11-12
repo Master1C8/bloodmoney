@@ -87,6 +87,10 @@ installer and pick from its 30 languages. To return to English, pick
 will change, stores originals locally for restoration, and recovers interrupted
 switches when it next runs. It leaves saves, voices, and artwork in place.
 
+In CrossOver, select **DXVK** under the bottle's **Advanced Settings → Graphics**
+before launching the game. The installer supplies the game's graphics flags
+when it detects Wine.
+
 The build script cross-compiles for Windows using Go 1.26 or later, Python 3,
 ImageMagick, and the x86-64 MinGW compiler and resource compiler. Stage the
 pinned font files listed above and use the verified itch.io Windows ZIP.

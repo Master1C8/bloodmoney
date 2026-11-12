@@ -1149,6 +1149,12 @@ CrossOver discovery found the existing Russian game at
 `C:\Program Files\BLOODMONEY\Click Me`. The adoption, switch to French and
 restoration to English were checked on a disposable copy.
 
+For CrossOver launches, the installer passes the game's window graphics flags
+when it detects Wine. The BLOODMONEY bottle uses DXVK. A relaunch using the
+same Windows shell call and flags rendered the title menu in the Russian
+installation. A launch with the flags and the previous graphics backend
+remained blank.
+
 The installer artwork update was checked in Windows 11 ARM64 under Parallels
 using the rebuilt ZIP. Windows loaded all six icon sizes and the separate
 sidebar bitmap, and the installer window showed both assets. The rebuilt ZIP
