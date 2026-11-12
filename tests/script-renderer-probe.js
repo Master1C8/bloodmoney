@@ -76,44 +76,31 @@
         };
     }
     function finishMessage(message, id) {
+        const pages = [message.contents];
+        let pausedBetweenPages = false;
         for (let step = 0; message._textState; step++) {
             if (step >= 2048) throw new Error("Dialogue stalled: " + id);
             message.pause = false;
             message._waitCount = 0;
             message._showFast = true;
             message.updateMessage();
+            if (message.pause && message._textState) pausedBetweenPages = true;
+            if (message.contents !== pages[pages.length - 1]) pages.push(message.contents);
         }
+        return { pages, pausedBetweenPages };
     }
     function checkControlledDialogue(message, id, sample) {
         const prefix = sample.slice(0, 8);
         const text = "\\C[1]\\{" + prefix + "\\}\\.\\I[80]" + sample.slice(8) + "\\|";
         message.terminateMessage();
         $gameMessage.addText(text);
+        const original = message.convertEscapeCharacters($gameMessage.allText());
         message.startMessage();
         const state = message._textState;
-        const original = state.text;
         const size = message.contents.fontSize;
-        const measure = (segment, fontSize) => {
-            message.contents.fontSize = fontSize;
-            return Array.from(segment).reduce((width, char) => width + message.textWidth(char), 0);
-        };
-        try {
-            state.text = wrapping.wrapCjkEscapedText(original, message.contentsWidth() - state.left, {
-                size,
-                resize: (fontSize, bigger) => bigger
-                    ? Math.min(fontSize + Number(Yanfly.Param.MSGFontSizeChange), Yanfly.Param.MSGFontChangeMax)
-                    : Math.max(fontSize - Number(Yanfly.Param.MSGFontSizeChange), Yanfly.Param.MSGFontChangeMin),
-                measure,
-                iconWidth: Window_Base._iconWidth + 4
-            });
-        } finally {
-            message.contents.fontSize = size;
-        }
         if (state.text.replace(/\n/g, "") !== original.replace(/\n/g, "")) {
             throw new Error("CJK wrap altered escaped text: " + id);
         }
-        state.height = message.calcTextHeight(state, false);
-        message._wordWrap = false;
         const bitmap = message.contents;
         const waits = [];
         const icons = [];
@@ -154,6 +141,22 @@
         }
         return { ...layout, sizes, color, colorControls, icons, waits };
     }
+    function checkPaginatedDialogue(message, id, sample) {
+        const raw = sample + "<br>" + sample + "<br>" + sample;
+        message.terminateMessage();
+        $gameMessage.addText(raw);
+        message.startMessage();
+        const { pages, pausedBetweenPages } = finishMessage(message, id + " across pages");
+        const runs = pages.flatMap(bitmap => draws.get(bitmap) || []);
+        const visible = runs.map(run => run.text).join("").replace(/\s/g, "");
+        const rightEdges = pages.map(bitmap =>
+            Math.max(0, ...(draws.get(bitmap) || []).map(run => run.x + run.width)));
+        if (visible !== sample.repeat(3).replace(/\s/g, "") || !pausedBetweenPages ||
+            pages.length < 2 || rightEdges.some((edge, i) => edge > pages[i].width + 1)) {
+            throw new Error("CJK pagination failed: " + JSON.stringify({ id, visible, rightEdges, pausedBetweenPages }));
+        }
+        return { pages: pages.length, pausedBetweenPages, rightEdges };
+    }
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title && SceneManager._sceneStarted && SceneManager._scene);
         result.viewport = [Graphics.width, Graphics.height];
@@ -167,6 +170,10 @@
         const help = new Window_Help(2);
         const scroll = scene._scrollTextWindow;
         $gameSystem._messageWidth = 612;
+        if (wrap) {
+            const { installCjkMessageWrapping } = require(path.join(www, "cjk-message.js"));
+            installCjkMessageWrapping(Window_Message, Window_Base, Yanfly.Param);
+        }
         result.samples = {};
         const fixtures = wrap ? Object.entries(wrapSamples) :
             Object.entries(samples).map(([id, sample]) => [id, [null, sample]]);
@@ -191,10 +198,6 @@
             message.terminateMessage();
             $gameMessage.addText(sample);
             message.startMessage();
-            if (wrap) {
-                message._wordWrap = false;
-                message._textState.text = prepared(message, message.newLineX());
-            }
             finishMessage(message, id);
             const dialogue = describe(message.contents, sample);
             draws.delete(help.contents);
@@ -214,7 +217,8 @@
                     }
                 }
                 result.samples[id] = { dialogue, optionsHelp, credits,
-                    controlledDialogue: checkControlledDialogue(message, id, controlledSamples[id]) };
+                    controlledDialogue: checkControlledDialogue(message, id, controlledSamples[id]),
+                    paginatedDialogue: checkPaginatedDialogue(message, id, controlledSamples[id]) };
                 for (const face of document.fonts) {
                     if (face.family === "ProbeCJK") document.fonts.delete(face);
                 }

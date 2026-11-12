@@ -210,7 +210,30 @@ and complete story playthroughs remain outside this check.
 Runtime receipt `dist/probe.6Dqraf2U/probe-result.json`, SHA-256
 `396e6d76da091b3a2a95fb41df0b9d62a3e9e5a3a4063fe1ae5b01437722698e`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=de tests/run-crossOver-probe.command`.
-The next text locale is Italian (`it`).
+
+Italian (`it`) passed editorial review, packaging, and runtime checks. It
+accounts for 194 translations and 20 preserved strings. The approved Italian
+glossary layer SHA-256 is
+`9f3bf3262ad772556c2f8231a2da2a7f70e4c8bb60db1bbad2a94da8404550e3`.
+Harvey’s fake-out uses « Ci hai creduto, eh? » to convey the deception without
+gendered agreement. The English Doctor credit preserves the full name and
+unspecified gender. Independent reviewer `italian_diff_review` (`gpt-6.1-sol`,
+high, session `01a1cd50-e6b4-7993-a3ff-e6b371dcb196`) reviewed the
+[214-ID closure](review/it-c01.json) and passed the
+[17-ID correction delta](review/it-c02.json).
+
+Build `dist/it-c1df20a977a0c4ac`, pack SHA-256
+`f7b1548acecae37611cf977dc57333f8687580c7153313ea39ad1b59865cb4ff`.
+All 485 files passed archive verification. The original Comic Kids face
+covers all 86 printable code points. CrossOver rendered 168 dialogue rows
+including nine shaking-text groups without overflow or extra pages, advanced
+the introduction, and displayed settings, help, and scrolling credits. All
+seven changed files match the tested game. Complete story playthroughs remain
+outside the probe.
+Runtime receipt `dist/probe.HV4gZLl0/probe-result.json`, SHA-256
+`ff3571bcf76762ebbc5334fdfaf891087a7068ef4395cbd155963116f116acb6`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=it tests/run-crossOver-probe.command`.
+The next text locale is Dutch (`nl`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -269,8 +292,15 @@ Runtime receipt `dist/probe.tZQdd0nb/probe-result.json`, SHA-256
 `aa484b927826a487fb6dded8f2596ecce4cac0a12974a58c3a00486a419d87f1`.
 Probe source SHA-256 `07ed14a4d2f47e34c39329a09b14c5e38fc441abbc72e71fffb3969fb4390f7f`.
 Wrapper SHA-256 `6ab8fe96a40dd0c46f45ca27203e2dc26818748fbd0537ac97ae54925991c11d`.
-This probe inserts wrapping after the game converts escape codes. Player build
-integration still needs font binding, message and menu hooks, and verification
-of pagination, shake rendering, and all translated rows. A longer styled
-fixture crossed the page boundary at this width, so the single-page fixture
-does not establish style continuity across pages.
+The [CJK message hook](renderers/cjk-message.js) now wraps the converted
+text through the game’s normal message-window entry point in the isolated
+probe. The four controlled single-page fixtures still passed. Longer samples
+using the game’s explicit line-break marker rendered in order across two pages
+for each locale. The game paused at the page break and every page fit the
+576 px window. These pagination samples use the standard font size throughout.
+Runtime receipt `dist/probe.OXaXo1bL/probe-result.json`, SHA-256
+`8950b1d0f132a432652355b58202954f300d3fad2c826b10178e37f8b6805a2d`.
+Probe source SHA-256 `fc058827481969112cc2b1e70b9a3f53c10797de10f5281615d1e6d546e993dc`.
+Message hook SHA-256 `9fcb50680c87345b08eecd066846f39e7d0512a121a79eab20bac0c1bea556ad`.
+Player packaging, help and credit hooks, shaking text, and layout of the
+translated corpus remain open.

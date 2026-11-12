@@ -42,7 +42,8 @@ if sys.argv[5] == "renderer-cjk":
         if hashlib.sha256(payload).hexdigest() != record["sha256"]:
             raise ValueError(f"Unexpected CJK font input: {asset}")
         (probe / "www/fonts" / asset.name).write_bytes(payload)
-    shutil.copy2("renderers/cjk-lines.js", probe / "www/cjk-lines.js")
+    for renderer in ("cjk-lines.js", "cjk-message.js"):
+        shutil.copy2("renderers/" + renderer, probe / "www" / renderer)
 PY
 printf 'Probe working folder: %s\n' "$probe"
 windows_game="Z:${probe//\//\\}"
