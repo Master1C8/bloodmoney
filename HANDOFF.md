@@ -458,14 +458,37 @@ and shaking sprite draws in their original order. Probe source SHA-256
 `b214f6ddc2b04a5ca892ef927da69754ea562fcd9207e46eed0d179b048de220`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=uk tests/run-crossOver-probe.command`.
 
-Bulgarian (`bg`) has a complete working draft in `dist/bg-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`7b050e76600446753e0ee6e9fc4aa19aecb75f9e8f1f5fd99d843a5500f593e6`.
+Bulgarian (`bg`) passed editorial review, packaging, and runtime checks
+with 201 translations and 13 preserved strings.
 The approved glossary layer SHA-256 is
 `c5c373eb95287e730f08efd818343b7f3fa08811bce8f9a5d52a116a94da2ede`.
+The pack uses `приятелче` in the pitch, plea, and reversal and preserves
+neutral player and doctor wording. All four amounts use a nonbreaking
+separator. The courtroom fragments join with one space. Independent reviewer
+`bulgarian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdcb-fea3-7541-a81d-f5906ae8d138`) reviewed the
+[214-ID closure](review/bg-c01.json) and passed the
+[28-ID correction delta](review/bg-c02.json), including six corrections.
+
+Build `dist/bg-ba4c24afbf689aeb`, pack SHA-256
+`1e2927f918eae151f9bc26de70ea74ad05405480a92bee5c5b7f761f54754fbe`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover
+all 120 used code points. CrossOver rendered 168 dialogue rows and nine
+shaking groups with no overflow, extra pages, or drawing-order errors.
+The intro advanced, settings and help displayed, and credits scrolled.
+All eight patched files match the tested game.
+Runtime receipt `dist/probe.6ge00yY9/probe-result.json`, SHA-256
+`98ec6b4a4600e17e32972f8370f9552768a0acfdef9ba7b66b7d961c544cf0ae`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=bg tests/run-crossOver-probe.command`.
+
+Serbian (`sr`) has a complete working draft in `dist/sr-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`10b152ab65f5f4e436c3b804d71a6ab384bc0eb5ad15d3789e84012c6d03b7d9`.
+The approved glossary layer SHA-256 is
+`67e8587ae8b98808225b5fb8d62ed5d1d9a9ae2da6925dd1d277b220c214103e`.
 The draft passed in-memory reinsertion and protected-value comparison.
 The bundled Cyrillic profile covers all 121 used code points. Next is
-the Bulgarian author audit, independent review, and CrossOver verification.
+the Serbian author audit, independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
