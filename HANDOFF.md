@@ -99,19 +99,28 @@ entry IDs, terms, and meanings against the reviewed translation file
 
 The active local delivery covers all 30 locale IDs in VN Revival's reviewed
 BLOODMONEY! glossary catalog. The verified Russian pack above is retained.
-Spanish for Spain (`es`) is the first additional locale. Its draft accounts for
-all 214 inventory IDs, with 197 translations and 17 intentionally preserved
-strings. Its approved 41-entry glossary layer SHA-256 is
+Spanish for Spain (`es`) has passed local editorial, build and runtime checks.
+All 214 inventory IDs are accounted for with 197 translations and 17 preserved
+strings. The approved 41-entry glossary layer SHA-256 is
 `b0bcde8d0c267992dd245fc47c02d677f3496a67722f37467609c7b73d7414c0`.
-Build `dist/es-bf57e21099e11b8d` uses the stock Latin glyphs and the bundled
-M+ 1m ellipsis. Every drafted code point is covered by those shipped faces.
-The Spanish draft passed the asset verifier and actual CrossOver QA for settings,
-introduction and dialogue advancement, 168 dialogue rows with no overflow or
-extra pages, and scrolling credits. All eight patched files match the player
-build. Runtime receipt `dist/probe.sov8yLkv/probe-result.json`, SHA-256
-`cdd0cbc2a8712744f2834b8c57cc349ea239eabfb2eb1c42f1f4886f2b29f9c6`. Author and independent
-editorial acceptance are pending. Game QA uses
+The author reviewed the entire pack. Independent reviewer `spanish_diff_review`
+(`gpt-6.1-sol`, high, session `01a1cd1e-2f03-7ac1-b727-32a72faca573`)
+reviewed the [76-ID closure](review/es-c01.json), the
+[14-ID correction delta](review/es-c02.json), and the
+[three-ID final delta](review/es-c03.json), which passed.
+
+Build `dist/es-21b61c9c806a5673` has pack SHA-256
+`faac33918a7e2d258f283152c4e480dd3ef6f85cde30ce3215342dfe7bb320ef`. The verifier checked all 485 files. The bundled
+Latin and M+ 1m faces cover the pack. CrossOver rendered 168 dialogue rows
+without overflow or extra pages, advanced the introduction, and displayed
+settings, help, and scrolling credits. Its eight localized files match the
+player build byte for byte. Runtime receipt `dist/probe.ULQikw4q/probe-result.json`, SHA-256
+`cdd0cbc2a8712744f2834b8c57cc349ea239eabfb2eb1c42f1f4886f2b29f9c6`. Run local QA with
 `BLOODMONEY_PROBE_LOCALE=es tests/run-crossOver-probe.command`.
+
+The locale picker is `Launch BLOODMONEY Localized.command`. The Russian
+shortcut uses the same launcher and selects `ru` directly. The next locale
+is Spanish for Latin America (`es-419`) with its own glossary and review.
 
 The initial script probe ran the actual RPG Maker MV 1.6.1 message, options help
 and scroll windows under NW.js 0.100.0 in CrossOver at 1280 × 720. Its source
@@ -127,6 +136,11 @@ The measurements expose failures in the unadapted renderer.
 | `de es es-419 fil fr id it nl pt-BR sw` | Synthetic Latin drew in order on the three surfaces. Check each pack against bundled font coverage and final line lengths. |
 | `cs hu pl ro tr vi` | Latin and Vietnamese sample text drew in order, but the stock Latin face lacks characters used in the samples. The bundled M+ 1m covers the tested characters. Bind and verify a suitable face for each pack. |
 | `el bg ru sr uk` | Greek and Cyrillic samples drew in order. The bundled M+ 1m covers the sampled characters. The Russian profile is already verified. Extend and verify explicit coverage for the other locales. |
-| `ja ko zh zh-TW` | Short strings reached the three bitmaps. M+ 1m lacks sampled Simplified Chinese, Traditional Chinese and Korean glyphs. The engine wraps only at spaces. Verify each font and test narrow wrapping on natural CJK text. |
+| `ja ko zh zh-TW` | Short strings reached the three bitmaps. M+ 1m lacks sampled Simplified Chinese, Traditional Chinese and Korean glyphs. The narrow-window probe measured 1288 px for unspaced Chinese and 1540 px for unspaced Japanese in a 576 px dialogue bitmap. Both stayed on one line. The Latin control wrapped to three lines and fit. Add CJK-aware wrapping and verify a covering font for each locale. |
 | `th hi` | Thai produced 28 draw calls for 23 graphemes. Devanagari produced 38 for 25. Both fonts lack the sampled script characters. Require shaped runs, proper line breaking and a covering font before translation. |
 | `ar fa he` | The game drew logical character order at increasing x positions. Joining, marks and visual bidi order need a renderer adapter. Both fonts lack sampled characters in these scripts. Verify shaped RTL text with embedded numerals and Latin text. |
+
+The narrow-window receipt is `dist/probe.lvcjT1Yc/probe-result.json`, SHA-256
+`9b06f4ee22164a256ad457e20f0c8bd928d6afb39cd3bcf740aaf8078287b2ad`.
+Its exact probe source SHA-256 is
+`2ffb32d7ce1f3d9ab9749cc5b85adf35ef3250e3a6ab04844c4785f8ddd250fd`.

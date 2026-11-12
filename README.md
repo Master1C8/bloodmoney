@@ -19,6 +19,8 @@ python3 localize.py verify --archive "$BLOODMONEY_ARCHIVE" --locale ru
 ```
 
 On this Mac, open **Launch BLOODMONEY Russian.command** after building.
+Use **Launch BLOODMONEY Localized.command** to choose another built locale.
+From Terminal, pass a locale code as the first argument to select it directly.
 It uses the existing BLOODMONEY CrossOver bottle and the same graphics settings
 as the English launcher. The Russian installation has its own NW.js profile and
 game save directory. Allow time for the initial CrossOver start and game asset

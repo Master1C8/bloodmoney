@@ -82,7 +82,7 @@
     },
     "Map001/1/5/35": {
       "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
-      "target": "Vaya, eh… ¡Ya estás pasando el límite de lo que puedo aguantar!\\|"
+      "target": "Vaya, eh… ¡Ya estás rebasando mi umbral del dolor!\\|"
     },
     "Map001/1/5/50": {
       "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
@@ -158,7 +158,7 @@
     },
     "Map001/1/8/87": {
       "source": "Each hit... each one feels so real! What's happening to me?\\|",
-      "target": "Cada golpe… ¡Cada golpe se siente tan real! ¿Qué me está pasando?\\|"
+      "target": "Cada golpe… ¡Noto cada golpe de verdad! ¿Qué me está pasando?\\|"
     },
     "Map001/1/8/103": {
       "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
@@ -374,7 +374,7 @@
     },
     "Map001/1/17/162": {
       "source": "But let me tell you something, you twisted son of a bitch.\\|",
-      "target": "Pero te voy a decir una cosa, pedazo de mierda.\\|"
+      "target": "Pero te voy a decir una cosa, pedazo de mierda con la mente retorcida.\\|"
     },
     "Map001/1/17/178": {
       "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
@@ -382,7 +382,7 @@
     },
     "Map001/1/17/194": {
       "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
-      "target": "¿Ahora te sientes mejor con lo que has hecho? ¿Te calienta este dinero manchado de sangre ese corazón negro y frío que tienes?\\|"
+      "target": "¿Ahora te sientes bien con quien eres? ¿Te calienta este dinero manchado de sangre ese corazón negro y frío que tienes?\\|"
     },
     "Map001/1/17/210": {
       "source": "Look at what you've become. A monster. And for what?",
@@ -414,15 +414,15 @@
     },
     "Map001/1/17/310": {
       "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
-      "target": "Porque sabes que lo pagarías caro si tuvieras delante a lo que sea que decidió que merecías existir en este mundo.\\|"
+      "target": "Porque sabes que lo pagarías caro si te encontraras cara a cara con lo que sea que tuvo a bien dejarte existir en este mundo.\\|"
     },
     "Map001/1/17/326": {
       "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
-      "target": "Seguro que se está de maravilla en esa silla tuya, haciendo clic con el ratoncito…\\|"
+      "target": "Seguro que estás de maravilla en esa silla tuya, haciendo clic con el ratoncito…\\|"
     },
     "Map001/1/17/330": {
       "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
-      "target": "A sabiendas de que no vas a pagar por nada de lo que me estás haciendo.\\|"
+      "target": "Sabes de sobra que no vas a pagar por nada de lo que me estás haciendo.\\|"
     },
     "Map001/1/17/345": {
       "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
@@ -434,7 +434,7 @@
     },
     "Map001/1/17/381": {
       "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
-      "target": "¿De verdad crees que tienes el control? ¿Crees que puedes seguir pinchándome y hurgando y que me voy a aguantar?"
+      "target": "¿De verdad crees que tienes el control? ¿Crees que puedes seguir pinchándome y hurgándome y que me voy a aguantar?"
     },
     "Map001/1/17/385": {
       "source": "You've gone too far, buddy. It's my turn now.",
@@ -482,7 +482,7 @@
     },
     "Map001/1/18/116": {
       "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
-      "target": "Pero aquí tienes el poder tú. Para ti solo soy… solo soy un chiste.\\|"
+      "target": "Pero aquí el poder lo tienes tú. Para ti solo soy… solo soy un chiste.\\|"
     },
     "Map001/1/18/122": {
       "source": "Nothing more.\\|",
@@ -494,7 +494,7 @@
     },
     "Map001/4/1/21": {
       "source": "Another satisfied customer, of course!",
-      "target": "¡Como no podía ser de otra manera, un cliente satisfecho más!"
+      "target": "¡Otra persona que se va satisfecha con el servicio, claro que sí!"
     },
     "Map001/6/1/5": {
       "source": "No.... You wouldn't... ",
@@ -538,7 +538,7 @@
     },
     "Map002/1/1/20": {
       "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
-      "target": "<br>\\c[1]Es un puesto pintoresco al borde de la carretera, atendido por un hombre de aspecto afable."
+      "target": "<br>\\c[1]Es un puesto pintoresco al borde de la carretera. Lo lleva un hombre de aspecto afable."
     },
     "Map002/1/1/23": {
       "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
@@ -546,7 +546,7 @@
     },
     "Map002/1/1/27": {
       "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
-      "target": "<br>\\c[1]Te puede la curiosidad. Paras a un lado y te acercas al puesto."
+      "target": "<br>\\c[1]Te puede la curiosidad. Paras en el arcén y te acercas al puesto."
     },
     "Map003/1/1/3": {
       "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
@@ -594,7 +594,7 @@
     },
     "Map004/1/1/15": {
       "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
-      "target": "<br>\\c[1]La operación sale bien y en apenas un par de meses volverás a estar en plena forma…"
+      "target": "<br>\\c[1]La operación transcurre sin complicaciones y en apenas un par de meses volverás a estar en plena forma…"
     },
     "Map004/1/1/20": {
       "source": "<br>\\c[1]But things can't always be that simple.",
