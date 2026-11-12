@@ -19,11 +19,12 @@
     fs.writeFileSync(output, JSON.stringify({ status: "started" }) + "\n");
     const draws = new WeakMap();
     const shakingDraws = new WeakMap();
+    let drawOrder = 0;
     const original = Bitmap.prototype.drawText;
     Bitmap.prototype.drawText = function (text, x, y, maxWidth, ...rest) {
         const entries = draws.get(this) || [];
         if (entries.length < 4096) {
-            entries.push({ text, x, y, maxWidth, width: this.measureTextWidth(String(text)) });
+            entries.push({ text, x, y, maxWidth, width: this.measureTextWidth(String(text)), order: drawOrder++ });
             draws.set(this, entries);
         }
         return original.call(this, text, x, y, maxWidth, ...rest);
@@ -55,8 +56,7 @@
     }
 
     function checkDialogueLayout(message) {
-        const layout = { groups: 0, rows: 0, shakingGroups: 0, additionalPages: [], overflow: [] };
-        if (cjk) layout.directionErrors = [];
+        const layout = { groups: 0, rows: 0, shakingGroups: 0, additionalPages: [], overflow: [], directionErrors: [] };
         const savedWidth = $gameSystem._messageWidth;
         try {
             for (let map = 1; map <= 6; map++) {
@@ -102,12 +102,11 @@
                                 if (drawn.some((row) => row.y < bitmap.height && row.x + row.width > bitmap.width + 1)) {
                                     layout.overflow.push(id);
                                 }
-                                if (cjk) {
-                                    const visible = drawn.filter(row => row.y >= 0 && row.y < bitmap.height);
-                                    if (visible.some((row, i) => i > 0 && (row.y < visible[i - 1].y ||
-                                        (row.y === visible[i - 1].y && row.x < visible[i - 1].x)))) {
-                                        layout.directionErrors.push(id);
-                                    }
+                                const visible = drawn.filter(row => row.y >= 0 && row.y < bitmap.height)
+                                    .sort((a, b) => a.order - b.order);
+                                if (visible.some((row, i) => i > 0 && (row.y < visible[i - 1].y ||
+                                    (row.y === visible[i - 1].y && row.x < visible[i - 1].x)))) {
+                                    layout.directionErrors.push(id);
                                 }
                             }
                             for (let steps = 0; message._textState; steps++) {
@@ -162,7 +161,8 @@
                 entries.push({
                     x: sprite._xBase - this.standardPadding(),
                     y: sprite._yBase - this.standardPadding(),
-                    width: painted.width
+                    width: painted.width,
+                    order: painted.order
                 });
                 shakingDraws.set(this.contents, entries);
             }

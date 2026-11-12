@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "uk",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-ukrainian",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Привіт! Мене звати Гарві Гарвінґтон. Ласкаво прошу до моєї ятки! За кожен клік по мені даю долар.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Вигідна угода, еге ж?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Перед початком підкажу одну штуку. Я завжди кажу: кліки — як маленькі закляття. Що більше в них віриш, то більше користі вони тобі принесуть.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Клікай далі й побачиш, що буде!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Стривай, чого мені так… ІІІІІІІІІІІІІІІІІІІІІІІІ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Ой. (Зачекай кілька секунд!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Ну ж бо, у тебе вийде!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Кожен клік — ще один крок до величі!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Клікай далі, у тебе зараз усе як по маслу!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Уся сила — на кінчиках твоїх пальців!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "О, глянь! Бачиш угорі кнопку крамниці?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Слухай, щойно кнопка засвітиться жовтим, у крамниці можна буде купити нову класну штуку. Гайда глянь!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Ха-ха, перестань! Та жартую, не зупиняйся!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Ого, ти вже добре даєш собі раду!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Хі-хі, лоскотно!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "От настрій мені піднімають твої кліки!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Кожен клік — ще один крок до величі!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "О, глянь! У тебе… голка! Хе-хе, ну… ну, побачимо, що з цього вийде!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Ай, добре, добре! Це вже не зовсім лоскіт, але ти й далі клікаєш на повну!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Ого, ти, е-е… змушуєш мене терпіти більше, ніж я здатен витримати!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Захоплююся твоєю… наполегливістю? Так, хай буде наполегливість! Ай…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Ай! Т-тільки пам’ятай, що я теж тут! Але клікай далі, у тебе чудово виходить… мабуть?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Ой, це вже не дуже весело! Зате в тебе вже понад тисяча баксів, є чим пишатися!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Я просто кажу, може, перепочинемо й спробуємо щось інше? Ну… не знаю, бій подушками чи щось не таке… гостре?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "М-мабуть, ти тут граєш, то й тобі вирішувати! Клікай далі, якщо думаєш, що впораєшся!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Хе-хе… У певному сенсі це… це схоже на голковколювання! Дуже… болісне голковколювання.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Ух, тепер уже дуууже боляче. М-може, трохи повільніше…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Руки в тебе, мабуть, геть стомилися! М-може, спробуємо щось інше? Щось не таке… гостре.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "С-скільки там, кажеш, коштує операція? 25 000? О… м-ми вже майже назбирали!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Це… О! Ти вже з молотком? Щ-що ти з ним робитимеш?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Слухай, ми добряче побавилися з голкою, але не перегинаймо, гаразд?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Ти ж насправді не хочеш… Тобто не зробиш цього, правда?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Кх! Боже! Я… я не це мав на увазі!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Ти ж не збираєшся й далі ним користуватися? Скажи, що не збираєшся!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Ти просто… пробуєш, як він працює, та й усе? Правда?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "А-а! Припини! Це вже не смішно!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "А, досить! Ти мене лякаєш, ясно?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Будь ласка… благаю, припини! Це вже не гра!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Кожен удар… кожен відчувається таким реальним! Що зі мною коїться?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "БОЖЕ! М-можна знову пір’їну, будь ласка? Та хоч би й голку!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Тільки… тільки не цей молоток! А-А-А!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(скиглить) Будь ласка, припини! Мені справді боляче!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Я… я можу дати тобі премію! Так, якщо не битимеш мене, подвою твої гроші!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "АЙ! Н-ні? Не хочеш? Просто хочеш і далі мене бити?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Боже, я не відчуваю грудей…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Що… Що це за покупка? Ножиці? О ні, ні, ні, ні!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Будь ласка, будь ласка, скажи, що не пустиш їх у хід проти мене! Слухай, це вже ніяк не можна!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "КХ!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Ти… ЯКОГО БІСА?! Моє око! БОЖЕ, МОЄ ОКО!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Ти чудовисько! Що з тобою, в біса, не так?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Як ти можеш? Звідки в тобі стільки жорстокості? Ти… Це через тебе я тепер понівечений!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Я тобі довіряв! Знаю, для тебе це просто гра, а-але для мене це не гра. Це моє життя!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Кх… Ти й справді не збираєшся зупинятися, так?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "С-слухай, це вже не просто нешкідливі кліки, ти мене тяжко раниш!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Та якого біса, ти що, вважаєш мене іграшкою, якою можна бавитися?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "У мене… у мене є життя за межами цієї ятки!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(скиглить) Будь ласка, просто припини! Мені так боляче від того, що ти робиш!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Я… я можу дати тобі премію! Так, якщо зараз зупинишся, подвою твої гроші!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Боже! Хочеш, щоб я й на здорове око осліп, га?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Слухай, це… це ж скоро скінчиться, правда? Тобі треба було всього 25 000 доларів, так?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "С… сірник? Ти що, мене підпалиш?! Усе, з мене досить!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Слухай, вибач, якщо я трохи… переграв. Але тут уже край! Більше ні!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Усе, перемога твоя, гаразд? Ніхто не клікає краще за тебе, а тепер, будь ласка, я благаю…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Просто зупинися, поки все не стало геть погано!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Глянь, що тепер через тебе! Боже, пече! Мій одяг, він горить!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Допоможи! Зніми це! Зніми це з мене!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "За що?! Що ж я тобі зробив?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Ой, будь ласка, досить! Дам тобі що завгодно, тільки не роби цього!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "У мене є друзі, сім’я! Подумай про тих, кому я небайдужий поза цією грою!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Я… я можу дати тобі премію! Так, якщо зараз зупинишся, подвою твої гроші!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Та я віддам усі гроші з ятки, тільки змилуйся!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Ні? Не хочеш цих грошей? Чого ти від мене хочеш? Скажи, і я зроблю!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Будь ласка, припини, у мене дружина! Син! Я їм потрібен!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Чому ти не зупиняєшся? Заради всього святого, припини!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Вибач, гаразд? Хоч би що я зробив, вибач!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Моє життя дорожче за цю гру, будь ласка, змилуйся!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(жалібні ридання)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Слухай, це… це ж скоро скінчиться, правда? Тобі треба було всього 25 000 доларів, так?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Ніж? Та трясця! Ти ж мене через це вб’єш, так?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Боже, боже, боже… Я ж не заслужив усього цього…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Поглянь на мене, благаю, не роби цього!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeА-\\.\\. А-а- \\|БЛЯДЬ! \\|Ти паскудна садистська тварюка!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Ну й добре. Роби зі мною, що там у твоїй хворій голові, блядь! Мені вже байдуже!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "А… а-а… Досить…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeБудь ласка… Я не можу… Я більше не витримую…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeТа вбий мене вже… Я не можу… Я більше цього не зношу…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(жалюгідно скиглить)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeБлядь…! Іди на хуй…! (ридає)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeТи… Знаєш? Здається, я точно збагнув, чому ти це робиш.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "До тебе дійшло: що більше болю мені завдаєш, то більше грошей отримуєш.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "От мені й відплата за те, що хотів зробити у світі щось добре. Я, виходить, той благодійник, якого розірвала на шматки власна затія.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Видно, жодна добра справа й справді не минає без кари.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Але ось що я тобі скажу, збочена ти сволото.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Ті гроші, що ти весь цей час збираєш, — не на твою «операцію». Вони на квиток до пекла.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Ну що, тепер собою пишаєшся? Ці криваві гроші зігріли твоє холодне чорне серце?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Глянь, що з тебе стало. Чудовисько. І заради чого?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Думаєш, моє життя нічого не варте, бо я лише лінії й пастельні барви на твоєму екрані. А ти помиляєшся.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Це ти — ніщо. Це твоє життя змарноване.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "Т-ти просто жалюгідна самотня душа, що зганяє злість на тому, хто не може дати відсіч.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Б’юся об заклад, у реальному світі тобі забракло б сміливості, так? Вчинити так із людиною, яка може дати відсіч?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Кишка тонка вийти й по-справжньому катувати когось?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Хе-хе-хе… Ага, так я й думав.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Бо ти знаєш: як зустрінешся віч-на-віч із тією силою, що зволила пустити тебе в цей світ, то заплатиш сповна.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Мабуть, зручно тобі сидіти на своєму стільці й клацати тією маленькою мишкою…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Чудово розуміючи, що тобі нічого не буде за те, що ти зі мною робиш.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Хе-хе-хе, як же це жалюгідно. Просто… просто клікай далі, кращого заняття ж немає, так?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Підловив!"
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Думаєш, тут усе під твоїм контролем? Думаєш, можна й далі штрикати й колупати мене, а я просто це терпітиму?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Слухай, це вже занадто. Тепер моя черга."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Побачимо, як тобі сподобається, коли ми поміняємося місцями."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Клікай так, наче від цього залежить твоє кляте життя, падло.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "СТОП! Цю частину пропускаємо!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeТи-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\ShakeАААААААААААААААААААААА АААААААААААААААААААААА ААААААААААААААААААААААХХ!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeЯ ТЕБЕ, БЛЯДЬ, НЕНАВИДЖУ! ГНИДО ХВОРА!<br>ТИ МЕНІ ЗА ЦЕ ЗАПЛАТИШ!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeЯ тобі- \\|Я тобі-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Я тобі… \\|що? Я ж нічого не можу вдіяти, правда?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Для тебе я просто… просто купа кольорових ліній.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Жалюгідний персонаж із мультика, якого можна катувати, щоб від власного сраного життя стало не так гидко.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Можу скільки завгодно верзти всяку хрінь, але… \\|Але…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Але тут усе вирішуєш ти. Для тебе я просто… просто посміховисько.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "І нічого більше.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "О! Схоже, гроші на операцію вже вдалося назбирати."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Ну от, ще одна людина задоволена моїми послугами, аякже!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Ні… Ти ж цього не зробиш…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Будь ласка, скажи, що ти не…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Усе, перемога твоя, гаразд…? Тільки не… тільки не стріляй у мене…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Гаразд! ГАРАЗД! Ось! БЕРИ! ЗАБИРАЙ УСЕ!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Будь ласка, просто… просто йди геть і облиш мене…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Тобі ще мало? Мало тобі тих мук, яких я через тебе зазнав?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Будь ласка… просто… (ридає)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]«Твій стан досить серйозний. Боюся, єдиний спосіб лікування — операція. Вона буде недешева. Загалом 25 000 доларів»."
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]У тебе все всередині обривається. Зовсім не це хотілося почути. Звідки за такий короткий час узяти стільки грошей?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Щоб трохи провітрити голову, ти вирішуєш покататися, та дорогою тобі впадає в око щось дивне."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Це мальовнича придорожня ятка, за якою стоїть привітний на вигляд чоловік."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Також важко не помітити, що голос у нього дуже схожий на твій… навіть точнісінько такий самий."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Цікавість бере гору. Ти зупиняєш машину на узбіччі й ідеш до ятки."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Гарві махає тобі на прощання з ятки, поки ти сідаєш у машину й рушаєш."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Хто б подумав, що можна стільки заробити, якщо весь пообідній час клікати на доброго самарянина?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Ось і вона, мить, заради якої було стільки зусиль."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Час лягати на операцію й перегорнути цю сторінку життя."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]І всю дорогу не можеш не пишатися: стільки всього вдалося, а на руках — не так уже й багато крові."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]І всю дорогу не можеш не пишатися: стільки всього вдалося, а на руках — ані краплі крові."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{ХОРОША КІНЦІВКА"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Ти залишаєш понівечене тіло Гарві біля ятки. «Досить», — думаєш ти."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Думка про безглузді тортури, яких зазнав Гарві з твоєї вини, не дає спокою,<br>та принаймні тепер у тебе купа грошей."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Ось і вона, мить, заради якої було стільки зусиль."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Ти сідаєш у машину й рушаєш. Довгий видався день."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Операція минає без ускладнень. І за якихось два місяці ти знову у відмінній формі…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Але ж не може все завжди бути так просто."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Як виявилося, скалічити когось і завдати тяжких тілесних ушкоджень — не те, що можна приховувати вічно."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Не встигаєш і отямитися, як опиняєшся в залі суду віч-на-віч із самим Гарві Гарвінґтоном."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Ти ледве його впізнаєш. Та цей моторошний погляд, від якого здається, ніби він бачить тебе наскрізь, говорить більше, ніж будь-які свідчення."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Усі докази вказують на тебе, і, схоже, попереду "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "смачненьке довічне ув’язнення."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ЗВИЧАЙНА КІНЦІВКА"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Лунає постріл, і Гарві більше немає."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Ти стоїш на місці. Кишені набиті плодами твоєї праці."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Тепер час лягати на ту операцію, на яку весь цей час відкладалися гроші!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Правда ж?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Виявляється, насправді та операція тобі ніколи й не була потрібна.<br>Звісно, добре було б її пройти, та від неї життя не залежало."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Ні, тебе просто вабила можливість легко розбагатіти."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]З пачками нечесно нажитих грошей ти сідаєш у свій мінівен, щоб рушити назустріч заходу сонця."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Краще забратися якомога далі, поки поліція не помітила."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ПОГАНА КІНЦІВКА"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "На цьому налагоджувальна версія закінчується."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Не терпиться побачити, яким вийде Гарві, коли гра буде готова…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— НАД ГРОЮ ПРАЦЮВАЛИ —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "ГРА: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "РУШІЙ: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "РОЗРОБКА: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "ХУДОЖНЄ ОФОРМЛЕННЯ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "СЦЕНАРІЙ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "УСЕ ІНШЕ, ЧОГО НЕ ВКАЗАНО НИЖЧЕ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "ВІДБІР АКТОРІВ: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— МУЗИКА —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Вступ]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "КОМПОЗИТОР: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Джерела семплів:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Головна тема]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "КОМПОЗИТОР: хз може Kevin McLeod, не пам’ятаю"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "та це ж трек без роялті"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "РЕДАГУВАННЯ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Погана кінцівка]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "КОМПОЗИТОР: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Джерела семплів:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— ОЗВУЧЕННЯ —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "Гарві Гарвінґтон: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Доктор Фарфенфарффер: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— ПЛАГІНИ —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{ПОКЛОНЯЙСЯ"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Вихід"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Вихід із меню налаштувань."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Загальні"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Загальна гучність"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Регулює загальну гучність гри."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Гучність музики"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Регулює гучність фонової музики."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Гучність звуку"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Регулює гучність звукових ефектів і голосів."
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

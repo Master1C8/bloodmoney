@@ -431,16 +431,41 @@ Runtime receipt `dist/probe.Ppq7Cseh/probe-result.json`, SHA-256
 `e50feed4071ff33ddd8f5420f5a6c5454a497ab996481a7efa9c205bf1a0ca05`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=tr tests/run-crossOver-probe.command`.
 
-Ukrainian (`uk`) has a complete working draft in `dist/uk-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`e1baf74ad97bc60539610d5cde7f2720abef3571a6dd86fd169004d396d5085d`.
+Ukrainian (`uk`) passed editorial review, packaging, and runtime checks
+with 201 translations and 13 preserved strings.
 The approved glossary layer SHA-256 is
 `f241439e02bc62a9180d1058098444644c42d3f51a72cb6bd6482b31f1b800f8`.
+The four spoken amounts use a nonbreaking separator. The player and
+doctor use neutral wording, and the courtroom fragments retain one
+separator. Independent reviewer `ukrainian_diff_review` (`gpt-6.1-sol`,
+high, session `01a1cdc0-7a8b-7e32-b0de-109abe5a3f91`) reviewed the
+[214-ID closure](review/uk-c01.json) and passed the
+[75-ID correction delta](review/uk-c02.json), including 20 corrections.
+
+Build `dist/uk-a4f5e5e2e7677c54`, pack SHA-256
+`0fb300589ee8a3f58fcebb59335574e9acc66c9b5b46a414e6ccd79ac2463d2f`.
+The verifier checked 485 files. Comic Kids and M+ 1m cover all 128 used
+code points, including `ґ` through the Ukrainian font profile. CrossOver
+loaded both faces and rendered all 168 dialogue rows and nine shaking
+groups with no overflow, extra pages, or drawing-order errors. The intro
+advanced, settings and help displayed, and credits scrolled. All eight
+patched files match the tested game.
+Runtime receipt `dist/probe.00SWhdkh/probe-result.json`, SHA-256
+`3f7c656f747e1e02912e68689fc2b56482cab63f19880be2b64e0b224fcbf680`.
+The [runtime probe](tests/runtime-probe.js) now checks left-to-right
+drawing order on every covered player pack. It compares normal bitmap
+and shaking sprite draws in their original order. Probe source SHA-256
+`b214f6ddc2b04a5ca892ef927da69754ea562fcd9207e46eed0d179b048de220`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=uk tests/run-crossOver-probe.command`.
+
+Bulgarian (`bg`) has a complete working draft in `dist/bg-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`7b050e76600446753e0ee6e9fc4aa19aecb75f9e8f1f5fd99d843a5500f593e6`.
+The approved glossary layer SHA-256 is
+`c5c373eb95287e730f08efd818343b7f3fa08811bce8f9a5d52a116a94da2ede`.
 The draft passed in-memory reinsertion and protected-value comparison.
-The bundled Ukrainian font profile includes `Ґ` and `ґ`, and the assigned
-faces cover all 129 used code points. The Russian build still verifies at
-its original path. Next is the complete Ukrainian author audit, independent
-review, and CrossOver verification.
+The bundled Cyrillic profile covers all 121 used code points. Next is
+the Bulgarian author audit, independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
