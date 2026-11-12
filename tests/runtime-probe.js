@@ -12,6 +12,10 @@
     const amountText = withoutControls(textAt("Map002/1/1/9"));
     const nextLine = withoutControls(textAt("Map002/1/1/12"));
     const cjk = pack.fontProfile === "noto-cjk";
+    const shaped = pack.fontProfile === "noto-shaped";
+    const scriptName = { ar: "Arabic", fa: "Arabic", he: "Hebrew", hi: "Devanagari", th: "Thai" }[pack.locale];
+    const script = shaped ? new RegExp("\\p{Script=" + scriptName + "}", "u") : null;
+    const expectedDirection = ["ar", "fa", "he"].includes(pack.locale) ? "rtl" : "ltr";
     const joinedCourtText = ["Map004/1/1/43", "Map004/1/1/44"].map(textAt);
     const courtBoundary = cjk
         ? joinedCourtText[0].slice(-8) + joinedCourtText[1].slice(0, 8)
@@ -19,15 +23,17 @@
     fs.writeFileSync(output, JSON.stringify({ status: "started" }) + "\n");
     const draws = new WeakMap();
     const shakingDraws = new WeakMap();
+    const shakingSprites = new WeakMap();
     let drawOrder = 0;
     const original = Bitmap.prototype.drawText;
-    Bitmap.prototype.drawText = function (text, x, y, maxWidth, ...rest) {
+    Bitmap.prototype.drawText = function (text, x, y, maxWidth, lineHeight, align) {
         const entries = draws.get(this) || [];
         if (entries.length < 4096) {
-            entries.push({ text, x, y, maxWidth, width: this.measureTextWidth(String(text)), order: drawOrder++ });
+            entries.push({ text, x, y, maxWidth, width: this.measureTextWidth(String(text)),
+                align, direction: this._context.direction, order: drawOrder++ });
             draws.set(this, entries);
         }
-        return original.call(this, text, x, y, maxWidth, ...rest);
+        return original.call(this, text, x, y, maxWidth, lineHeight, align);
     };
     const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
     async function wait(label, predicate, timeout = 45000) {
@@ -47,8 +53,15 @@
         return compact(output).includes(compact(text));
     }
     function visibleDraws(bitmap) {
-        return (draws.get(bitmap) || []).filter((row) => row.y >= 0 && row.y < bitmap.height);
+        const visible = (draws.get(bitmap) || []).filter((row) => row.y >= 0 && row.y < bitmap.height);
+        if (!shaped) return visible;
+        // Shaped dialogue repaints each growing prefix at the same row origin.
+        const rows = new Map(visible.map(row => [row.x + "/" + row.y, row]));
+        return Array.from(rows.values());
     }
+    const rightEdge = row => row.x + (row.align === "right" ? row.maxWidth : row.width);
+    const wrongDirection = row => script?.test(row.text) &&
+        (row.direction !== expectedDirection || row.align !== (expectedDirection === "rtl" ? "right" : "left"));
 
     function readMap(number) {
         const file = path.join(path.dirname(process.mainModule.filename), "data", "Map00" + number + ".json");
@@ -89,7 +102,7 @@
                             if (map === 4 && lines.length === 2) {
                                 // The punctuation plugin inserts invisible waits after commas.
                                 const rendered = message._textState.text.replace(/\x1b\./g, "");
-                                if (!(cjk ? rendered.replace(/\n/g, "") : rendered).includes(courtBoundary)) {
+                                if (!((cjk || shaped) ? rendered.replace(/\n/g, "") : rendered).includes(courtBoundary)) {
                                     throw new Error("The courtroom fragments did not join as authored");
                                 }
                             }
@@ -97,16 +110,21 @@
                             let pages = 1;
                             let paintedShakingText = false;
                             function inspect() {
-                                const shaking = shakingDraws.get(bitmap) || [];
+                                const shaking = [...(shakingDraws.get(bitmap) || [])];
+                                for (const { sprite, x, y } of shakingSprites.get(bitmap) || []) {
+                                    shaking.push(...visibleDraws(sprite.bitmap).filter(row => row.text).map(row =>
+                                        ({ ...row, x: x + row.x, y: y + row.y })));
+                                }
                                 paintedShakingText ||= shaking.some(row => row.y >= 0 && row.y < bitmap.height);
                                 const drawn = [...(draws.get(bitmap) || []), ...shaking];
-                                if (drawn.some((row) => row.y < bitmap.height && row.x + row.width > bitmap.width + 1)) {
+                                if (drawn.some((row) => row.y < bitmap.height &&
+                                    (rightEdge(row) > bitmap.width + 1 || (row.align === "right" && row.width > row.maxWidth + 1)))) {
                                     layout.overflow.push(id);
                                 }
                                 const visible = drawn.filter(row => row.y >= 0 && row.y < bitmap.height)
                                     .sort((a, b) => a.order - b.order);
-                                if (visible.some((row, i) => i > 0 && (row.y < visible[i - 1].y ||
-                                    (row.y === visible[i - 1].y && row.x < visible[i - 1].x)))) {
+                                if (visible.some((row, i) => wrongDirection(row) || (i > 0 &&
+                                    (row.y < visible[i - 1].y || (row.y === visible[i - 1].y && row.x < visible[i - 1].x))))) {
                                     layout.directionErrors.push(id);
                                 }
                             }
@@ -151,13 +169,21 @@
             if (!PluginManager._scripts.includes("BLOODMONEYCjk")) throw new Error("CJK plugin not loaded");
             result.cjkPlugin = "BLOODMONEYCjk";
         }
+        if (shaped) {
+            if (!PluginManager._scripts.includes("BLOODMONEYShaped")) throw new Error("Shaped plugin not loaded");
+            result.shapedPlugin = "BLOODMONEYShaped";
+        }
         // PluginManager installs the shaking hook asynchronously before the title.
         const originalShake = Window_Message.prototype.createShakingCharacter;
         Window_Message.prototype.createShakingCharacter = function (state, char, width, ...rest) {
             const result = originalShake.call(this, state, char, width, ...rest);
             const sprite = this._shakingSprites[this._shakingSprites.length - 1];
             const painted = draws.get(sprite.bitmap)?.[0];
-            if (painted?.text === char) {
+            if (shaped && !char) {
+                const entries = shakingSprites.get(this.contents) || [];
+                entries.push({ sprite, x: sprite._xBase - this.standardPadding(), y: sprite._yBase - this.standardPadding() });
+                shakingSprites.set(this.contents, entries);
+            } else if (painted?.text === char) {
                 const entries = shakingDraws.get(this.contents) || [];
                 entries.push({
                     x: sprite._xBase - this.standardPadding(),
@@ -175,6 +201,11 @@
             ...Object.values(pack.keep || {}).map(entry => entry.source)];
         const glyphs = [...new Set(corpus.flatMap(text => Array.from(withoutControls(text))))].join("");
         const faces = await document.fonts.load("28px GameFont", glyphs);
+        if (shaped) {
+            const loaded = await document.fonts.load("28px BLOODMONEYShapedFont", glyphs);
+            if (loaded.length !== 1) throw new Error("Shaped-script font not loaded");
+            faces.push(...loaded);
+        }
         result.fontFaces = faces.map((face) => ({ family: face.family, range: face.unicodeRange, status: face.status }));
         if (!faces.length || faces.some(face => face.status !== "loaded")) {
             throw new Error("A GameFont face for the localized text was not loaded");
@@ -217,7 +248,7 @@
         result.dialogue = {
             map: $gameMap.mapId(),
             bitmapWidth: message.contents.width,
-            rightmostInkBox: Math.max(...initialDraws.map((row) => row.x + row.width)),
+            rightmostInkBox: Math.max(...initialDraws.map(rightEdge)),
             font: message.contents.fontFace
         };
         delete result.introProgress;
@@ -262,9 +293,12 @@
         const position = credits.origin.y;
         await wait("credits scroll", () => credits.origin.y > position);
         delete result.creditsProgress;
-        const rightEdge = Math.max(...visibleDraws(credits.contents).map((row) => row.x + row.width));
-        if (rightEdge > credits.contents.width + 1) throw new Error("Credit text exceeds the scrolling bitmap");
-        result.credits = { sourceMap: 6, rendererMap: $gameMap.mapId(), scrolling: true, rightEdge };
+        const creditDraws = visibleDraws(credits.contents);
+        const creditRightEdge = Math.max(...creditDraws.map(rightEdge));
+        if (creditRightEdge > credits.contents.width + 1 || creditDraws.some(wrongDirection)) {
+            throw new Error("Credit layout or direction failed");
+        }
+        result.credits = { sourceMap: 6, rendererMap: $gameMap.mapId(), scrolling: true, rightEdge: creditRightEdge };
         result.status = "pass";
     }
     run().catch((err) => {

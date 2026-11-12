@@ -84,6 +84,7 @@ function installShapedMessage(WindowMessage, profileForText) {
             const [, leadingBreaks, controls] = /^(\n*)((?:\x1b(?:C\[\d+\]|[{}]|SHAKE))*)/iu.exec(state.text);
             const style = controls.replace(/\x1bSHAKE/giu, "");
             const bitmap = this.contents;
+            if (profile.fontFace) bitmap.fontFace = profile.fontFace;
             const { fontSize, textColor } = bitmap;
             const blankHeight = this.lineHeight();
             let lineHeight;
@@ -102,6 +103,7 @@ function installShapedMessage(WindowMessage, profileForText) {
                 leadingBreaks: leadingBreaks.length, blankHeight, style, row: null };
             states.set(state, layout);
         } else if (layout && state.index > layout.leadingBreaks) {
+            if (layout.fontFace) this.contents.fontFace = layout.fontFace;
             applyLeadingStyle(this, layout.style);
         }
         if (!layout) return;

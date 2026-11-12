@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "vi",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-vietnamese",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Chào bạn! Tôi là Harvey Harvington. Chào mừng đến quầy của tôi! Mỗi lần bạn nhấp chuột vào tôi, tôi cho bạn một đô la.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Món hời đấy, phải không?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Trước khi bắt đầu, tôi mách nhỏ nhé. Tôi vẫn bảo mỗi cú nhấp như một câu thần chú bé xíu. Càng tin, bạn càng được lợi.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Cứ nhấp chuột tiếp đi rồi xem chuyện gì xảy ra!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Khoan đã, sao tôi lại thấy… ÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Ối. (Chờ vài giây nhé!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Cố lên, bạn làm được mà!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Mỗi cú nhấp chuột đưa bạn tiến thêm một bước đến vinh quang!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Tiếp đi, bạn đang vào guồng rồi đấy!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Sức mạnh nằm ngay đầu ngón tay bạn đấy!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Ồ, nhìn kìa! Bạn thấy nút Cửa hàng ở trên kia không?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Khi nút ấy sáng vàng là có món đồ mới hay ho để mua đấy. Vào xem đi, bạn ơi!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Ha ha, đừng! À, đùa thôi, cứ tiếp đi!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Chà, bạn bắt đầu thạo rồi đấy!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hi hi, nhột quá!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Mấy cú nhấp của bạn làm tôi vui cả ngày đấy!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Mỗi cú nhấp chuột đưa bạn tiến thêm một bước đến vinh quang!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Ồ, này! Bạn có… một cây kim! Hì hì, đ-để xem ra sao nào!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Ái, được rồi, được rồi! Giờ thì đâu chỉ còn nhột nữa, mà bạn vẫn sung ghê!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Chà, bạn, ờ… đúng là đang thử sức chịu đau của tôi đấy!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Tôi khâm phục sự… tận tụy của bạn? Ừ, cứ gọi thế đi! Ái…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Á! N-nhớ là còn có tôi ở đây nữa! Nhưng cứ nhấp chuột đi, bạn làm tốt lắm… chắc vậy?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Ái, giờ thì chẳng vui lắm nữa rồi! Nhưng này, bạn kiếm được hơn một nghìn đô la rồi, cũng đáng tự hào đấy!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Ý tôi là, hay ta nghỉ một lát rồi thử trò khác? Như là… tôi cũng chẳng biết, đánh nhau bằng gối hay thứ gì bớt… nhọn hơn?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "C-chắc bạn là người chơi nên bạn quyết định! Nếu nghĩ mình chịu được thì cứ tiếp đi!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hì hì… Nói sao nhỉ, c-cũng giống châm cứu! Kiểu châm cứu… đau kinh khủng.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Ự… bắt đầu đau lắắắm rồi. B-bạn chậm lại một chút được không…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Chắc tay bạn mỏi lắm rồi! H-hay mình thử trò khác? Thứ gì đó bớt… nhọn.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "B-bạn bảo ca phẫu thuật ấy tốn bao nhiêu nhỉ? 25.000? …Ồ, s-sắp đủ rồi!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Cái đó là… Ồ! Bạn mua búa à? B-bạn định làm gì với nó?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Nghe này, tôi biết ta đã đùa vui với cây kim rồi, nhưng đừng làm quá nhé?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Bạn không thật sự định… Ý tôi là, bạn sẽ không làm thế, đúng không?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Ự! Trời ơi! Tôi… tôi đâu có ý đó!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Bạn không định tiếp tục dùng thứ đó thật chứ? Nói là bạn sẽ không dùng nữa đi!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Bạn chỉ… thử xem thế nào thôi? Đúng không?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Á! Dừng lại! Chẳng còn buồn cười nữa đâu!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Á, đủ rồi! Bạn làm tôi sợ đấy, biết không?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Làm ơn… tôi van bạn, dừng lại! Đây đâu còn là trò chơi nữa!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Từng cú đánh… sao cú nào tôi cũng thấy thật đến thế! Chuyện gì đang xảy ra với tôi vậy?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "TRỜI ƠI! M-mình quay lại dùng lông vũ được không, làm ơn? Dùng cả kim cũng được!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Chỉ xin… đừng dùng cái búa này! ÁÁ!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(rên rỉ) Làm ơn dừng lại! Đau thật đấy!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Tôi… Tôi có thể thưởng thêm cho bạn! Phải rồi, nếu bạn không đánh tôi, tôi sẽ cho bạn gấp đôi số tiền đang có!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "Á! K-không à? Bạn không muốn sao? Bạn chỉ muốn đánh tôi tiếp thôi à?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Trời ơi, ngực tôi tê dại rồi…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Bạn… bạn vừa mua gì thế? Kéo à? Ôi không, không, không, không!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Xin bạn, xin bạn nói rằng bạn sẽ không dùng thứ đó lên người tôi đi! Tuyệt đối không được đâu, bạn ơi!\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Bạn… CÁI QUÁI GÌ THẾ?! Mắt tôi! TRỜI ƠI, MẮT TÔI!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Bạn là đồ quái vật! Bạn bị cái quái gì thế?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Sao bạn nỡ làm thế? Sao bạn có thể tàn nhẫn đến vậy? B-bạn làm mặt tôi biến dạng rồi!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Tôi đã tin bạn! Tôi biết với bạn đây chỉ là trò chơi, n-nhưng với tôi thì không! Đây là cuộc đời tôi!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ự… Bạn thật sự định làm tiếp, đúng không?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "N-nghe này, đây đâu còn là nhấp chuột vô hại nữa. Bạn đang làm tôi bị thương nặng đấy!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Mẹ kiếp, bạn nghĩ tôi chỉ là món đồ chơi để bạn muốn làm gì thì làm à?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Tôi còn… Tôi còn có cuộc sống bên ngoài cái quầy này!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(rên rỉ) Xin bạn, dừng lại đi! Bạn làm tôi đau quá!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Tôi… Tôi có thể thưởng thêm cho bạn! Phải rồi, nếu bạn dừng ngay bây giờ, tôi sẽ cho bạn gấp đôi số tiền đang có!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Trời ơi! Bạn định chọc mù nốt con mắt lành của tôi à?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Nghe này, s-sắp xong rồi, phải không? Bạn chỉ cần 25.000 đô la thôi mà, đúng không?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Một… que diêm? Gì cơ, bạn định châm lửa đốt tôi à?! Đủ rồi, tôi chịu hết nổi rồi!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Nghe này, xin lỗi nếu tôi có hơi… làm quá, nhưng đến đây thì phải dừng! Đủ rồi!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Bạn thắng rồi, được chưa? Bạn là người nhấp chuột giỏi nhất từ trước tới nay. Giờ thì làm ơn, tôi van bạn…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Dừng lại trước khi mọi chuyện thật sự trở nên tồi tệ!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Bạn đã làm gì thế?! Trời ơi, nóng rát quá! Quần áo tôi, cháy rồi!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Cứu tôi! Cởi quần áo tôi ra! Cởi ra khỏi người tôi đi!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Tại sao?! Tôi đã làm gì bạn chứ?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Ôi, làm ơn, đừng nữa! Tôi cho bạn bất cứ thứ gì, chỉ xin đừng làm thế!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Tôi có bạn bè, có gia đình! Nghĩ đến những người quan tâm đến tôi ngoài kia đi!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Tôi… Tôi có thể thưởng thêm cho bạn! Phải rồi, nếu bạn dừng ngay bây giờ, tôi sẽ cho bạn gấp đôi số tiền đang có!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Hay thế này, tôi cho bạn hết tiền trong quầy, xin tha cho tôi!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Không à? Bạn không muốn số tiền này sao? Bạn muốn gì ở tôi? Nói đi, tôi sẽ làm!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Xin bạn dừng lại đi, tôi có vợ! Có con trai! Họ cần tôi!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Sao bạn không chịu dừng lại? Vì Chúa, dừng lại đi!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Tôi xin lỗi, được chưa? Dù tôi đã làm gì đi nữa, tôi xin lỗi!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Mạng tôi đáng giá hơn trò chơi này. Làm ơn, tha cho tôi!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(nức nở thảm thiết)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Nghe này, s-sắp xong rồi, phải không? Bạn chỉ cần 25.000 đô la thôi mà, đúng không?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Dao à? Mẹ kiếp! Bạn định giết tôi vì chuyện này, phải không?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Trời ơi, trời ơi, trời ơi… Tôi đâu đáng phải chịu những chuyện này…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Nhìn tôi này, tôi van bạn, đừng làm thế!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeÁ-\\.\\. A- \\|ĐỊT MẸ! \\|Đồ khốn khoái hành hạ người khác!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Thôi được. Muốn giở trò bệnh hoạn chó chết gì với tao thì làm đi! Tao đéo quan tâm nữa!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "A… a… Đừng nữa…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeXin mày… Tao không… Tao không chịu nổi…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeGiết tao luôn đi… Tao không… Tao không chịu được nữa…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(rên rỉ thảm thiết)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeMẹ kiếp…! Địt mẹ mày…! (nức nở)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeMày… Biết gì không? Hình như tao hiểu chính xác tại sao mày làm thế rồi.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Mày nhận ra rồi, cứ làm tao đau thêm thì mày lại kiếm được nhiều tiền hơn.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Muốn làm chút việc tốt cho đời thì đáng đời tao lắm. Hóa ra tao là ân nhân bị chính cái nghề kiếm cơm của mình xé ra từng mảnh.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Hóa ra cứ làm việc tốt là phải trả giá.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Nhưng để tao nói cho mày nghe, đồ chó đẻ bệnh hoạn.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Ngay từ đầu, mày đâu có dành dụm cho cái “ca phẫu thuật” ấy. Mày đang dành dụm mua vé xuống địa ngục đấy.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Giờ mày thấy hãnh diện về mình chưa? Chỗ tiền vấy máu này có sưởi ấm được trái tim lạnh lẽo, đen ngòm của mày không?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Nhìn xem mày đã thành thứ gì. Một con quái vật. Rồi để làm gì?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Mày nghĩ mạng tao chẳng đáng gì chỉ vì tao là mấy đường nét và mảng màu nhạt trên màn hình của mày. Nhưng mày nhầm rồi.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Mày mới chẳng là cái thá gì. Chính đời mày mới phí hoài.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "M-mày chỉ là một kẻ đáng thương, cô độc, trút giận lên một người không thể chống trả.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Tao cá là mày sợ chết khiếp nếu phải làm chuyện này ngoài đời, đúng không? Với người có thể chống trả ấy?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Nhát quá, đéo dám ra ngoài tra tấn người thật à?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hê hê hê… Ừ, tao đoán đúng mà.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Vì mày biết mày sẽ phải trả giá đắt khi đối mặt với cái thứ đã quyết định cho mày tồn tại trên đời này.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Tao cá mày đang ngồi êm ru trên ghế, cứ bấm mãi con chuột bé xíu ấy…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Biết thừa rằng mày sẽ chẳng phải chịu hậu quả gì cho những việc mày làm với tao.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hê hê hê, mày thảm hại thật. Cứ… cứ nhấp chuột tiếp đi, mày còn việc gì khá hơn để làm đâu, nhỉ?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Mắc lừa rồi."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Mày tưởng mày thực sự nắm quyền à? Mày tưởng cứ chọc ngoáy, đâm xiên tao thế này mà tao chịu trận à?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Quá trớn rồi đấy, bạn hiền. Giờ tới lượt tao."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Để xem đổi vai rồi mày còn khoái đến đâu."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Nhấp chuột đi, nhấp như thể cái mạng chó của mày trông cả vào đấy, đồ khốn.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "CẮT! Cảnh này bỏ qua!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeMày-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeTAO CĂM THÙ MÀY, ĐỒ KHỐN BỆNH HOẠN!<br>TAO SẼ BẮT MÀY TRẢ GIÁ!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeTao sẽ- \\|Tao sẽ-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Tao sẽ… \\|làm gì chứ? Tao chẳng làm được gì, đúng không?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Với mày, tao chỉ là… chỉ là một mớ đường nét tô màu.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Một nhân vật hoạt hình bé tí đáng thương mà mày có thể tra tấn để thấy cái đời chó chết của mình đỡ tệ hơn.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Tao muốn chửi rủa bao nhiêu cũng được, nhưng… \\|Nhưng…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Nhưng ở đây mày mới là kẻ có quyền. Với mày, tao chỉ là… chỉ là một trò hề.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Chỉ có thế.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Này! Có vẻ bạn kiếm đủ tiền cho ca phẫu thuật rồi đấy."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Tất nhiên rồi, lại thêm một khách hàng hài lòng!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Không… Bạn sẽ không…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Làm ơn, nói là bạn sẽ không…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Bạn thắng rồi, được chưa…? Đừng… Đừng bắn tôi…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Được! ĐƯỢC RỒI! Đây! CẦM LẤY! CẦM HẾT ĐI!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Làm ơn, đi đi… Đi đi, để tôi yên…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Bạn vẫn chưa đủ hả hê sao? Bạn hành hạ tôi chưa đủ sao?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Làm ơn… xin… (nức nở)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“Tình trạng khá nghiêm trọng. E rằng phải phẫu thuật mới điều trị được. Chi phí sẽ khá cao. Tổng cộng 25.000 đô la.”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Lòng bạn chùng xuống. Đây đâu phải điều bạn muốn nghe. Làm sao kiếm được ngần ấy tiền trong thời gian ngắn đến vậy?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Bạn quyết định lái xe một vòng cho khuây khỏa, nhưng dọc đường lại bắt gặp một cảnh lạ mắt."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Bên đường có một quầy hàng nhỏ xinh, do một người đàn ông có vẻ thân thiện trông coi."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Bạn không khỏi chú ý đến giọng người đó. Nghe rất giống giọng bạn… thậm chí giống hệt."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Tò mò, bạn tấp xe vào lề rồi đi tới quầy."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Harvey vẫy tay chào từ quầy khi bạn lên xe rồi lái đi."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Ai ngờ bỏ một buổi chiều nhấp chuột vào một người Samari nhân hậu lại kiếm được ngần ấy tiền?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Đây rồi, giây phút mà bạn đã cố gắng suốt bấy lâu để có được."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Đã đến lúc bạn trải qua ca phẫu thuật ấy và khép lại chương này của cuộc đời mình."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Suốt chặng đường, bạn không khỏi tự hào vì đạt được mục đích mà tay không nhuốm quá nhiều máu."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Suốt chặng đường, bạn không khỏi tự hào vì đạt được mục đích mà tay chẳng nhuốm một giọt máu nào."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{KẾT THÚC TỐT"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Bạn bỏ lại thân thể đã bị hủy hoại của Harvey ở quầy. Đủ rồi, bạn nghĩ."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Chuyện bạn tra tấn Harvey vô cớ cứ đè nặng trong lòng,<br>nhưng ít ra giờ bạn giàu rồi."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Đây rồi, giây phút mà bạn đã cố gắng suốt bấy lâu để có được."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Bạn lên xe rồi lái đi. Một ngày dài đằng đẵng."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Ca phẫu thuật không có biến chứng. Chỉ đôi tháng nữa, bạn sẽ khỏe hẳn…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Nhưng mọi chuyện đâu phải lúc nào cũng đơn giản thế."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Hóa ra chuyện cắt xẻo người khác và gây thương tích nghiêm trọng đâu thể giấu nhẹm mãi."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Chưa kịp định thần, bạn đã đứng giữa phòng xử án, đối mặt với chính Harvey Harvington."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Bạn gần như không nhận ra anh ấy, nhưng ánh mắt đáng sợ ấy như xoáy thẳng vào tâm can bạn, nói lên nhiều hơn mọi lời khai."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Mọi bằng chứng đều chỉ ra bạn là thủ phạm. Xem ra bạn sắp lĩnh "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "một án tù chung thân ngon lành."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{KẾT THÚC THƯỜNG"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Tiếng súng vang lên, và thế là Harvey không còn nữa."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Bạn đứng đó, túi căng phồng vì thành quả lao động của mình."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Giờ thì đến lúc bạn được mổ sau bao lâu dành dụm tiền cho ca phẫu thuật ấy!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Phải không?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Hóa ra ngay từ đầu bạn đâu có thật sự cần ca phẫu thuật ấy.<br>Được mổ thì tốt, ừ, nhưng cũng chẳng phải chuyện sống còn gì."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Chẳng qua bạn ham giàu mà muốn kiếm tiền dễ dàng thôi."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Bạn leo lên chiếc minivan cùng từng xấp tiền bất chính, chuẩn bị lái xe về phía hoàng hôn."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Tốt nhất là đi thật xa trước khi cảnh sát phát hiện."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{KẾT THÚC XẤU"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Bản gỡ lỗi đến đây là hết."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Nóng lòng muốn biết sau này Harvey sẽ ra sao…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— DANH ĐỀ TRÒ CHƠI —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "TRÒ CHƠI: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "CÔNG CỤ LÀM TRÒ CHƠI: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "PHÁT TRIỂN: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "MỸ THUẬT: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "KỊCH BẢN: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "MỌI PHẦN KHÁC CHƯA LIỆT KÊ BÊN DƯỚI: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "CHỈ ĐẠO TUYỂN VAI: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— ÂM NHẠC —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Mở đầu]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "SÁNG TÁC: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Mẫu âm thanh lấy từ:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Nhạc chủ đề]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "SÁNG TÁC: ai biết đâu, Kevin McLeod chăng, quên rồi"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "dù sao dùng bản này cũng đâu phải trả tiền bản quyền"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "BIÊN TẬP: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Kết thúc xấu]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "SÁNG TÁC: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Mẫu âm thanh lấy từ:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— DIỄN VIÊN LỒNG TIẾNG —"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Bác sĩ Farfenfarffer: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— PHẦN BỔ TRỢ —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{HÃY TÔN THỜ"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Thoát"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Thoát menu Cài đặt."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Chung"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Âm lượng tổng"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Điều chỉnh âm lượng chung của trò chơi."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Âm lượng nhạc"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Điều chỉnh âm lượng nhạc nền."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Âm lượng âm thanh"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Điều chỉnh âm lượng hiệu ứng âm thanh và giọng nhân vật."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "The nonlexical gasp is readable in Vietnamese; preserve its pauses."
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "The nonlexical scream is readable in Vietnamese; preserve its rhythm, grouping and pauses."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "The approved Vietnamese character name and the credited performer retain their original spelling."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

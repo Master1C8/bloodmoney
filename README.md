@@ -39,6 +39,13 @@ must carry the exact English source and the target text. Schema 2 accounts for
 every source slot in `entries` or in `keep` with the original text and a reason.
 Schema 1 is available for partial probes.
 
+Arabic, Persian, Hebrew, Hindi, and Thai use the `noto-shaped` profile.
+Stage the font and OFL license for the locale's script in the directory
+listed in [the font manifest](renderers/shaping-fonts.json). The manifest
+gives the pinned URLs and SHA-256 hashes. The builder verifies both files,
+packages the renderer, and loads the shaped face alongside the original
+game font.
+
 The builder rejects an unsupported archive, unknown locale pack or ID,
 duplicates, stale source, and changed engine controls. It reopens each
 serialized patch, compares each target, and checks every protected value

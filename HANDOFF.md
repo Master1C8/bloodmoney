@@ -602,15 +602,38 @@ Runtime receipt `dist/probe.Yg4zkare/probe-result.json`, SHA-256
 `482c87f59b6fc4fefb05348945faebf3b0b42239d14d9660d0f98e759a6291af`.
 Run with `BLOODMONEY_PROBE_LOCALE=id tests/run-crossOver-probe.command`.
 
-Vietnamese (`vi`) has a complete working draft in
-`dist/vi-author-baseline.json` with 198 translations and 16 preserved
-strings, SHA-256
-`501d25cfa9f92139db29e33de509c40a24c110d89540ceed874ea4cc8c43e158`.
-The approved glossary layer SHA-256 is
+Vietnamese (`vi`) passed editorial review, packaging, and runtime checks
+with 198 translations and 16 preserved strings. The approved glossary
+layer SHA-256 is
 `d79b07f8dc76cc7931aaa39c381d0041fc24add412ac37991f1f39cd54f84c41`.
-The draft passed reinsertion and protected-value comparison. The Vietnamese
-font profile covers all 170 used code points with Comic Kids and bundled M+ 1m.
-Vietnamese author review, independent review, and in-game checks are pending.
+Independent reviewer `vietnamese_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce08-9443-7fa0-a1c5-31fc38a5221b`) reviewed the
+[214-ID closure](review/vi-c01.json), the
+[138-ID correction delta](review/vi-c02.json), and the
+[18-ID final delta](review/vi-c03.json), which passed. The final correction
+clarifies that Harvey asks for his burning clothes to be removed while
+leaving the garment unspecified.
+
+Build `dist/vi-e8492e8983db6acb`, pack SHA-256
+`e88f731af2e0441cf1f6f30cce51aab695fa7a158eb44106907d71504a89a7f5`.
+All 485 files passed archive verification, and the eight localized
+files match the CrossOver probe copy. Comic Kids and bundled M+ 1m
+cover all 170 used code points. Both GameFont faces loaded. CrossOver
+rendered all 168 dialogue rows and nine shaking groups without overflow,
+extra pages, or drawing-order errors. The intro advanced, settings and
+help displayed, and credits scrolled. Runtime receipt
+`dist/probe.f5AwmbcL/probe-result.json`, SHA-256
+`4a9580dac6f1f953fcdfff20750947504513f4070f9100fa8e2ca7ae0ebd17dc`.
+Run with `BLOODMONEY_PROBE_LOCALE=vi tests/run-crossOver-probe.command`.
+
+Swahili (`sw`) has a complete working draft in `dist/sw-author-baseline.json`
+with 198 translations and 16 preserved strings, SHA-256
+`159d74e002dd7e567c3b14806d7f8a006d058b2976e68a98462b2fcf781a90a9`.
+The approved glossary layer SHA-256 is
+`7b08c1551f6692e5f2b67ba3c9317ad665945fae18870e502d82065a197115c5`.
+The draft passed reinsertion and exact protected-value comparison. Comic
+Kids and the bundled ellipsis profile cover all 68 used code points.
+Author review, independent review, and runtime checks are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -866,4 +889,17 @@ for all five locales. Runtime receipt
 `dist/probe.b5ScTwOC/probe-result.json`, SHA-256
 `135f22f18f88ae8bdbb8c996de944d04fce08c565d46b8eb716cbec353cc9c96`.
 Probe source SHA-256 `a9f80a8c471756d231a3663f8d4ba6ea14a42fd4bf2c7b77b5ce20bcfa06ff1e`.
-Player-build integration and full-corpus checks remain pending.
+The `noto-shaped` player profile packages the pinned font and license,
+loads the renderer after the original plugins, and binds direction by
+locale. In an initial Arabic fixture, changing the default game font
+caused a stock line to overflow. The final build loads the shaped face
+separately and applies it when the text contains the target script.
+The synthetic Arabic player fixture verified all 490 game files. In
+CrossOver its Arabic intro, settings and help, shaking dialogue, and
+scrolling credits passed with the packaged plugin and font. The full
+probe ran 168 rows through the game and recorded no overflow or direction
+errors. Runtime receipt
+`dist/shaped-player-smoke-ar2/probe-result.json`, SHA-256
+`ca8e2715c6c6ba8ecd4accb7386272479d60690e82a8f238e4a090b54557caa3`.
+Static packaging checks selected the pinned font and direction for all
+five supported locales. Full translated-corpus checks remain pending.

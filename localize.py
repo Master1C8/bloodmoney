@@ -12,6 +12,7 @@ import tempfile
 from zipfile import ZipFile
 
 from renderers.cjk_package import CJK_PLUGIN, cjk_resources
+from renderers.shaped_package import SHAPED_PLUGIN, shaped_resources
 
 ROOT = Path(__file__).resolve().parent
 ARCHIVE_SHA = "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8"
@@ -317,27 +318,35 @@ def build(z, folder, patches):
 
 
 def font_patches(z, patches, locale, profile):
-    require(profile is None or profile in FONT_PROFILES or profile == "noto-cjk", "Unknown font profile")
+    require(profile is None or profile in FONT_PROFILES or profile in ("noto-cjk", "noto-shaped"),
+            "Unknown font profile")
     if profile is None:
         return
     font_css = z.read(ZIP_PREFIX + FONT_CSS)
-    if profile != "noto-cjk":
+    if profile in FONT_PROFILES:
         patches[FONT_CSS] = font_css + BUNDLED_FONT_BINDING % FONT_PROFILES[profile]
         return
 
-    patches.update(cjk_resources(ROOT, locale, font_css))
+    if profile == "noto-cjk":
+        plugin = CJK_PLUGIN
+        description = "CJK text wrapping for BLOODMONEY!"
+        resources, parameters = cjk_resources(ROOT, locale, font_css), {}
+    else:
+        plugin = SHAPED_PLUGIN
+        description = "Shaped text rendering for BLOODMONEY!"
+        resources, parameters = shaped_resources(ROOT, locale, font_css)
+    patches.update(resources)
     plugin_file = patches.get(PLUGIN_FILE)
     if plugin_file is None:
         plugin_file = z.read(ZIP_PREFIX + PLUGIN_FILE)
     plugins, header = options_decode(plugin_file)
-    require(not any(p["name"].casefold() == CJK_PLUGIN.casefold() for p in plugins),
-            f"Existing plugin named {CJK_PLUGIN}")
+    require(not any(p["name"].casefold() == plugin.casefold() for p in plugins),
+            f"Existing plugin named {plugin}")
     plugins.append({
-        "name": CJK_PLUGIN, "status": True,
-        "description": "CJK text wrapping for BLOODMONEY!", "parameters": {}
+        "name": plugin, "status": True, "description": description, "parameters": parameters,
     })
     encoded = options_encode(plugins, header)
-    require(options_decode(encoded)[0] == plugins, "CJK plugin configuration did not round-trip")
+    require(options_decode(encoded)[0] == plugins, f"{plugin} configuration did not round-trip")
     patches[PLUGIN_FILE] = encoded
 
 
