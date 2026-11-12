@@ -23,6 +23,7 @@ FONT_PROFILES = {
     "bundled-ukrainian": b"U+0400-045F, U+0490-0491, U+2026",
     "bundled-latin-extended": b"U+0100-017F",
     "bundled-hungarian": b"U+0100-017F, U+2026",
+    "bundled-greek": b"U+0370-03FF, U+2026",
 }
 BUNDLED_FONT_BINDING = (
     b'\n\n@font-face {\n'
