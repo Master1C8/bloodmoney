@@ -626,14 +626,41 @@ help displayed, and credits scrolled. Runtime receipt
 `4a9580dac6f1f953fcdfff20750947504513f4070f9100fa8e2ca7ae0ebd17dc`.
 Run with `BLOODMONEY_PROBE_LOCALE=vi tests/run-crossOver-probe.command`.
 
-Swahili (`sw`) has a complete working draft in `dist/sw-author-baseline.json`
-with 198 translations and 16 preserved strings, SHA-256
-`159d74e002dd7e567c3b14806d7f8a006d058b2976e68a98462b2fcf781a90a9`.
+Swahili (`sw`) passed editorial review, packaging, and runtime checks with
+198 translations and 16 preserved strings. The approved glossary layer
+SHA-256 is `7b08c1551f6692e5f2b67ba3c9317ad665945fae18870e502d82065a197115c5`.
+Independent reviewer `swahili_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce13-8842-7041-8876-bbf670974675`) reviewed the
+[214-ID closure](review/sw-c01.json), the
+[104-ID correction delta](review/sw-c02.json), and the
+[11-ID final delta](review/sw-c03.json), which passed.
+
+Build `dist/sw-ef302277a3893e86`, pack SHA-256
+`b4d4447c7c20185330c23ee9e13dff330846f144af2a397762ae5286c65e4de0`.
+All 485 files passed archive verification. The eight localized files
+match the CrossOver probe copy. Comic Kids and bundled M+ 1m cover all
+68 used code points, and both faces loaded. CrossOver rendered 168
+dialogue rows and nine shaking groups without overflow, extra pages,
+or drawing-order errors. The intro advanced, settings and help displayed,
+and credits scrolled. Runtime receipt `dist/probe.ZyKv4xRD/probe-result.json`,
+SHA-256 `35c59a7e5dab67232224308680f1a7785221fcd5f455b6d699825cb12d02f05b`.
+Run with `BLOODMONEY_PROBE_LOCALE=sw tests/run-crossOver-probe.command`.
+
+Arabic (`ar`) has a complete working draft in `dist/ar-author-baseline.json`
+with 199 translations and 15 preserved strings, SHA-256
+`06aa1ea5254dc74954d1d3c560d6e79cc50ffcb0f6a0587f42fb4ea5d0968f06`.
 The approved glossary layer SHA-256 is
-`7b08c1551f6692e5f2b67ba3c9317ad665945fae18870e502d82065a197115c5`.
-The draft passed reinsertion and exact protected-value comparison. Comic
-Kids and the bundled ellipsis profile cover all 68 used code points.
-Author review, independent review, and runtime checks are pending.
+`1e402a97aee9910b951ea4179cc4f92cb9b28af5fc374df745e138f840b796a8`.
+The draft passed exact protected-value comparison and all 107 used code
+points are in the pinned Noto Sans Arabic font. The initial full-draft
+CrossOver probe flagged an overflow in map 1, event 1, page 5, command 156.
+An intermediate form measured 565.4 px in a 564 px row, although the final
+run fit. The renderer now measures the widest grapheme prefix before
+selecting a line break. The same draft then passed all 168 dialogue rows,
+settings, help, intro progression, and credits. Runtime receipt
+`dist/ar-author-probe-prefix/probe-result.json`, SHA-256
+`b038125719eb30c9c134160b8dc9a86131f4f96f2ba9d24985c0fe26f2a5ec27`.
+Editorial review and runtime verification of the reviewed pack are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -903,3 +930,17 @@ errors. Runtime receipt
 `ca8e2715c6c6ba8ecd4accb7386272479d60690e82a8f238e4a090b54557caa3`.
 Static packaging checks selected the pinned font and direction for all
 five supported locales. Full translated-corpus checks remain pending.
+
+A follow-up fixture verified the unchanged Latin credit title under Arabic,
+Persian, and Hebrew. The row remains right-aligned while Canvas reads
+`BLOODMONEY!` left to right. The title's raster differed from the forced-RTL
+control in all three locales. All five locales passed the complete synthetic
+renderer probe. Runtime receipt `dist/probe.tEuFBVYS/probe-result.json`,
+SHA-256 `d0894600e9568a8210947ed7dec26cd6e2e532fe21705b9405696ded6265145d`.
+
+After the Arabic draft exposed wider intermediate forms, a regression fixture
+checked wrapping a word whose prefix is wider than its final form and keeping
+the wait on the preceding row. The complete five-locale synthetic probe also
+passed on the revised renderer. Runtime receipt
+`dist/probe.bJfXdZEY/probe-result.json`, SHA-256
+`a7d7f7993886af3a5d6301dcbb4e54ef419ef1c991175f45159d0a1557a1f687`.

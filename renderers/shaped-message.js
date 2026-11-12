@@ -2,8 +2,21 @@
 
 const { wrapShapedLines, visibleLine } = require("./shaped-lines.js");
 const graphemes = new Intl.Segmenter(undefined, { granularity: "grapheme" });
+const rtlLetters = /[\p{Script=Arabic}\p{Script=Hebrew}]/u;
 
 function wrapWithWaits(text, locale, width, measure) {
+    const prefixWidths = new Map();
+    function widestPrefix(line) {
+        let widest = 0;
+        // Joining or a ligature can make a finished word narrower than a
+        // prefix shown during the typewriter reveal.
+        for (const { index, segment } of graphemes.segment(line)) {
+            const prefix = visibleLine(line.slice(0, index + segment.length));
+            if (!prefixWidths.has(prefix)) prefixWidths.set(prefix, measure(prefix));
+            widest = Math.max(widest, prefixWidths.get(prefix));
+        }
+        return widest;
+    }
     return text.split("\n").map(paragraph => {
         const waits = [];
         let visible = "";
@@ -17,7 +30,7 @@ function wrapWithWaits(text, locale, width, measure) {
         }
         let offset = 0;
         let nextWait = 0;
-        return wrapShapedLines(visible, locale, width, measure).map(line => {
+        return wrapShapedLines(visible, locale, width, widestPrefix).map(line => {
             const end = offset + line.length;
             let raw = "";
             // A wait on a soft break belongs after the preceding text.
@@ -86,9 +99,12 @@ function installShapedMessage(WindowMessage, profileForText) {
             const bitmap = this.contents;
             if (profile.fontFace) bitmap.fontFace = profile.fontFace;
             const { fontSize, textColor } = bitmap;
+            const context = bitmap._context;
+            const savedDirection = context.direction;
             const blankHeight = this.lineHeight();
             let lineHeight;
             try {
+                context.direction = profile.direction;
                 applyLeadingStyle(this, style);
                 const body = state.text.slice(leadingBreaks.length + controls.length);
                 const wrapped = wrapWithWaits(body, profile.locale, width, text => this.textWidth(text));
@@ -97,6 +113,7 @@ function installShapedMessage(WindowMessage, profileForText) {
             } finally {
                 bitmap.fontSize = fontSize;
                 bitmap.textColor = textColor;
+                context.direction = savedDirection;
             }
             if (lineHeight > this.contents.height) throw new Error("Shaped line exceeds message window height");
             layout = { ...profile, x: state.left + padding, width, lineHeight,
@@ -183,10 +200,12 @@ function drawStaticText(bitmap, layout, profile, y) {
     const context = bitmap._context;
     const savedDirection = context.direction;
     try {
-        context.direction = profile.direction;
         bitmap.fontFace = profile.fontFace;
         const align = profile.direction === "rtl" ? "right" : "left";
         for (const row of layout.rows) {
+            // Keep Latin credits right-aligned in RTL locales while preserving
+            // the reading order of names and their trailing punctuation.
+            context.direction = rtlLetters.test(row.text) ? profile.direction : "ltr";
             bitmap.fontSize = row.fontSize;
             bitmap.textColor = row.textColor;
             bitmap.drawText(row.text, layout.padding, y, layout.width, row.height, align);
