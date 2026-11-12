@@ -110,6 +110,78 @@
         }
     }
 
+    function checkMixedBidi(window, locale, family, lineHeight) {
+        const bitmap = window.contents;
+        const context = bitmap._context;
+        const word = { ar: "مَرْحَبًا", fa: "می‌روم", he: "שָׁלוֹם" }[locale];
+        const amount = locale === "fa" ? "۲۵٬۰۰۰" : "25 000";
+        const gap = "\u2003\u2003";
+        const text = word + gap + "\u2066ABC" + gap + amount + "\u2069";
+        bitmap.fontFace = family;
+        bitmap.fontSize = window.standardFontSize();
+        const savedDirection = context.direction;
+
+        function draw(value, direction) {
+            context.direction = direction;
+            bitmap.clear();
+            bitmap.drawText(value, 12, 0, bitmap.width - 24, lineHeight, "right");
+            const pixels = context.getImageData(0, 0, bitmap.width, lineHeight).data;
+            const columns = Array.from({ length: bitmap.width }, (_, x) => {
+                let alpha = 0;
+                for (let y = 0; y < lineHeight; y++) alpha += pixels[(y * bitmap.width + x) * 4 + 3];
+                return alpha;
+            });
+            const groups = [];
+            for (const [x, alpha] of columns.entries()) {
+                if (!alpha) continue;
+                const group = groups[groups.length - 1];
+                if (group && x - group.end < bitmap.fontSize / 2) {
+                    group.end = x;
+                } else {
+                    groups.push({ start: x, end: x });
+                }
+            }
+            return groups.map(({ start, end }) => ({ start, end, columns: columns.slice(start, end + 1) }));
+        }
+
+        function difference(actual, reference) {
+            // The whole run may place a glyph at a different subpixel offset.
+            const length = Math.max(actual.length, reference.length) + 1;
+            const ink = reference.reduce((sum, alpha) => sum + alpha, 0);
+            return Math.min(...[-1, 0, 1].map(offset => {
+                let delta = 0;
+                for (let x = -1; x < length; x++) {
+                    delta += Math.abs((actual[x] ?? 0) - (reference[x + offset] ?? 0));
+                }
+                return delta / ink;
+            }));
+        }
+
+        try {
+            const expected = [["ABC", "ltr"], [amount, "ltr"], [word, "rtl"]];
+            const references = expected.map(([value, direction]) => draw(value, direction));
+            if (references.some(groups => groups.length !== 1)) {
+                throw new Error("Mixed bidi sample did not produce three identifiable ink groups: " + locale);
+            }
+            const classify = ({ start, end, columns }) => {
+                const scores = references.map(([reference]) => difference(columns, reference.columns));
+                const best = scores.indexOf(Math.min(...scores));
+                const distinct = scores.every((score, index) => index === best || score - scores[best] >= 0.2);
+                return { text: scores[best] <= 0.35 && distinct ? expected[best][0] : null, start, end, scores };
+            };
+            const visualOrder = draw(text, "rtl").map(classify);
+            const opposite = draw(text, "ltr").map(classify);
+            const order = groups => groups.map(group => group.text).join("|");
+            if (order(visualOrder) !== ["ABC", amount, word].join("|") ||
+                order(opposite) !== [word, "ABC", amount].join("|")) {
+                throw new Error("Unexpected mixed bidi visual order: " + JSON.stringify({ locale, visualOrder, opposite }));
+            }
+            return { direction: "rtl", text, visualOrder, opposite };
+        } finally {
+            context.direction = savedDirection;
+        }
+    }
+
     function checkWrappedDialogue(message, locale, sample, direction, family, lineHeight) {
         const bitmap = message.contents;
         const context = bitmap._context;
@@ -572,6 +644,9 @@
             }
             records.wrappedDialogue = checkWrappedDialogue(
                 windows.dialogue, locale, text, direction, face.family, records.dialogue.lineHeight);
+            if (direction === "rtl") {
+                records.mixedBidi = checkMixedBidi(windows.dialogue, locale, face.family, records.dialogue.lineHeight);
+            }
             result.samples[locale] = records;
         }
         scroll.terminateMessage();

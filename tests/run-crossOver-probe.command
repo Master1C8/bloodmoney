@@ -72,6 +72,7 @@ export CX_GRAPHICS_BACKEND=dxvk
     --cx-app "$windows_game\\BLOODMONEY!.exe" \
     --user-data-dir="$windows_game\\.nw-profile" \
     --disable-direct-composition --use-angle=d3d11 --in-process-gpu \
+    --disable-background-networking --no-first-run \
     --enable-logging=stderr --log-level=1 >"$probe/wine.log" 2>&1
 python3 - "$probe/probe-result.json" <<'PY'
 import json

@@ -577,15 +577,40 @@ Runtime receipt `dist/probe.S34VEtkW/probe-result.json`, SHA-256
 The standard QA entry point is
 `BLOODMONEY_PROBE_LOCALE=ro tests/run-crossOver-probe.command`.
 
-Indonesian (`id`) has a complete working draft in `dist/id-author-baseline.json`
-with 198 translations and 16 preserved strings, SHA-256
-`46f04d19e8402d6e735b5de889531ba6c937b3410f97c05477cf5980e82282f2`.
+Indonesian (`id`) passed editorial review, packaging, and runtime checks
+with 198 translations and 16 preserved strings. The approved glossary layer
+SHA-256 is `9fcba3e12fedf93209c77a97fffe0d77ff6bd0c4e7bef0a92803a7d057f48d5a`.
+Independent reviewer `indonesian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdfd-f12b-7521-956f-f776154021b6`) reviewed the
+[214-ID closure](review/id-c01.json) and passed the
+[97-ID correction delta](review/id-c02.json), including 11 corrections,
+and [10-ID layout correction delta](review/id-c03.json).
+
+Build `dist/id-1b977907ca8368b0`, pack SHA-256
+`1988c9ad0edaea822c2246386d17554158e614c1f745db4b5e186996f8ba00ea`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover
+all 66 used code points. CrossOver loaded both GameFont faces, including
+the ellipsis binding. An initial launch exited before its probe ran.
+A fresh profile with `--disable-background-networking --no-first-run`
+reached the game and showed one extra page in the booth tutorial. The final
+pack shortens that line and renders all 168 dialogue rows and nine shaking
+groups without overflow, extra pages, or drawing-order errors. The intro
+advanced, settings and help displayed, and credits scrolled. All eight
+patched files match the tested game. The isolated QA runner now uses
+the offline startup flags by default.
+Runtime receipt `dist/probe.Yg4zkare/probe-result.json`, SHA-256
+`482c87f59b6fc4fefb05348945faebf3b0b42239d14d9660d0f98e759a6291af`.
+Run with `BLOODMONEY_PROBE_LOCALE=id tests/run-crossOver-probe.command`.
+
+Vietnamese (`vi`) has a complete working draft in
+`dist/vi-author-baseline.json` with 198 translations and 16 preserved
+strings, SHA-256
+`501d25cfa9f92139db29e33de509c40a24c110d89540ceed874ea4cc8c43e158`.
 The approved glossary layer SHA-256 is
-`9fcba3e12fedf93209c77a97fffe0d77ff6bd0c4e7bef0a92803a7d057f48d5a`.
-The draft passed in-memory reinsertion and protected-value comparison.
-The profile routes the ellipsis to M+ 1m. All 66 used code points are
-covered. Next is the Indonesian author audit, independent review, and
-CrossOver verification.
+`d79b07f8dc76cc7931aaa39c381d0041fc24add412ac37991f1f39cd54f84c41`.
+The draft passed reinsertion and protected-value comparison. The Vietnamese
+font profile covers all 170 used code points with Comic Kids and bundled M+ 1m.
+Vietnamese author review, independent review, and in-game checks are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -832,6 +857,13 @@ Runtime receipt `dist/probe.aEUwLSun/probe-result.json`, SHA-256
 Probe source SHA-256 `ab27285bc4f457fbdcfbdef4d81cf4dfaa6a4b1e67bf9a6c3af213160b9c2a8e`.
 Message adapter SHA-256 `dcb5b38b99a221a18d4000a46a3c26714886b31c6e975f5545f790e578b7a389`.
 
-The adapter is loaded only by the probe. Remaining work includes verifying
-the visual order of mixed-direction spans, enabling the adapter in player
-builds, and testing each complete corpus.
+The mixed-direction fixture compared rasterized Arabic, Persian, and Hebrew
+runs against independently drawn word, Latin, and numeral samples. With the
+RTL base direction, the left-to-right pixel order was Latin text, amount,
+and the RTL word. The LTR control put the RTL word first. Both kept the
+digit order inside the amount. The same run passed the earlier fixtures
+for all five locales. Runtime receipt
+`dist/probe.b5ScTwOC/probe-result.json`, SHA-256
+`135f22f18f88ae8bdbb8c996de944d04fce08c565d46b8eb716cbec353cc9c96`.
+Probe source SHA-256 `a9f80a8c471756d231a3663f8d4ba6ea14a42fd4bf2c7b77b5ce20bcfa06ff1e`.
+Player-build integration and full-corpus checks remain pending.

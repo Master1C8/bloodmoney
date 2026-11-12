@@ -26,6 +26,10 @@ FONT_PROFILES = {
     "bundled-greek": b"U+0370-03FF, U+2026",
     "bundled-romanian": b"U+0100-017F, U+0218-021B, U+2026",
     "bundled-ellipsis": b"U+2026",
+    "bundled-vietnamese": (
+        b"U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, "
+        b"U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+2026"
+    ),
 }
 BUNDLED_FONT_BINDING = (
     b'\n\n@font-face {\n'

@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "id",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-ellipsis",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Hei! Namaku Harvey Harvington. Selamat datang di kiosku! Setiap kali kamu mengeklikku, aku kasih satu dolar.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Tawaran yang menggiurkan, kan?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Kiat sebelum mulai. Aku selalu bilang klik itu bagai mantra kecil. Makin kamu percaya, makin manjur mantranya buatmu.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Terus klik dan lihat apa yang terjadi!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Tunggu dulu, kenapa rasanya aku jadi… IIIIIIIIIIIIIIIIIIIIIIIIIII!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Waduh. (Tunggu beberapa detik!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Ayo, kamu pasti bisa!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Setiap klik membawamu selangkah lebih dekat menuju kejayaan!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Terus, kamu lagi lancar-lancarnya!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Kekuatan ada di ujung jarimu!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Eh, lihat! Kamu lihat tombol toko di atas sana?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Kalau tombolnya mulai menyala kuning, berarti ada barang baru yang keren buat dibeli. Coba lihat, kawan!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Haha, hentikan! Ah, bercanda, teruskan!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Wah, kamu sudah mulai jago!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hihi, geli!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Klikmu bikin aku senang hari ini!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Setiap klik membawamu selangkah lebih dekat menuju kejayaan!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Oh, lihat! Kamu dapat… jarum! Hehe, a-ayo lihat jadinya!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Aduh, oke, oke! Sekarang rasanya nggak cuma geli lagi, tapi kamu masih semangat!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Wah, kamu, eh… benar-benar menguji seberapa banyak rasa sakit yang bisa kutahan!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Aku kagum sama… kegigihanmu? Ya, sebut saja begitu! Aduh…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Ah! I-ingat, aku juga ada di sini! Tapi terus klik, kamu hebat… kayaknya?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Aduh, ini sudah nggak begitu seru! Tapi, hei, uangmu sudah lewat seribu dolar. Patut dibanggakan, tuh!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Maksudku, mungkin kita bisa istirahat dan coba yang lain? Misalnya… entahlah, perang bantal atau sesuatu yang nggak begitu… runcing?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "K-kamu yang main, jadi kamu yang putuskan! Lanjutkan kalau kamu rasa sanggup!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hehe… Kalau dipikir-pikir, ini… ini mirip akupunktur! Akupunktur yang sangat… menyakitkan.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Uh, ini mulai saaakit banget. B-bisa agak pelan sedikit…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Tanganmu pasti capek! G-gimana kalau coba yang lain? Yang nggak begitu… runcing.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "B-berapa tadi biaya operasi itu? 25.000? …Oh, s-sudah hampir cukup!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Itu… Oh! Kamu beli palu? M-mau kamu pakai buat apa?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Dengar, kita memang sudah bersenang-senang dengan jarum, tapi jangan sampai kelewatan, ya?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Kamu nggak benar-benar mau… Maksudku, kamu nggak bakal melakukannya, kan?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Ghhk! Ya Tuhan! B-bukan itu maksudku!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Kamu nggak bakal terus pakai itu, kan? Bilang kamu nggak bakal pakai itu lagi!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Kamu cuma… coba-coba, itu saja? Benar, kan?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Agh! Berhenti! Ini sudah nggak lucu!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Ah, cukup! Aku jadi takut, tahu nggak?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Tolong… aku mohon, berhenti! Ini bukan permainan lagi!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Setiap pukulan… semuanya terasa begitu nyata! Apa yang terjadi padaku?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "YA TUHAN! B-bisa kembali pakai bulu burung, tolong? Pakai jarum juga boleh!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Pokoknya… jangan palu ini! AAH!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(merintih) Tolong, berhenti! Ini benar-benar menyakitiku!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Aku… Aku bisa kasih bonus! Ya, kalau kamu nggak memukulku, uangmu kujadikan dua kali lipat!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "AH! N-nggak? Kamu nggak mau? Kamu cuma mau terus memukulku?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Ya Tuhan, dadaku mati rasa…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Apa… apa yang baru saja kamu beli? Gunting? Oh, tidak, tidak, tidak, tidak!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Tolong, tolong bilang kamu nggak bakal pakai itu padaku! Itu nggak boleh, kawan!\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Kamu… APA-APAAN INI?! Mataku! YA TUHAN, MATAKU!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Kamu monster! Apa-apaan kamu ini?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Kok tega? Kok bisa sekejam ini? K-kamu sudah bikin wajahku cacat!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Aku percaya padamu! Aku tahu ini cuma permainan buatmu, t-tapi buatku ini bukan permainan. Ini hidupku!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ngh… Kamu benar-benar akan terus melakukan ini, ya?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "D-dengar, ini bukan sekadar klik yang nggak berbahaya lagi. Kamu melukaiku parah!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Sialan, kamu pikir aku ini mainan yang bisa kamu permainkan sesukamu?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Aku punya… aku punya kehidupan di luar kios ini!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(merintih) Tolong, berhenti saja! Kamu bikin aku kesakitan sekali!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Aku… Aku bisa kasih bonus! Ya, kalau kamu berhenti sekarang, uangmu kujadikan dua kali lipat!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Ya Tuhan! Kamu mau membutakan mataku yang satu lagi juga, ya?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Dengar, i-ini hampir selesai, kan? Kamu cuma perlu 25.000 dolar, kan?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Sebatang… korek api? Apa, kamu mau membakarku?! Sudah, aku nggak tahan lagi!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Dengar, maaf kalau aku agak… berlebihan, tapi ini sudah keterlaluan! Cukup!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Kamu menang, oke? Nggak ada yang mengeklik sehebat kamu! Sekarang, tolong, aku mohon…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Berhenti sebelum keadaan benar-benar memburuk!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Apa yang sudah kamu lakukan?! Ya Tuhan, panas! Bajuku, bajuku terbakar!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Tolong aku! Lepaskan bajuku! Lepaskan dari tubuhku!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Kenapa?! Apa salahku padamu?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Oh, tolong, cukup! Aku kasih apa pun yang kamu mau, asal jangan lakukan ini!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Aku punya teman, keluarga! Pikirkan orang-orang yang peduli padaku di luar semua ini!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Aku… Aku bisa kasih bonus! Ya, kalau kamu berhenti sekarang, uangmu kujadikan dua kali lipat!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Malah, kuberikan semua uang di kios ini. Tolong, kasihanilah aku!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Nggak? Kamu nggak mau uang ini? Apa maumu dariku? Bilang, dan akan kulakukan!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Tolong berhenti, aku punya istri! Seorang anak laki-laki! Mereka membutuhkanku!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Kenapa kamu nggak mau berhenti? Demi segala yang suci, berhenti!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Maaf, ya? Apa pun yang kulakukan, aku minta maaf!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Nyawaku lebih berharga daripada permainan ini. Tolong, kasihanilah aku!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(isak tangis memilukan)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Dengar, i-ini hampir selesai, kan? Kamu cuma perlu 25.000 dolar, kan?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Pisau? Sialan! Kamu bakal membunuhku gara-gara ini, kan?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Ya Tuhan, ya Tuhan, ya Tuhan… Aku nggak pantas diperlakukan begini…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Lihat aku, kumohon, jangan lakukan ini!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeA-\\.\\. Aah- \\|BANGSAT! \\|Dasar bajingan sadis!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Ya sudah. Lakukan saja apa pun yang kamu mau padaku, dasar bajingan sinting! Aku sudah nggak peduli!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "A… aah… Cukup…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeTolong… Aku nggak bisa… Aku nggak tahan lagi…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeBunuh saja aku… Aku nggak bisa… Aku nggak sanggup menahannya…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(rengekan memilukan)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeSialan…! Persetan denganmu…! (terisak)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeKamu… Tahu nggak? Kurasa aku sudah tahu persis kenapa kamu melakukan ini.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Kamu sadar, makin kamu bikin aku kesakitan, makin banyak uang yang kamu dapat.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Pantas saja aku kena batunya karena coba berbuat baik di dunia ini. Rupanya aku si dermawan yang tercabik-cabik oleh usahanya sendiri.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Rupanya setiap perbuatan baik memang ada hukumannya.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Tapi dengar ini baik-baik, bajingan sinting.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Dari awal kamu bukan nabung buat “operasi” itu. Kamu nabung buat tiket ke neraka.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Sekarang kamu puas dengan dirimu sendiri? Apa uang berlumuran darah ini menghangatkan hatimu yang dingin dan hitam itu?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Lihat kamu sudah jadi apa. Monster. Dan buat apa?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Kamu pikir hidupku nggak ada harganya cuma karena aku ini garis dan warna pastel di layarmu. Tapi kamu salah.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Kamulah yang bukan siapa-siapa. Hidupmulah yang sudah tersia-siakan.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "K-kamu cuma jiwa malang dan kesepian yang melampiaskan amarah pada orang yang nggak bisa melawan.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Aku yakin kamu terlalu takut untuk melakukannya di dunia nyata, kan? Pada orang yang bisa melawan?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Dasar pengecut, nggak berani keluar dan menyiksa orang sungguhan?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hehehe… Ya, sudah kuduga.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Karena kamu tahu kamu bakal kena batunya saat berhadapan dengan entah siapa atau apa yang berkenan membiarkanmu ada di dunia ini.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Pasti enak, ya, duduk nyaman di kursimu sambil terus mengeklik dengan tetikus kecilmu…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Kamu tahu betul kamu nggak akan menanggung akibat dari apa yang kamu lakukan padaku.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hehehe, menyedihkan sekali kamu. Terus… terus saja klik, toh kamu nggak punya kegiatan yang lebih baik, kan?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Kena tipu, ya."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Kamu pikir kamu benar-benar pegang kendali? Kamu pikir bisa terus menusuk dan menyodokku, dan aku bakal diam saja?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Kamu sudah kelewatan, kawan. Sekarang giliranku."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Kita lihat apa kamu masih suka kalau peran kita bertukar."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Klik seakan-akan nyawamu bergantung pada tiap klik, bangsat.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "CUT! Adegan ini kita lewati!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeKamu-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeAKU BENCI KAMU, BANGSAT SINTING!<br>AKAN KUBUAT KAMU MEMBAYAR SEMUA INI!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeAku akan- \\|Aku akan-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Aku akan… \\|apa? Aku nggak bisa berbuat apa-apa, kan?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Bagimu aku cuma… cuma sekumpulan garis berwarna.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Kartun kecil menyedihkan yang bisa kamu siksa biar kamu merasa lebih baik soal hidupmu yang brengsek.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Aku bisa maki-maki kamu sepuasku, tapi… \\|Tapi…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Tapi di sini kamulah yang punya kuasa. Bagimu aku cuma… cuma lelucon.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Nggak lebih dari itu.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Hei! Sepertinya kamu sudah berhasil mengumpulkan uang yang kamu perlukan untuk operasi."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Satu lagi pelanggan puas, tentu saja!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Nggak… Kamu nggak akan…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Tolong, bilang kamu nggak akan…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Kamu menang, oke…? Jangan… Jangan tembak aku…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Baik! BAIK! Ini! AMBIL! AMBIL SEMUANYA!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Tolong, pergi saja… Pergi dan tinggalkan aku sendiri…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Kamu belum puas? Belum cukup kamu menyiksaku?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Tolong… sudah… (terisak)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“Kondisimu cukup serius. Kurasa satu-satunya cara untuk menanganinya adalah dengan operasi. Biayanya tidak murah. Totalnya 25.000 dolar.”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Hatimu mencelos. Bukan ini yang ingin kamu dengar. Bagaimana caranya mengumpulkan uang sebanyak itu dalam waktu sesingkat ini?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Kamu memutuskan untuk berkendara sejenak agar pikiranmu lebih tenang. Dalam perjalanan, sesuatu yang ganjil menarik perhatianmu."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Sebuah kios kecil yang unik berdiri di tepi jalan. Penjaganya seorang pria yang tampak ramah."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Kamu juga menyadari suara pria itu sangat mirip dengan suaramu… bahkan sama persis."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Karena penasaran, kamu menepi lalu menghampiri kios itu."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Harvey melambaikan tangan dari kiosnya saat kamu masuk ke mobil dan pergi."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Siapa sangka mengeklik orang Samaria yang baik hati itu sepanjang sore bisa menghasilkan uang sebanyak ini?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Inilah saat yang selama ini kamu perjuangkan."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Sudah waktunya menjalani operasi itu dan menutup bab ini dalam hidupmu."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Sepanjang perjalanan, kamu tak bisa menahan rasa bangga atas apa yang berhasil kamu capai tanpa terlalu banyak darah di tanganmu."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Sepanjang perjalanan, kamu tak bisa menahan rasa bangga atas apa yang berhasil kamu capai tanpa setetes pun darah di tanganmu."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{AKHIR BAIK"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Kamu meninggalkan tubuh Harvey yang sudah koyak di kios. Cukup, pikirmu."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Siksaan tak masuk akal yang kamu timpakan pada Harvey membebani pikiranmu,<br>tetapi setidaknya sekarang kamu kaya."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Inilah saat yang selama ini kamu perjuangkan."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Kamu masuk ke mobil dan pergi. Hari yang melelahkan."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Operasi berjalan tanpa komplikasi. Dalam dua bulan saja, kamu akan kembali sehat sepenuhnya…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Namun, semuanya tidak bisa selalu sesederhana itu."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Ternyata, mutilasi dan penganiayaan yang mengakibatkan luka berat bukan hal yang bisa kamu tutup-tutupi selamanya."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Tahu-tahu kamu sudah berada di ruang sidang, berhadapan langsung dengan Harvey Harvington sendiri."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Kamu nyaris tak mengenalinya, tetapi tatapan mengerikan yang menembus jiwamu itu bicara lebih banyak daripada kesaksian apa pun."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Semua bukti mengarah kepadamu, dan sepertinya yang menantimu adalah "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "hukuman penjara seumur hidup yang lezat."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{AKHIR NORMAL"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Letusan tembakan terdengar. Harvey pun tiada."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Kamu berdiri di sana dengan saku penuh hasil jerih payahmu."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Nah, sudah waktunya menjalani operasi yang dananya sudah lama kamu kumpulkan!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Iya, kan?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Ternyata, dari awal kamu memang tidak perlu operasi itu.<br>Kalau bisa menjalaninya, tentu bagus, tapi nyawamu tidak bergantung padanya."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Bukan itu tujuanmu. Kamu cuma tergiur untuk jadi kaya dengan mudah."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Kamu masuk ke minivan dengan bergepok-gepok uang haram dan bersiap melaju ke arah matahari terbenam."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Sebaiknya pergi sejauh mungkin sebelum polisi menyadarinya."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{AKHIR BURUK"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Sampai di sini versi debug-nya."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Nggak sabar ingin tahu bakal jadi seperti apa Harvey nanti…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— KREDIT GIM —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "GIM: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "MESIN GIM: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "PENGEMBANG: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "SENI VISUAL: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "PENULIS: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "SEMUA YANG TIDAK TERCANTUM DI BAWAH INI: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "PENGARAH PEMILIHAN PEMERAN: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— MUSIK —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Pembuka]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPONIS: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Sampel dari:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Tema Utama]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "KOMPONIS: entahlah, mungkin Kevin McLeod, aku lupa"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "tapi lagunya toh bebas royalti"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "PENYUNTINGAN: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Akhir Buruk]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "KOMPONIS: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Sampel dari:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— PENGISI SUARA —"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Dokter Farfenfarffer: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— PLUGIN —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{SEMBAHLAH"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Keluar"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Menutup menu Pengaturan."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Umum"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Volume utama"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Mengatur volume keseluruhan gim."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Volume musik"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Mengatur volume musik latar."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Volume suara"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Mengatur volume efek suara dan suara karakter."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "The nonlexical gasp is readable in Indonesian; preserve its pauses."
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "The nonlexical scream is readable in Indonesian; preserve its rhythm, grouping and pauses."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "The approved Indonesian character name and the credited performer retain their original spelling."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

@@ -171,10 +171,13 @@
         };
         result.renderer = Graphics.isWebGL() ? "WebGL" : "Canvas";
         result.viewport = [Graphics.width, Graphics.height];
-        const faces = await document.fonts.load("28px GameFont", amountText);
+        const corpus = [...Object.values(pack.entries).map(entry => entry.target),
+            ...Object.values(pack.keep || {}).map(entry => entry.source)];
+        const glyphs = [...new Set(corpus.flatMap(text => Array.from(withoutControls(text))))].join("");
+        const faces = await document.fonts.load("28px GameFont", glyphs);
         result.fontFaces = faces.map((face) => ({ family: face.family, range: face.unicodeRange, status: face.status }));
         if (!faces.length || faces.some(face => face.status !== "loaded")) {
-            throw new Error("A GameFont face for the introduction was not loaded");
+            throw new Error("A GameFont face for the localized text was not loaded");
         }
 
         title.commandOptions();
