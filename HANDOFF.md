@@ -1096,3 +1096,41 @@ The 11 Python regression tests passed. Local builds remain available through
 the locale picker. Source-only archival is pending because the required
 `/Users/antonkrutov/Desktop/ProjectStorageAudit/policies/SOURCE_ONLY_ARCHIVAL.md`
 reference was unavailable at finalization.
+
+## Installer and project cleanup
+
+The Sonic installer source was the archived canonical checkout
+`/Volumes/KINGSTONMAC/old projects/The Murder of Sonic the Hedgehog Localization`
+at `d9213cfbc4b650f73be80e46c54a340f26fd941a`. BLOODMONEY! keeps its SwiftUI
+picker, phase controls and launch action on macOS and its Win32 sidebar,
+game-folder picker and background worker on Windows. The game icon comes from
+the pinned Windows archive. Steam discovery and Unity payload handling were
+replaced with itch.io release validation, CrossOver discovery/launch, and the
+existing RPG Maker MV packer. A common offline engine applies the selected
+language on both platforms, keeps an original-file backup by SHA-256, and uses a
+persistent journal to roll back interrupted changes. Both apps include all 30
+locales and can restore the original English files.
+
+Installer source is in `installer/`. `dist/installer/` holds both archives
+and their SHA-256 manifest. A rebuild needs the archive and pinned fonts already
+specified above. The verified build tool was Go 1.26.11 for darwin/arm64 from
+`https://go.dev/dl/`, SHA-256
+`e3a42e67a7a8acf450ebada2b074c7ca863000ca514907b7185b45e8f5cdff57`.
+
+The packaged macOS engine applied all 30 locales on an isolated fixture made
+from the pinned archive. The packaged Windows engine applied Arabic, Japanese
+and Spanish on a separate fixture under CrossOver. Both restored English and
+verified retry, interruption recovery, conflict rejection, and preservation of
+fixture saves and unrelated files. The universal macOS app passed signature
+verification and started from the delivered archive. Native Windows and an
+installer-launched game session were not run in this cycle. See
+`dist/installer/SHA256SUMS.txt` for archive hashes.
+
+The cleanup removed 16,049 byte-identical copies of original game files from
+completed inactive probes and older unreferenced locale builds
+(89,765,181,095 logical bytes). It preserved probe receipts, profiles, saves,
+logs, original archive, pinned font inputs, all current per-locale builds and
+active probes. All 14,595 game files across the 30 current builds passed
+verification after cleanup. A pruned historical directory serves as an evidence
+directory. Generate a new disposable copy with
+`tests/run-crossOver-probe.command` when running a new probe.

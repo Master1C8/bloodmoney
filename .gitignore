@@ -2,3 +2,5 @@
 /install-verification/
 /texture-reference/
 __pycache__/
+.DS_Store
+/installer/engine/payload.zip

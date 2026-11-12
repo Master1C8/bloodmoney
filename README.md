@@ -71,3 +71,38 @@ handlers, advances the first dialogue, sends each message group through the
 actual window renderer, and runs the scrolling credits through the game
 interpreter. The receipt records layout findings, font loading and progression.
 See the [handoff](HANDOFF.md) for coverage and limitations.
+
+## Localization installer
+
+Use the macOS or Windows archive in `dist/installer/`. Both include all 30
+languages and an **English (original)** option.
+
+- **macOS 14 or later** — Extract `BLOODMONEY-Mac-CrossOver.zip` and open
+  **BLOODMONEY! — VN Revival.app**. It looks for the original Windows game in
+  the BLOODMONEY CrossOver bottle. Use **Game folder…** if the game is elsewhere.
+  The macOS app uses CrossOver to run the Windows game.
+- **Windows 10 or 11 (64-bit)** — Extract the entire
+  `BLOODMONEY-Windows.zip` archive and run **BLOODMONEY! Localization
+  Installer.exe**. Keep the engine executable alongside it. Select the
+  extracted **Click Me** folder if the installer is outside the game folder.
+
+Close BLOODMONEY!, select a language, and click **Install localization**. Use
+**Launch game** after the installer finishes. To change languages, reopen the
+installer or select **Change language** on macOS. To return to English, pick
+**English (original)**. The installer verifies the game build and the files it
+will change, stores originals locally for restoration, and recovers interrupted
+switches when it next runs. It leaves saves, voices, and artwork in place.
+
+Rebuild on macOS with Command Line Tools for Xcode, Go 1.26 or later, Python 3,
+ImageMagick and the x86-64 MinGW compiler and resource compiler. Stage the pinned
+font files listed above. The only game input is the verified itch.io Windows ZIP.
+
+```bash
+installer/build.sh "$BLOODMONEY_ARCHIVE"
+python3 -B installer/test_engine.py dist/installer-build/engine-arm64 "$BLOODMONEY_ARCHIVE"
+(cd dist/installer && shasum -a 256 -c SHA256SUMS.txt)
+```
+
+Use `engine-amd64` instead of `engine-arm64` when running the engine test on
+an Intel Mac. The local Mac bundle uses an ad hoc signature. The Windows
+installer uses a native Win32 front end.
