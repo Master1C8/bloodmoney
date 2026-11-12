@@ -24,6 +24,7 @@ FONT_PROFILES = {
     "bundled-latin-extended": b"U+0100-017F",
     "bundled-hungarian": b"U+0100-017F, U+2026",
     "bundled-greek": b"U+0370-03FF, U+2026",
+    "bundled-romanian": b"U+0100-017F, U+0218-021B, U+2026",
 }
 BUNDLED_FONT_BINDING = (
     b'\n\n@font-face {\n'
