@@ -646,21 +646,49 @@ and credits scrolled. Runtime receipt `dist/probe.ZyKv4xRD/probe-result.json`,
 SHA-256 `35c59a7e5dab67232224308680f1a7785221fcd5f455b6d699825cb12d02f05b`.
 Run with `BLOODMONEY_PROBE_LOCALE=sw tests/run-crossOver-probe.command`.
 
-Arabic (`ar`) has a complete working draft in `dist/ar-author-baseline.json`
-with 199 translations and 15 preserved strings, SHA-256
-`06aa1ea5254dc74954d1d3c560d6e79cc50ffcb0f6a0587f42fb4ea5d0968f06`.
-The approved glossary layer SHA-256 is
+Arabic (`ar`) passed editorial review, packaging, and runtime checks with
+199 translations and 15 preserved strings. The approved glossary layer
+SHA-256 is
 `1e402a97aee9910b951ea4179cc4f92cb9b28af5fc374df745e138f840b796a8`.
-The draft passed exact protected-value comparison and all 107 used code
-points are in the pinned Noto Sans Arabic font. The initial full-draft
-CrossOver probe flagged an overflow in map 1, event 1, page 5, command 156.
+Independent reviewer `arabic_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce1f-a526-7bf1-a38d-6f617f19f95f`) reviewed the
+[214-ID closure](review/ar-c01.json), the
+[166-ID correction delta](review/ar-c02.json), and the
+[73-ID final delta](review/ar-c03.json), which passed. The credits use
+`د.` for Doctor Farfenfarffer to preserve gender ambiguity.
+
+Build `dist/ar-99993afd1228f4ce`, pack SHA-256
+`1223f2a3de0a7fbb3fbea5a974e26d7c08091003fb1e0de7b3587c7ae17c68ff`.
+All 490 files passed archive verification, and all 13 patched files match
+the CrossOver probe copy. The pinned Noto Sans Arabic font covers all 107
+used code points and loaded in CrossOver. Three wording adjustments kept
+the dialogue within the original pages. All 168 dialogue rows, nine shaking
+groups, and nine settings strings passed layout and direction checks. The
+intro advanced, and credits scrolled. Runtime receipt
+`dist/probe.Uipkd0fg/probe-result.json`, SHA-256
+`fb4dd75c785c56e39cd6e3ce7fe62db4b10266810c6ef4cf0e757b9b39df67c2`.
+Run with `BLOODMONEY_PROBE_LOCALE=ar tests/run-crossOver-probe.command`.
+
+The initial Arabic draft probe flagged overflow in map 1, event 1, page 5,
+command 156.
 An intermediate form measured 565.4 px in a 564 px row, although the final
 run fit. The renderer now measures the widest grapheme prefix before
 selecting a line break. The same draft then passed all 168 dialogue rows,
 settings, help, intro progression, and credits. Runtime receipt
 `dist/ar-author-probe-prefix/probe-result.json`, SHA-256
 `b038125719eb30c9c134160b8dc9a86131f4f96f2ba9d24985c0fe26f2a5ec27`.
-Editorial review and runtime verification of the reviewed pack are pending.
+
+Persian (`fa`) has a complete working draft in `dist/fa-author-baseline.json`
+with 199 translations and 15 preserved strings, SHA-256
+`175b0a4811079a8ee9b2531c825f70b79773254a148dd5bf96f32e01916f292e`.
+The approved glossary layer SHA-256 is
+`d22805ba05edf076fcfff878107140bcf54886907308d4cb3cf295e171dd02aa`.
+All 103 used code points are covered by the pinned Noto Sans Arabic face.
+The 490-file draft passed the CrossOver probe for all 168 dialogue rows,
+nine settings strings, intro progression and scrolling credits. Runtime
+receipt `dist/fa-author-probe/probe-result.json`, SHA-256
+`32da81c763f97306dbba1f7156d0c64b10e81991519822763b095e77e783bbe7`.
+Editorial review and checks of the reviewed pack are pending.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -929,7 +957,7 @@ errors. Runtime receipt
 `dist/shaped-player-smoke-ar2/probe-result.json`, SHA-256
 `ca8e2715c6c6ba8ecd4accb7386272479d60690e82a8f238e4a090b54557caa3`.
 Static packaging checks selected the pinned font and direction for all
-five supported locales. Full translated-corpus checks remain pending.
+five supported locales. The Arabic pack has since passed full-corpus checks.
 
 A follow-up fixture verified the unchanged Latin credit title under Arabic,
 Persian, and Hebrew. The row remains right-aligned while Canvas reads

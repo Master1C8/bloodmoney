@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "ar",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-shaped",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "أهلًا! اسمي هارفي هارفينغتون، وأهلًا بك في كشكي! كلما نقرت عليّ، أعطيتك دولارًا.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "تبدو صفقة مغرية، أليس كذلك؟"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "نصيحة صغيرة قبل البدء: أقول دومًا إن النقرات كالتعاويذ الصغيرة. كلما آمنت بها، نفعتك أكثر.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "واصل النقر وحسب، لترى ما سيحدث!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "لحظة، لماذا أشعر بهذا القدر من… آآآآآآآآآآآآآآآآآآآآآآآآآآآآآ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "يا ويلي. (انتظر بضع ثوانٍ!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "هيا، يمكنك فعلها!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "كل نقرة تقرّبك خطوة من المجد!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "واصل، نجاح تلو الآخر!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "القوة عند أطراف أصابعك!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "أوه، انظر! أترى زر المتجر في الأعلى؟"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "حين يضيء بالأصفر، ستعرف أن هناك غرضًا جديدًا رائعًا يمكنك شراؤه. هيا، ألقِ نظرة!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "هاها، كفّ عن ذلك! لا، أمزح فقط، واصل!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "رائع، بدأت تتقن الأمر حقًا!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "هيهي، هذا يدغدغني!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "نقراتك هذه أسعدتني اليوم!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "كل نقرة تقرّبك خطوة من المجد!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "أوه، لقد حصلت على… إبرة! هيهي، لَـ… لنرَ كيف سيجري الأمر!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "آخ، حسنًا، حسنًا! لم تعد هذه مجرد دغدغة، لكنك لا تزال تواصل بحماس!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "واو، أنت، آه… تتخطى حقًا حدود احتمالي للألم!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "يعجبني هذا… الإصرار؟ حسنًا، لنسمّه كذلك! آخ…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "آآه! تَـ… تذكّر أنني هنا أيضًا! لكن واصل النقر، فأنت تحسن صنعًا… على ما أظن؟\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "آخ، لم يعد الأمر ممتعًا حقًا! لكن مهلًا، لقد تجاوزت ألف دولار الآن، وهذا يدعو للفخر!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "لِمَ لا نستريح ونجرّب شيئًا آخر؟ مثلًا… لا أدري، معركة وسائد أو شيء بطرف أقلّ… حدّة؟\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "أظـ… أظن أن القرار بيدك، فأنت من يلعب! واصل إن ظننت أنك تستطيع تحمّل الأمر!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "هيهي… بشكل ما، هذا… هذا يشبه الوخز بالإبر! وخز بالإبر… مؤلم جدًا.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "أغ، بدأ الألم يشتدّ كثيييرًا. هـ… هل يمكنك أن تتمهّل قليلًا…؟\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…لا بد أن يديك متعبتان جدًا! مـ… ما رأيك في تجربة شيء آخر؟ شيء بطرف أقلّ… حدّة.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "كـ… كم قلت إن العملية الجراحية ستكلّف؟ ٢٥٬٠٠٠؟ …أوه، لَـ… لقد اقتربنا!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "هذه… أوه! اشتريت مطرقة؟ مـ… ماذا ستفعل بها؟\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "اسمع، أعلم أننا استمتعنا بالإبرة، لكن لا داعي للتهوّر، اتفقنا؟\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "لا تريد حقًا أن… أعني، لن تفعلها، صحيح؟\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "غخ! يا إلهي! هذا… ليس هذا ما قصدته!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "لن تواصل استخدامها حقًا، أليس كذلك؟ قل لي إنك لن تستخدمها!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "أنت فقط… تجرّبها، أليس كذلك؟ صحيح؟!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "آخ! توقف! لم يعد هذا مضحكًا!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "آه، كفى! أنت تخيفني، حسنًا؟\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "أرجوك… أتوسل إليك، توقف! لم تعد هذه لعبة!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "كل ضربة… أشعر بوقع كل واحدة منها فعلًا! ما الذي يحدث لي؟\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "يا إلهي! هـ… هل يمكننا العودة إلى الريشة، أرجوك؟ حتى الإبرة لا بأس بها!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "لكن… لا تستخدم هذه المطرقة! آآه!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(أنين خافت) أرجوك، توقف! هذا يؤلمني حقًا!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "سأ… يمكنني أن أعطيك مكافأة! أجل، إن لم تضربني، سأضاعف مالك!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "آآه! لَـ… لا؟ لا تريد ذلك؟ تريد فقط أن تواصل ضربي؟\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "يا إلهي، لا أشعر بصدري…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "ماذا… ماذا اشتريت للتو؟ مقصًّا؟ أوه، لا، لا، لا، لا!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "أرجوك، أرجوك قل لي إنك لن تستخدمه عليّ! هذا ممنوع تمامًا، اتفقنا؟\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "أنت… ما هذا بحق الجحيم؟! عيني! يا إلهي، عيني!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "أنت وحش! ما خطبك بحق الجحيم؟!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "كيف استطعت؟ كيف أمكنك أن تقسو هكذا؟ لَـ… لقد شوّهتني!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "لقد وثقت بك! أعلم أن هذه مجرد لعبة بالنسبة إليك، لـ… لكن هذه ليست لعبة بالنسبة إليّ، هذه حياتي!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "أغ… ستواصل فعل ذلك حقًا، أليس كذلك؟\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "ا… اسمع، لم يعد هذا نقرًا غير مؤذٍ. أنت تؤذيني بشدة!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "اللعنة، أتظن أنني مجرد دمية تلعب بها كما تشاء؟!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "لي… لي حياة خارج هذا الكشك!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(أنين خافت) أرجوك، توقف فحسب! أنت تسبب لي ألمًا شديدًا!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "سأ… يمكنني أن أعطيك مكافأة! أجل، إن توقفت الآن، سأضاعف مالك!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "يا إلهي! تحاول أن تفقدني البصر في عيني السليمة أيضًا، أليس كذلك؟!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "اسمع، لَـ… لقد أوشكنا على الانتهاء، أليس كذلك؟ لم تكن بحاجة إلا إلى ٢٥٬٠٠٠ دولار، صحيح؟\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "عود… ثقاب؟ ماذا، هل ستحرقني؟! كفى، لقد طفح الكيل!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "اسمع، آسف إن بالغت قليلًا… لكنني لن أقبل بهذا! كفى!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "لقد فزت، اتفقنا؟ لا أحد ينقر مثلك! والآن أرجوك، أتوسل إليك…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "توقف قبل أن تسوء الأمور حقًا!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "ماذا فعلت؟! يا إلهي، أنا أحترق! ملابسي، إنها تشتعل!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "ساعدني! انزعها! انزعها عني!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "لماذا؟! ماذا فعلت لك أصلًا؟!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "أرجوك، كفى! سأعطيك ما تشاء، فقط لا تفعل هذا!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "لديّ أصدقاء وعائلة! فكّر فيمن يهتمون لأمري خارج كل هذا!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "سأ… يمكنني أن أعطيك مكافأة! أجل، إن توقفت الآن، سأضاعف مالك!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "بل سأعطيك كل المال في الكشك، فقط ارحمني!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "لا؟ ألا تريد هذا المال؟ ماذا تريد مني؟ قل لي وسأفعل!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "أرجوك، توقف، لديّ زوجة! وابن! إنهما بحاجة إليّ!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "لماذا لا تتوقف؟ توقف بحق كل ما هو مقدّس!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "أنا آسف، اتفقنا؟ أيًّا كان ما فعلته، فأنا آسف!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "حياتي أغلى من هذه اللعبة، أرجوك ارحمني!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(نشيج مثير للشفقة)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "اسمع، لَـ… لقد أوشكنا على الانتهاء، أليس كذلك؟ لم تكن بحاجة إلا إلى ٢٥٬٠٠٠ دولار، صحيح؟\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "سكين؟ اللعنة! ستقتلني من أجل هذا، أليس كذلك؟!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "يا إلهي، يا إلهي، يا إلهي… لا أستحق شيئًا من هذا…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "انظر إليّ، أتوسل إليك، لا تفعل هذا!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shakeآ-\\.\\. آه- \\|اللعنة! \\|تبًا لساديتك المريضة!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…حسنًا إذًا. افعل بي ما يحلو لك، تبًا لأفعالك المريضة! لم أعد أبالي!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "آ… آه… كفى…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shakeأرجوك… لا أستطيع… لا أستطيع الاحتمال…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shakeاقتلني وحسب… لا أستطيع… لا أطيق هذا…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(أنين مثير للشفقة)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shakeاللعنة…! تبًا لك…! (ينتحب)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shakeأنت… أتعلم؟ أظن أنني عرفت بالضبط لماذا تفعل هذا.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "أدركت أنك كلما زدت ألمي، جنيت مالًا أكثر.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "هذا جزائي على محاولة فعل الخير في الدنيا. أنا إذًا ذلك المحسن الذي مزّقه مشروعه الخاص.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "يبدو أنه لا عمل صالحًا يمرّ بلا عقاب.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "لكن لديّ ما أقوله لك، تبًا لخسّتك ولمن أنجبك.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "لم تكن تدّخر المال لتلك «العملية الجراحية» المزعومة. كنت تدّخر ثمن تذكرة إلى الجحيم.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "هل تشعر بالرضا عن نفسك الآن؟ هل يدفئ هذا المال الملطخ بالدم قلبك البارد الأسود؟\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "انظر إلى ما أصبحت عليه. وحش. ولأجل ماذا؟"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "تحسب حياتي بلا قيمة لمجرد أنني خطوط وألوان باستيل على شاشتك. لكنك على خطأ.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "أنت من لا يساوي شيئًا. حياتك أنت التي ذهبت هباءً.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "أنـ… أنت مجرد روح بائسة وحيدة تفرغ غضبها في شخص لا يستطيع الدفاع عن نفسه.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "أراهن أنك ستخاف من فعل هذا في الواقع، أليس كذلك؟ بشخص يستطيع ردّ الضربة؟\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "ما هذا الجبن اللعين؟ ألا تجرؤ على الخروج وتعذيب شخص من لحم ودم؟"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "هيهيهي… أجل، هذا ما ظننته.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "لأنك تعرف أنك ستدفع الثمن غاليًا حين تواجه أيًّا كان من رأى أن يسمح لك بالوجود في هذا العالم.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "أراهن أنك تجلس بكل راحة على كرسيّك ذاك، تواصل النقر بتلك الفأرة الصغيرة…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "وأنت تعلم تمامًا أنك لن تواجه أي عواقب لما تفعله بي.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "هيهيهي، كم تثير الشفقة. واصل… واصل النقر وحسب، لا شيء أفضل لديك لتفعله، صحيح؟\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "انطلت عليك الحيلة."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "أتظن أن الأمر بيدك حقًا؟ أتظن أنك تستطيع مواصلة وخزي ونغزي هكذا وسأظل أتحمل؟"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "لقد تماديت. والآن جاء دوري."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "لنرَ كم سيعجبك الأمر حين تنقلب الأدوار."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "اللعنة، انقر كأن حياتك تتوقف على ذلك، يا حثالة!\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "قطع! سنتخطى هذا المشهد!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shakeأنت-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shakeأكرهك من أعماقي، تبًا لك ولقسوتك المريضة!<br>سأجعلك تدفع ثمن هذا!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shakeسأ- \\|سأ-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "سأ… \\|ماذا؟ لا أستطيع فعل شيء، أليس كذلك؟\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "أنا مجرد… مجرد بضعة خطوط ملوّنة في نظرك.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "شخصية كرتونية صغيرة بائسة يمكنك تعذيبها كي تهوّن على نفسك بؤس حياتك اللعينة.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "أستطيع أن أشتمك قدر ما أشاء، لكن… \\|لكن…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "لكن القوة هنا لك. أنا مجرد… مجرد أضحوكة في نظرك.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "لا أكثر.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "مرحبًا! يبدو أنك جمعت المال الذي تحتاج إليه للعملية الجراحية."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "اسم آخر على قائمة الزبائن الراضين، بالطبع!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "لا… لن تفعل…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "أرجوك، قل لي إنك لن…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…لقد فزت، اتفقنا…؟ فقط لا… لا تطلق النار عليّ…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…حسنًا! حسنًا! هاك! خذ المال! خذه كله!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "أرجوك، اذهب وحسب… اذهب ودعني وشأني…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "ألم تكتفِ بعد؟ ألم تعذّبني بما يكفي؟"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "أرجوك… فقط… (ينتحب)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]«حالتك خطيرة إلى حدّ بعيد. أخشى أن العلاج لا يكون إلا بعملية جراحية. تكلفتها مرتفعة، والإجمالي ٢٥٬٠٠٠ دولار.»"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]ينقبض قلبك. لم يكن هذا ما أردت سماعه. كيف ستدبّر كل هذا المال في هذا الوقت القصير؟"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]تقرر أن تقود قليلًا لتصفّي ذهنك، لكن مشهدًا غريبًا يلفت نظرك في الطريق."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]إنه كشك لطيف على جانب الطريق يديره رجل يبدو ودودًا."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]ولا يفوتك أن صوته يشبه صوتك كثيرًا… بل يطابقه تمامًا."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]يدفعك الفضول إلى التوقف على جانب الطريق والتوجه إلى الكشك."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]يلوّح هارفي مودّعًا من الكشك بينما تركب سيارتك وتنطلق."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]من كان يتوقع أن تجني كل هذا المال من قضاء فترة بعد الظهر في النقر على السامري الصالح؟"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]ها قد حانت اللحظة التي سعيت إليها طوال هذا الوقت."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]حان وقت الخضوع للعملية الجراحية وطيّ هذا الفصل من حياتك."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]وطوال الطريق لا يسعك إلا أن تفخر بما حققته من دون أن تلطّخ يديك بدم كثير."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]وطوال الطريق لا يسعك إلا أن تفخر بما حققته من دون أن تلطّخ يديك بقطرة دم واحدة."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{النهاية الجيدة"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]تترك جسد هارفي المشوّه عند الكشك. كفى، تقول في نفسك."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]ما أنزلته بهارفي من عذاب عبثي يثقل ضميرك،<br>لكن معك الآن ثروة على الأقل."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]ها قد حانت اللحظة التي سعيت إليها طوال هذا الوقت."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]تركب سيارتك وتنطلق. لقد كان يومًا طويلًا."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]تمرّ العملية الجراحية بلا مضاعفات، وفي غضون شهرين فقط ستستعيد عافيتك تمامًا…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]لكن الأمور لا يمكن أن تكون بهذه البساطة دائمًا."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]اتّضح أن التشويه والإيذاء البدني الجسيم ليسا مما يمكنك التستر عليه إلى الأبد."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]وقبل أن تدرك ما يجري، تجد نفسك في قاعة المحكمة وجهًا لوجه مع هارفي هارفينغتون نفسه."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]تكاد لا تعرفه، لكن نظرته المخيفة التي تنفذ إلى أعماقك تقول أكثر مما يمكن لأي شهادة أن تقوله."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]كل الأدلة تشير إليك، ويبدو أن نصيبك "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "حكم شهي حقًا بالسجن المؤبد."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{النهاية العادية"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]يدوّي صوت الطلقة، وهكذا لم يعد هارفي موجودًا."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]تقف هناك وجيوبك عامرة بثمرة عملك."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]والآن، حان وقت الخضوع للعملية الجراحية التي ادّخرت المال لها طوال هذا الوقت!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…أليس كذلك؟"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]اتّضح أنك لم تكن بحاجة فعلًا إلى تلك العملية الجراحية.<br>نعم، لكان من الجيد أن تُجرى لك، لكن حياتك لم تكن تتوقف عليها أو ما شابه."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]لا، كل ما أغراك هو الثراء السهل."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]تركب سيارتك العائلية الصغيرة ومعك رزم من المال الذي جنيته بغير حق، وتستعد للانطلاق نحو الغروب."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]من الأفضل أن تبتعد كثيرًا قبل أن تنتبه الشرطة."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{النهاية السيئة"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "هنا تنتهي نسخة تصحيح الأخطاء."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "لا أطيق الانتظار لأرى كيف سيؤول أمر هارفي…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…ديكستر!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— فريق عمل اللعبة —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "اللعبة: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "المحرّك: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "التطوير: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "الفن: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "الكتابة: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "كل ما لم يرد ذكره أدناه: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "الإشراف على اختيار الممثلين: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— الموسيقى —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[المقدمة]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "التأليف: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "عيّنات من:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[اللحن الرئيسي]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "التأليف: لا أدري، ربما Kevin McLeod، لقد نسيت"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "لكن هذا المقطع الموسيقي لا يتطلب رسوم حقوق استخدام على أي حال"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "التعديلات: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[النهاية السيئة]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "التأليف: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "عيّنات من:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— الأداء الصوتي —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "هارفي هارفينغتون: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "د. فارفنفارفر: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— الإضافات —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{اعبد"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]خروج"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "الخروج من قائمة الإعدادات."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]عام"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]مستوى الصوت العام"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "يضبط مستوى الصوت العام في اللعبة."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]مستوى صوت الموسيقى"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "يضبط مستوى صوت موسيقى الخلفية."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]مستوى صوت المؤثرات والأصوات"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "يضبط مستوى صوت المؤثرات الصوتية وأصوات الشخصيات."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "Preserve the original nonlexical gasp as a performance cue with its three pauses."
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "Preserve the original nonlexical scream as a performance cue, including its grouping and three pauses."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

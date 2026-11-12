@@ -62,6 +62,15 @@
     const rightEdge = row => row.x + (row.align === "right" ? row.maxWidth : row.width);
     const wrongDirection = row => script?.test(row.text) &&
         (row.direction !== expectedDirection || row.align !== (expectedDirection === "rtl" ? "right" : "left"));
+    function checkShapedSurface(window, id) {
+        const bitmap = window.contents;
+        const text = withoutControls(textAt(id));
+        const rows = visibleDraws(bitmap).filter(row => script.test(row.text));
+        if (!seen(bitmap, text) || !rows.length || rows.some(row => wrongDirection(row) ||
+            row.width > row.maxWidth + 1 || rightEdge(row) > bitmap.width + 1)) {
+            throw new Error("Shaped settings text did not fit or draw in the expected direction: " + id);
+        }
+    }
 
     function readMap(number) {
         const file = path.join(path.dirname(process.mainModule.filename), "data", "Map00" + number + ".json");
@@ -223,10 +232,36 @@
             throw new Error("Master volume label did not reach the options bitmap");
         }
         result.options = menu._list.map(({ name, symbol }) => ({ name, symbol }));
+        const helpWindow = settings._helpWindow;
+        if (shaped) {
+            const categories = settings._categoryWindow;
+            checkShapedSurface(categories, "options/category/0/Name");
+            checkShapedSurface(categories, "options/exit/Name");
+            const general = categories.index();
+            draws.delete(helpWindow.contents);
+            categories.select(categories.findSymbol("cancel"));
+            checkShapedSurface(helpWindow, "options/exit/HelpDesc");
+            categories.select(general);
+        }
         settings.onCategoryOk();
         const help = await wait("localized options help", () =>
-            settings._helpWindow && seen(settings._helpWindow.contents, textAt("options/masterVolume/HelpDesc")));
+            helpWindow && seen(helpWindow.contents, textAt("options/masterVolume/HelpDesc")));
         result.optionsHelp = help;
+        if (shaped) {
+            const checked = ["options/category/0/Name", "options/exit/Name", "options/exit/HelpDesc"];
+            for (const symbol of ["masterVolume", "bgmVolume", "seVolume"]) {
+                const label = "options/" + symbol + "/Name";
+                const description = "options/" + symbol + "/HelpDesc";
+                checkShapedSurface(menu, label);
+                if (menu.index() !== menu.findSymbol(symbol)) {
+                    draws.delete(helpWindow.contents);
+                    menu.select(menu.findSymbol(symbol));
+                }
+                checkShapedSurface(helpWindow, description);
+                checked.push(label, description);
+            }
+            result.shapedSettings = checked;
+        }
 
         SceneManager.pop();
         const titleAgain = await wait("return to title", () => SceneManager._scene instanceof Scene_Title &&
