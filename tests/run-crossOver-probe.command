@@ -2,14 +2,20 @@
 set -euo pipefail
 cd -- "$(dirname -- "$0")/.."
 archive="${BLOODMONEY_ARCHIVE:-$HOME/Downloads/BLOODMONEY (1).zip}"
-game=$(python3 localize.py verify --archive "$archive" --locale ru)
+locale="${BLOODMONEY_PROBE_LOCALE:-ru}"
+game=$(python3 localize.py verify --archive "$archive" --locale "$locale")
+case "${BLOODMONEY_PROBE_MODE:-localization}" in
+    localization) script=tests/runtime-probe.js ;;
+    renderer) script=tests/script-renderer-probe.js ;;
+    *) printf 'Unknown probe mode\n' >&2; exit 2 ;;
+esac
 probe=$(mktemp -d "$PWD/dist/probe.XXXXXXXX")
-python3 - "$game" "$probe" <<'PY'
+python3 - "$game" "$probe" "$script" "locales/$locale.json" <<'PY'
 from pathlib import Path
 import shutil
 import sys
 
-source, probe = map(Path, sys.argv[1:])
+source, probe, script, pack = map(Path, sys.argv[1:])
 for entry in source.iterdir():
     if entry.name.startswith(".") or entry.suffix in (".log", ".dxvk-cache"):
         continue
@@ -23,7 +29,8 @@ page = index.read_text()
 if page.count("</body>") != 1:
     raise ValueError("Unexpected game HTML")
 index.write_text(page.replace("</body>", '<script src="runtime-probe.js"></script></body>'))
-shutil.copy2("tests/runtime-probe.js", probe / "www/runtime-probe.js")
+shutil.copy2(script, probe / "www/runtime-probe.js")
+shutil.copy2(pack, probe / "www/probe-pack.json")
 PY
 printf 'Probe working folder: %s\n' "$probe"
 windows_game="Z:${probe//\//\\}"

@@ -3,8 +3,16 @@
     console.info("[BLOODMONEY QA] Probe script loaded");
     const fs = require("fs");
     const path = require("path");
-    const output = path.resolve(path.dirname(process.mainModule.filename), "..", "probe-result.json");
-    const result = { engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
+    const www = path.dirname(process.mainModule.filename);
+    const output = path.resolve(www, "..", "probe-result.json");
+    const pack = JSON.parse(fs.readFileSync(path.join(www, "probe-pack.json"), "utf8"));
+    const result = { locale: pack.locale, engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
+    const textAt = id => pack.entries[id]?.target ?? pack.keep[id].source;
+    const withoutControls = value => value.replace(/<br>|\\(?:[a-z]+\[\d+\]|[{}])/gi, "");
+    const amountText = withoutControls(textAt("Map002/1/1/9"));
+    const nextLine = withoutControls(textAt("Map002/1/1/12"));
+    const joinedCourtText = ["Map004/1/1/43", "Map004/1/1/44"].map(textAt);
+    const courtBoundary = joinedCourtText[0].trimEnd().split(/\s+/).pop() + " " + joinedCourtText[1].trimStart().split(/\s+/)[0];
     fs.writeFileSync(output, JSON.stringify({ status: "started" }) + "\n");
     const draws = new WeakMap();
     const original = Bitmap.prototype.drawText;
@@ -70,7 +78,7 @@
                             $gameMessage.setPositionType(position);
                             lines.forEach((line) => $gameMessage.addText(line));
                             message.startMessage();
-                            if (map === 4 && lines.length === 2 && !message._textState.text.includes("и на горизонте")) {
+                            if (map === 4 && lines.length === 2 && !message._textState.text.includes(courtBoundary)) {
                                 throw new Error("The courtroom text lost its word separator");
                             }
                             let bitmap = message.contents;
@@ -116,10 +124,10 @@
         console.info("[BLOODMONEY QA] Title scene ready");
         result.renderer = Graphics.isWebGL() ? "WebGL" : "Canvas";
         result.viewport = [Graphics.width, Graphics.height];
-        const faces = await document.fonts.load("28px GameFont", "ЁёЙй…");
+        const faces = await document.fonts.load("28px GameFont", amountText);
         result.fontFaces = faces.map((face) => ({ family: face.family, range: face.unicodeRange, status: face.status }));
-        if (!faces.some((face) => face.status === "loaded" && face.unicodeRange.toUpperCase().includes("U+400-45F"))) {
-            throw new Error("The bundled Cyrillic font face was not loaded");
+        if (!faces.length || faces.some(face => face.status !== "loaded")) {
+            throw new Error("A GameFont face for the introduction was not loaded");
         }
 
         title.commandOptions();
@@ -130,20 +138,20 @@
         const all = settings.children.flatMap((node) => [node, ...(node.children || [])]);
         const menu = all.find((w) => w instanceof Window_Options &&
             w._list.some((row) => row.symbol === "masterVolume"));
-        if (!menu || !seen(menu.contents, "Общая громкость")) {
+        if (!menu || !seen(menu.contents, withoutControls(textAt("options/masterVolume/Name")))) {
             throw new Error("Master volume label did not reach the options bitmap");
         }
         result.options = menu._list.map(({ name, symbol }) => ({ name, symbol }));
         settings.onCategoryOk();
         const help = await wait("localized options help", () =>
-            settings._helpWindow && seen(settings._helpWindow.contents, "Регулирует общую громкость игры."));
+            settings._helpWindow && seen(settings._helpWindow.contents, textAt("options/masterVolume/HelpDesc")));
         result.optionsHelp = help;
 
         SceneManager.pop();
         const titleAgain = await wait("return to title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
         titleAgain.commandNewGame();
-        const message = await wait("intro Cyrillic drawing", () => {
+        const message = await wait("localized introduction drawing", () => {
             const w = SceneManager._scene && SceneManager._scene._messageWindow;
             if (w && w._textState) w._showFast = true;
             if (!w || !w.contents) return false;
@@ -153,7 +161,7 @@
                 text: $gameMessage.allText(),
                 rendered: visibleDraws(w.contents).map((row) => row.text).join("").slice(-200)
             };
-            return seen(w.contents, "Всего 25 000 долларов") && w;
+            return seen(w.contents, amountText) && w;
         });
         const initialDraws = visibleDraws(message.contents);
         result.dialogue = {
@@ -169,7 +177,7 @@
         await wait("first message ready to advance", () => message.pause);
         Input._currentState.ok = true;
         try {
-            await wait("next Russian dialogue line", () => $gameMessage.allText().includes("Сердце замирает."));
+            await wait("next localized dialogue line", () => $gameMessage.allText().includes(nextLine));
         } finally {
             Input._currentState.ok = false;
         }
@@ -178,7 +186,7 @@
         $gameMap._interpreter.clear();
         result.layout = checkDialogueLayout(message);
         if (result.layout.rows !== 168 || result.layout.overflow.length) {
-            throw new Error("Russian dialogue layout or coverage failed");
+            throw new Error("Localized dialogue layout or coverage failed");
         }
         fs.writeFileSync(output, JSON.stringify({ ...result, status: "credits-pending" }, null, 2) + "\n");
 
@@ -190,7 +198,7 @@
         if (start < 0 || end <= start + 1) throw new Error("Missing scrolling credit commands");
         $gameMessage.clear();
         $gameMap._interpreter.setup(list.slice(start, end), 0);
-        const credits = await wait("Russian credits drawing", () => {
+        const credits = await wait("localized credits drawing", () => {
             const w = SceneManager._scene && SceneManager._scene._scrollTextWindow;
             if (!w || !w.contents) return false;
             result.creditsProgress = {
@@ -198,7 +206,8 @@
                 textInWindow: Boolean(w._text),
                 rendered: visibleDraws(w.contents).map((row) => row.text).join("").slice(0, 170)
             };
-            return seen(w.contents, "— ТИТРЫ —") && seen(w.contents, "ПОКЛОНЯЙСЯ") && w;
+            return seen(w.contents, textAt("Map006/1/1/11")) &&
+                seen(w.contents, withoutControls(textAt("Map006/1/1/57"))) && w;
         });
         const position = credits.origin.y;
         await wait("credits scroll", () => credits.origin.y > position);

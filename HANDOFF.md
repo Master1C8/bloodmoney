@@ -94,3 +94,39 @@ All 30 translations returned `applied` with 41 entries each. A separate
 verification pass returned `current` for every locale, confirming the stored
 entry IDs, terms, and meanings against the reviewed translation file
 (SHA-256 `10ea6026124f670c3ed49953d24b5c747a30928fd54d632e7fa344935a9e87e3`).
+
+## Multilingual queue
+
+The active local delivery covers all 30 locale IDs in VN Revival's reviewed
+BLOODMONEY! glossary catalog. The verified Russian pack above is retained.
+Spanish for Spain (`es`) is the first additional locale. Its draft accounts for
+all 214 inventory IDs, with 197 translations and 17 intentionally preserved
+strings. Its approved 41-entry glossary layer SHA-256 is
+`b0bcde8d0c267992dd245fc47c02d677f3496a67722f37467609c7b73d7414c0`.
+Build `dist/es-bf57e21099e11b8d` uses the stock Latin glyphs and the bundled
+M+ 1m ellipsis. Every drafted code point is covered by those shipped faces.
+The Spanish draft passed the asset verifier and actual CrossOver QA for settings,
+introduction and dialogue advancement, 168 dialogue rows with no overflow or
+extra pages, and scrolling credits. All eight patched files match the player
+build. Runtime receipt `dist/probe.sov8yLkv/probe-result.json`, SHA-256
+`cdd0cbc2a8712744f2834b8c57cc349ea239eabfb2eb1c42f1f4886f2b29f9c6`. Author and independent
+editorial acceptance are pending. Game QA uses
+`BLOODMONEY_PROBE_LOCALE=es tests/run-crossOver-probe.command`.
+
+The initial script probe ran the actual RPG Maker MV 1.6.1 message, options help
+and scroll windows under NW.js 0.100.0 in CrossOver at 1280 × 720. Its source
+is `tests/script-renderer-probe.js` and its exact receipt is
+`dist/probe.i5iNK7HB/probe-result.json`, SHA-256
+`48cab15cd7ce99852e803a68086c8e2f8f1cad45efe1358e01bb4b51c740c6ee`.
+Run it with `BLOODMONEY_PROBE_MODE=renderer tests/run-crossOver-probe.command`.
+The receipt's pass status records successful observation of each surface.
+The measurements expose failures in the unadapted renderer.
+
+| Locale group | Evidence and next gate |
+| --- | --- |
+| `de es es-419 fil fr id it nl pt-BR sw` | Synthetic Latin drew in order on the three surfaces. Check each pack against bundled font coverage and final line lengths. |
+| `cs hu pl ro tr vi` | Latin and Vietnamese sample text drew in order, but the stock Latin face lacks characters used in the samples. The bundled M+ 1m covers the tested characters. Bind and verify a suitable face for each pack. |
+| `el bg ru sr uk` | Greek and Cyrillic samples drew in order. The bundled M+ 1m covers the sampled characters. The Russian profile is already verified. Extend and verify explicit coverage for the other locales. |
+| `ja ko zh zh-TW` | Short strings reached the three bitmaps. M+ 1m lacks sampled Simplified Chinese, Traditional Chinese and Korean glyphs. The engine wraps only at spaces. Verify each font and test narrow wrapping on natural CJK text. |
+| `th hi` | Thai produced 28 draw calls for 23 graphemes. Devanagari produced 38 for 25. Both fonts lack the sampled script characters. Require shaped runs, proper line breaking and a covering font before translation. |
+| `ar fa he` | The game drew logical character order at increasing x positions. Joining, marks and visual bidi order need a renderer adapter. Both fonts lack sampled characters in these scripts. Verify shaped RTL text with embedded numerals and Latin text. |
