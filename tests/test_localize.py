@@ -20,6 +20,7 @@ class LocalizeTests(unittest.TestCase):
             source.seek(0)
             with ZipFile(source) as z:
                 cls.assets, cls.rows = localize.inventory(z)
+        cls.archive_path = path
         cls.locale = localize.parse((localize.ROOT / "locales/ru.json").read_bytes())
         cls.pack = cls.locale["entries"]
 
@@ -53,6 +54,20 @@ class LocalizeTests(unittest.TestCase):
             self.assertIn("25\u00a0000", self.pack[key]["target"], key)
         first, second = (self.pack[f"Map004/1/1/{index}"]["target"] for index in (43, 44))
         self.assertIn("и на горизонте", first + second)
+
+    def test_ukrainian_font_routes_ghe_with_upturn_to_cyrillic_face(self):
+        with ZipFile(self.archive_path) as archive:
+            original = archive.read(localize.ZIP_PREFIX + localize.FONT_CSS)
+            uk, ru = {}, {}
+            localize.font_patches(archive, uk, "uk", "bundled-ukrainian")
+            localize.font_patches(archive, ru, "ru", "bundled-cyrillic")
+        russian_binding = ru[localize.FONT_CSS][len(original):]
+        self.assertIn(b'src: url("mplus-1m-regular.ttf")', russian_binding)
+        self.assertIn(b"unicode-range: U+0400-045F, U+2026;", russian_binding)
+        self.assertEqual(
+            uk[localize.FONT_CSS],
+            original + russian_binding.replace(b"U+2026;", b"U+0490-0491, U+2026;"),
+        )
 
     def test_unknown_id_and_stale_source_fail_before_packaging(self):
         key = "Map002/1/1/9"

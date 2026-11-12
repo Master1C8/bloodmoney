@@ -26,6 +26,13 @@ FONT_PROFILES = {
         b'    unicode-range: U+0400-045F, U+2026;\n'
         b'}\n'
     ),
+    "bundled-ukrainian": (
+        b'\n\n@font-face {\n'
+        b'    font-family: GameFont;\n'
+        b'    src: url("mplus-1m-regular.ttf");\n'
+        b'    unicode-range: U+0400-045F, U+0490-0491, U+2026;\n'
+        b'}\n'
+    ),
     "bundled-latin-extended": (
         b'\n\n@font-face {\n'
         b'    font-family: GameFont;\n'
