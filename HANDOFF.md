@@ -358,7 +358,31 @@ tested game.
 Runtime receipt `dist/probe.IN4cEdak/probe-result.json`, SHA-256
 `8bd425fe8954363a58768b4c0c7adfd54e8b6fc3f0bd24e50773cb254f83054c`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=ko tests/run-crossOver-probe.command`.
-The next text locale is Simplified Chinese (`zh`).
+
+Simplified Chinese (`zh`) passed editorial review, packaging, and runtime
+checks. It accounts for 201 translations and 13 preserved strings. The
+approved glossary layer SHA-256 is
+`da11b60edcd1da6e7adf1b039a05735b4733501ef1814387ea51c467cf49ca3c`.
+Harvey uses `朋友` in the pitch, plea, and reversal. The credits use the
+approved neutral title `法芬法弗医生` and retain Noel Thrappas. The courtroom
+fragments join without a space. Independent reviewer
+`simplified_chinese_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd9d-ff1b-71f2-a31d-cfb16bb399ba`) reviewed the
+[214-ID closure](review/zh-c01.json) and passed the
+[28-ID correction delta](review/zh-c02.json).
+
+Build `dist/zh-17cac44ad8fe1073`, pack SHA-256
+`b0276150291e7820a401142d1ecebd7f9d4fe06a3a78626415536b6dd7b9dfb4`.
+The verifier checked all 490 files. CrossOver loaded `BLOODMONEYCjk` and
+Noto Sans SC, whose cmap covers all 687 used code points. All 168 dialogue
+rows and nine shaking groups fit with no overflow, extra pages, or
+drawing-order errors. The introduction advanced, settings and help
+displayed, and credits scrolled. All 13 patched or added files match the
+tested game.
+Runtime receipt `dist/probe.ikYiLeOV/probe-result.json`, SHA-256
+`7f43874ed4aa1b15592be7b46e267550b024d91a659535e8831862594df2fd0c`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=zh tests/run-crossOver-probe.command`.
+The next text locale is Traditional Chinese (`zh-TW`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -461,8 +485,8 @@ paginated, and scrolling checks also passed.
 Runtime receipt `dist/probe.56ufJo9E/probe-result.json`, SHA-256
 `d5d9fb6fb2b51887ed0de9a4e0c07f84ece78725551f0f638b50f189be268e9d`.
 Probe source SHA-256 `72ef1189fee01c54951f95a7b53b32a759d41f22009d6b6775e3e3b6559afa6a`.
-Japanese and Korean passed corpus coverage and player-build QA. Both Chinese
-locales remain at the synthetic-fixture stage.
+Japanese, Korean, and Simplified Chinese passed corpus coverage and
+player-build QA. Traditional Chinese remains at the synthetic-fixture stage.
 
 The next shaped-script probe has [pinned Noto font inputs](renderers/shaping-fonts.json)
 for Arabic and Persian, Hebrew, Hindi, and Thai. Font and license bytes match
