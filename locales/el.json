@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "el",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-greek",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Γεια! Με λένε Χάρβεϊ Χάρβινγκτον. Καλώς ήρθες στον πάγκο μου! Κάθε φορά που κάνεις κλικ πάνω μου, σου δίνω ένα δολάριο.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Καλή συμφωνία, έτσι;"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Μια μικρή συμβουλή πριν αρχίσουμε. Πάντα λέω πως τα κλικ είναι σαν μικρά ξόρκια. Όσο πιο πολύ πιστεύεις στη δύναμή τους, τόσο πιο πολλά θα κάνουν για σένα.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Συνέχισε να κάνεις κλικ και θα δεις τι θα γίνει!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Μισό λεπτό, γιατί νιώθω τόσο… ΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙΙ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Ωχ. (Περίμενε δυο δευτερόλεπτα!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Έλα, μπορείς!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Κάθε κλικ σε φέρνει ένα βήμα πιο κοντά στη δόξα!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Συνέχισε, τα πας περίφημα!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Η δύναμη είναι στις άκρες των δαχτύλων σου!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Ωπ, κοίτα! Βλέπεις εκεί πάνω το κουμπί για το κατάστημα;"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Μόλις το κουμπί αρχίσει να λάμπει με κίτρινο φως, θα μπορείς να αγοράσεις ένα καινούριο, ωραίο αντικείμενο. Ρίξε μια ματιά, ρε συ!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Χα χα, σταμάτα! Μπα, πλάκα κάνω, συνέχισε!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Ουάου, αρχίζεις να το πιάνεις για τα καλά!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Χι χι, γαργαλιέμαι!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Μου φτιάχνεις τη μέρα μ’ αυτά τα κλικ!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Κάθε κλικ σε φέρνει ένα βήμα πιο κοντά στη δόξα!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Ω, για δες! Πήρες… μια βελόνα! Χε χε, γ-για να δούμε πώς θα πάει!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Άου, εντάξει, εντάξει! Δεν είναι ακριβώς γαργαλητό πια, αλλά εσύ συνεχίζεις ακάθεκτα!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Ουάου, εσύ, εε… με κάνεις να πονάω πιο πολύ απ’ όσο αντέχω!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Θαυμάζω την… αφοσίωσή σου; Ναι, ας το πούμε έτσι! Άου…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Αχ! Α-απλώς μην ξεχνάς πως είμαι κι εγώ εδώ μέσα! Συνέχισε όμως τα κλικ, τα πας τέλεια… νομίζω;\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Άου, δεν έχει και τόση πλάκα πια! Αλλά, κοίτα, έχεις πάνω από χίλια δολάρια τώρα. Μπράβο σου!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Λέω μήπως να κάναμε ένα διάλειμμα και να δοκιμάζαμε κάτι άλλο; Ας πούμε… δεν ξέρω, μαξιλαροπόλεμο ή κάτι λιγότερο… μυτερό;\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "Ε-εσύ παίζεις, οπότε εσύ αποφασίζεις, υποθέτω! Συνέχισε, αν νομίζεις πως το αντέχεις!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Χε χε… Κατά κάποιον τρόπο, αυτό… αυτό είναι κάτι σαν βελονισμός! Πολύ… επώδυνος βελονισμός.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Ουφ, αρχίζει να πονάει πάααρα πολύ. Μ-μήπως θα μπορούσες να κόψεις λίγο ταχύτητα…;\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Θα κουράστηκαν τα χέρια σου! Μ-μήπως να δοκιμάζαμε κάτι άλλο; Κάτι λιγότερο… μυτερό.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "Π-πόσο είπες πως κάνει η εγχείρηση; 25.000; …Α, σ-σχεδόν τα μαζέψαμε!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Αυτό είναι… Ω! Αγόρασες σφυρί; Τ-τι θα το κάνεις;\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Άκου, περάσαμε ωραία με τη βελόνα, το ξέρω, αλλά ας μην το παρακάνουμε, εντάξει;\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Δεν θέλεις στ’ αλήθεια να… Δηλαδή, δεν θα το έκανες, έτσι;\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Γκχ! Θεέ μου! Δ-δεν εννοούσα αυτό!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Δεν θα συνεχίσεις στ’ αλήθεια να το χρησιμοποιείς, έτσι; Πες μου ότι δεν θα το χρησιμοποιήσεις!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Απλώς… το δοκιμάζεις, αυτό είναι όλο; Σωστά;!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Αχ! Σταμάτα! Δεν είναι αστείο πια!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Α, φτάνει! Με τρομάζεις, το καταλαβαίνεις;\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Σε παρακαλώ… σε ικετεύω, σταμάτα! Δεν είναι παιχνίδι πια!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Κάθε χτύπημα… το νιώθω τόσο αληθινό! Τι μου συμβαίνει;\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "ΘΕΕ ΜΟΥ! Μ-μπορούμε να γυρίσουμε στο φτερό, σε παρακαλώ; Ακόμα και στη βελόνα!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Μόνο… όχι αυτό το σφυρί! ΑΑΑ!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(κλαψουρίζει) Σε παρακαλώ, σταμάτα! Πονάω στ’ αλήθεια!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Θα… Μπορώ να σου δώσω μπόνους! Ναι, αν δεν με χτυπήσεις, θα διπλασιάσω τα λεφτά σου!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "ΑΧ! Ό-όχι; Δεν το θέλεις; Θες απλώς να συνεχίσεις να με χτυπάς;\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Θεέ μου, δεν νιώθω το στήθος μου…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Τι… τι αγόρασες μόλις τώρα; Ψαλίδι; Ω, όχι, όχι, όχι, όχι!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Σε παρακαλώ, σε παρακαλώ, πες μου πως δεν θα το χρησιμοποιήσεις πάνω μου! Αυτό με τίποτα, ρε συ!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "ΓΚΧ!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Εσύ… ΤΙ ΣΤΟ ΔΙΑΟΛΟ;! Το μάτι μου! ΘΕΕ ΜΟΥ, ΤΟ ΜΑΤΙ ΜΟΥ!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Είσαι τέρας! Τι στο διάολο έχεις πάθει;!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Πώς μπόρεσες; Πώς γίνεται να δείχνεις τόση σκληρότητα; Μ-με παραμόρφωσες!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Σε εμπιστεύτηκα! Ξέρω πως για σένα είναι απλώς παιχνίδι, α-αλλά για μένα δεν είναι παιχνίδι. Είναι η ζωή μου!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Νγκ… Θα συνεχίσεις στ’ αλήθεια, έτσι δεν είναι;\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "Ά-άκου, αυτά δεν είναι πια απλώς ακίνδυνα κλικ. Με τραυματίζεις σοβαρά!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Γαμώτο, νομίζεις πως είμαι κανένα παιχνιδάκι για να παίζεις μαζί μου;!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Έχω… έχω ζωή κι έξω απ’ αυτόν τον πάγκο!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(κλαψουρίζει) Σε παρακαλώ, σταμάτα πια! Με κάνεις να πονάω τόσο πολύ!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Θα… Μπορώ να σου δώσω μπόνους! Ναι, αν σταματήσεις τώρα, θα διπλασιάσω τα λεφτά σου!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Θεέ μου! Προσπαθείς να με τυφλώσεις και στο καλό μου μάτι, ε;!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Άκου, σ-σχεδόν τελειώσαμε, έτσι; Μόνο 25.000 δολάρια χρειαζόσουν, σωστά;\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Ένα… σπίρτο; Τι, θα μου βάλεις φωτιά;! Τέρμα, ως εδώ!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Άκου, συγγνώμη αν ήμουν λίγο… υπερβολικός, αλλά ως εδώ! Φτάνει πια!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Κέρδισες, εντάξει; Κανείς δεν κάνει κλικ σαν εσένα, τώρα σε παρακαλώ, σε ικετεύω…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Σταμάτα πριν αγριέψουν στ’ αλήθεια τα πράγματα!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Τι έκανες;! Θεέ μου, καίγομαι! Τα ρούχα μου… πήραν φωτιά!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Βοήθεια! Βγάλ’ τα! Βγάλ’ τα από πάνω μου!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Γιατί;! Τι σου έκανα πια;!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Αχ, σε παρακαλώ, όχι άλλο! Θα σου δώσω ό,τι θες, μόνο μην το κάνεις!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Έχω φίλους, οικογένεια! Σκέψου τους ανθρώπους που νοιάζονται για μένα έξω απ’ όλα αυτά!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Θα… Μπορώ να σου δώσω μπόνους! Ναι, αν σταματήσεις τώρα, θα διπλασιάσω τα λεφτά σου!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Και ξέρεις τι; Θα σου δώσω όλα τα λεφτά του πάγκου, μόνο λυπήσου με!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Όχι; Δεν τα θέλεις αυτά τα λεφτά; Τι θες από μένα; Πες μου και θα το κάνω!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Σε παρακαλώ, σταμάτα, έχω γυναίκα! Έναν γιο! Με χρειάζονται!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Γιατί δεν σταματάς; Για ό,τι έχεις ιερό, σταμάτα!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Συγγνώμη, εντάξει; Ό,τι κι αν έκανα, συγγνώμη!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Η ζωή μου αξίζει παραπάνω απ’ αυτό το παιχνίδι, σε παρακαλώ, λυπήσου με!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(αξιολύπητοι λυγμοί)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Άκου, σ-σχεδόν τελειώσαμε, έτσι; Μόνο 25.000 δολάρια χρειαζόσουν, σωστά;\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Μαχαίρι; Γαμώτο! Θα με σκοτώσεις για όλα αυτά, έτσι;!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Θεέ μου, Θεέ μου, Θεέ μου… Δεν μου αξίζει τίποτα απ’ αυτά…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Κοίταξέ με, σε ικετεύω, μην το κάνεις!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeΑ-\\.\\. Αα- \\|ΓΑΜΩΤΟ! \\|Σαδιστικό καθίκι!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Καλά τότε. Κάνε πάνω μου ό,τι γαμημένη αρρωστίλα σου κατέβει! Δεν με νοιάζει πια!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "Α… αα… Όχι άλλο…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeΣε παρακαλώ… Δεν μπορώ… Δεν αντέχω άλλο…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeΣκότωσέ με πια… Δεν μπορώ… Δεν το αντέχω…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(αξιολύπητα κλαψουρίσματα)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeΓαμώτο…! Άντε γαμήσου…! (λυγμοί)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeΕσύ… Ξέρεις κάτι; Νομίζω πως κατάλαβα ακριβώς γιατί το κάνεις.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Κατάλαβες πως όσο πιο πολύ με πονάς, τόσο περισσότερα λεφτά παίρνεις.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Καλά να πάθω που πήγα να κάνω λίγο καλό στον κόσμο. Μάλλον αυτός είμαι, ο ευεργέτης που τον κάνει κομμάτια η ίδια του η δουλειά.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Τελικά, καμιά καλή πράξη δεν μένει ατιμώρητη.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Αλλά άκου τι θα σου πω, διεστραμμένο καθίκι.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Ποτέ δεν μάζευες λεφτά για την «εγχείρησή» σου. Μάζευες για εισιτήριο για την κόλαση.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Νιώθεις καλά με τον εαυτό σου τώρα; Ζεσταίνουν αυτά τα ματωμένα λεφτά την κρύα, μαύρη καρδιά σου;\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Κοίτα τι έχεις γίνει. Τέρας. Και για ποιο λόγο;"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Νομίζεις ότι η ζωή μου δεν αξίζει τίποτα επειδή είμαι γραμμές και παστέλ χρώματα ζωγραφισμένα στην οθόνη σου. Κάνεις όμως λάθος.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Εσύ δεν είσαι τίποτα. Εσύ έχεις χαραμιστεί.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "Ε-είσαι μια θλιβερή, μοναχική ψυχή που ξεσπά τον θυμό της σε κάποιον που δεν μπορεί να ανταποδώσει.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Στοιχηματίζω πως θα φοβόσουν πολύ να το κάνεις στ’ αλήθεια, έτσι; Σε κάποιον που μπορεί να ανταποδώσει;\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Τόσο πολύ χέζεσαι απ’ τον φόβο σου που δεν τολμάς να βγεις και να βασανίσεις κάποιον στ’ αλήθεια;"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Χε χε χε… Ναι, το φαντάστηκα.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Γιατί ξέρεις ότι θα το πληρώσεις ακριβά όταν βρεθείς πρόσωπο με πρόσωπο μ’ ό,τι έκρινε σωστό να σ’ αφήσει να υπάρχεις σ’ αυτόν τον κόσμο.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Στοιχηματίζω πως κάθεσαι πολύ άνετα στην καρεκλίτσα σου και κάνεις κλικ με το ποντικάκι σου…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Ξέροντας πολύ καλά πως δεν θα έχεις καμιά συνέπεια για όσα μου κάνεις.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Χε χε χε, είσαι για λύπηση. Απλώς… απλώς συνέχισε να κάνεις κλικ. Δεν έχεις τίποτα καλύτερο να κάνεις, έτσι;\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Σε ξεγέλασα."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Νομίζεις πως έχεις στ’ αλήθεια τον έλεγχο; Νομίζεις πως θα συνεχίσεις να με τσιγκλάς και να με τρυπάς κι εγώ απλώς θα το ανέχομαι;"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Το παράκανες, ρε συ. Τώρα είναι η σειρά μου."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Για να δούμε πόσο θα σου αρέσει όταν αντιστραφούν οι ρόλοι."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Κάνε κλικ λες και κρέμεται απ’ αυτό η γαμημένη ζωή σου, παλιοτόμαρο.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "ΣΤΟΠ! Αυτό το κομμάτι το προσπερνάμε!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeΕσύ-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\ShakeΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑ ΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑ ΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΑΧΧ!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeΣΕ ΜΙΣΩ, ΓΑΜΩΤΟ! ΑΡΡΩΣΤΟ ΚΑΘΙΚΙ!<br>ΘΑ ΣΕ ΚΑΝΩ ΝΑ ΤΟ ΠΛΗΡΩΣΕΙΣ!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeΘα- \\|Θα-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Θα… \\|τι; Δεν μπορώ να κάνω τίποτα, έτσι;\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Για σένα είμαι απλώς… απλώς ένα μάτσο χρωματιστές γραμμές.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Ένα θλιβερό καρτούν που μπορείς να βασανίζεις για να νιώθεις καλύτερα με τη σκατένια ζωή σου.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Μπορώ να λέω όσες μαλακίες θέλω, αλλά… \\|Αλλά…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Αλλά εσύ κάνεις κουμάντο εδώ. Εγώ είμαι απλώς… απλώς ένα αστείο για σένα.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Τίποτα παραπάνω.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Ε! Φαίνεται πως κατάφερες να μαζέψεις τα λεφτά που χρειαζόσουν για την εγχείρησή σου."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Άλλο ένα ευχαριστημένο πελατάκι, φυσικά!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Όχι… Δεν θα το έκανες…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Σε παρακαλώ, πες μου πως δεν θα…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Κέρδισες, εντάξει…; Μόνο μη… μόνο μη με πυροβολήσεις…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Εντάξει! ΕΝΤΑΞΕΙ! Ορίστε! ΠΑΡ’ ΤΑ! ΠΑΡ’ ΤΑ ΟΛΑ!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Σε παρακαλώ, απλώς… απλώς φύγε και άσε με ήσυχο…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Δεν σου έφτασε; Δεν με βασάνισες αρκετά;"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Σε παρακαλώ… απλώς… (λυγμοί)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]«Η κατάστασή σου είναι αρκετά σοβαρή. Φοβάμαι πως μόνο με εγχείρηση θα μπορούσαμε να την αντιμετωπίσουμε. Θα κοστίσει ακριβά. 25.000 δολάρια συνολικά»."
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Η καρδιά σου σφίγγεται. Δεν ήθελες ν’ ακούσεις κάτι τέτοιο. Πώς θα βρεις τόσα λεφτά σε τόσο λίγο χρόνο;"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Αποφασίζεις να πας μια βόλτα με το αυτοκίνητο για να καθαρίσει το μυαλό σου. Στον δρόμο, όμως, κάτι παράξενο τραβά την προσοχή σου."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Είναι ένας γραφικός πάγκος στην άκρη του δρόμου. Τον έχει ένας άντρας που φαίνεται φιλικός."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Δεν γίνεται να μην προσέξεις και πόσο μοιάζει η φωνή του με τη δική σου… είναι ολόιδια, μάλιστα."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Σε τρώει η περιέργεια. Σταματάς στην άκρη του δρόμου και πηγαίνεις προς τον πάγκο."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Ο Χάρβεϊ σε αποχαιρετά κουνώντας το χέρι από τον πάγκο, καθώς μπαίνεις στο αυτοκίνητό σου και φεύγεις."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Ποιος θα φανταζόταν ότι θα έβγαζες τόσα λεφτά αν περνούσες ένα απόγευμα κάνοντας κλικ πάνω σ’ έναν καλό Σαμαρείτη;"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Νά τη, η στιγμή για την οποία προσπαθούσες όλον αυτόν τον καιρό."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Ώρα να υποβληθείς σ’ εκείνη την εγχείρηση και να κλείσεις αυτό το κεφάλαιο της ζωής σου."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Και σ’ όλη τη διαδρομή δεν μπορείς παρά να καμαρώνεις για όσα κατάφερες χωρίς να βάψεις τα χέρια σου με υπερβολικά πολύ αίμα."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Και σ’ όλη τη διαδρομή δεν μπορείς παρά να καμαρώνεις για όσα κατάφερες χωρίς να βάψεις τα χέρια σου ούτε με μια σταγόνα αίμα."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{ΚΑΛΟ ΤΕΛΟΣ"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Αφήνεις το ακρωτηριασμένο σώμα του Χάρβεϊ δίπλα στον πάγκο. Αρκετά, σκέφτεσαι."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Σε βαραίνει ο ανούσιος βασανισμός που επέβαλες στον Χάρβεϊ,<br>αλλά τουλάχιστον τώρα έχεις μια περιουσία."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Νά τη, η στιγμή για την οποία προσπαθούσες όλον αυτόν τον καιρό."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Μπαίνεις στο αυτοκίνητό σου και φεύγεις. Η μέρα ήταν ατέλειωτη."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Η εγχείρηση γίνεται χωρίς επιπλοκές και σε μόλις δυο μήνες θα είσαι πάλι σε άριστη κατάσταση…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Τα πράγματα όμως δεν γίνεται να είναι πάντα τόσο απλά."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Όπως αποδεικνύεται, ο ακρωτηριασμός και η βαριά σωματική βλάβη δεν είναι πράγματα που μπορείς να κρύβεις για πάντα κάτω απ’ το χαλί."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Πριν καλά καλά το καταλάβεις, βρίσκεσαι στην αίθουσα του δικαστηρίου πρόσωπο με πρόσωπο με τον ίδιο τον Χάρβεϊ Χάρβινγκτον."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Με το ζόρι τον αναγνωρίζεις, μα αυτό το τρομακτικό βλέμμα, που διαπερνά την ψυχή σου, λέει πιο πολλά από κάθε κατάθεση."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Όλα τα στοιχεία δείχνουν εσένα και, απ’ ό,τι φαίνεται, σε περιμένει "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "μια λαχταριστή ποινή ισόβιας κάθειρξης."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ΚΑΝΟΝΙΚΟ ΤΕΛΟΣ"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Αντηχεί ο πυροβολισμός και ο Χάρβεϊ δεν υπάρχει πια."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Στέκεσαι εκεί, με τις τσέπες γεμάτες από τους καρπούς του κόπου σου."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Τώρα ήρθε η ώρα για την εγχείρηση για την οποία μάζευες λεφτά τόσο καιρό!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Έτσι;"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Τελικά, δεν χρειαζόσουν ποτέ στ’ αλήθεια εκείνη την εγχείρηση.<br>Καλό θα ήταν να την κάνεις, βέβαια, αλλά δεν θα σου έσωζε τη ζωή ή τίποτα τέτοιο."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Όχι, απλώς σε τράβηξε η ιδέα να πλουτίσεις εύκολα."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Παίρνεις μαζί σου τις δεσμίδες από τα άδικα κερδισμένα λεφτά, μπαίνεις στο μίνι βαν σου και ετοιμάζεσαι να οδηγήσεις προς το ηλιοβασίλεμα."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Καλύτερα να απομακρυνθείς όσο μπορείς πριν το πάρουν χαμπάρι οι μπάτσοι."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ΚΑΚΟ ΤΕΛΟΣ"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Εδώ τελειώνει η έκδοση εντοπισμού σφαλμάτων."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Ανυπομονώ να δω πώς θα βγει ο Χάρβεϊ στο τελικό παιχνίδι…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— ΣΥΝΤΕΛΕΣΤΕΣ ΤΟΥ ΠΑΙΧΝΙΔΙΟΥ —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "ΠΑΙΧΝΙΔΙ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "ΜΗΧΑΝΗ ΠΑΙΧΝΙΔΙΟΥ: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "ΑΝΑΠΤΥΞΗ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "ΕΙΚΑΣΤΙΚΑ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "ΣΕΝΑΡΙΟ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "ΟΛΑ ΤΑ ΑΛΛΑ ΠΟΥ ΔΕΝ ΑΝΑΦΕΡΟΝΤΑΙ ΠΑΡΑΚΑΤΩ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "ΔΙΕΥΘΥΝΣΗ ΚΑΣΤΙΝΓΚ: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— ΜΟΥΣΙΚΗ —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Εισαγωγή]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ΣΥΝΘΕΣΗ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Ηχητικά δείγματα από:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Κεντρικό θέμα]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "ΣΥΝΘΕΣΗ: δεν ξέρω, ίσως Kevin McLeod, δεν θυμάμαι"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "αλλά έτσι κι αλλιώς είναι κομμάτι με άδεια χωρίς δικαιώματα ανά χρήση"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "ΕΠΕΞΕΡΓΑΣΙΑ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Κακό τέλος]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ΣΥΝΘΕΣΗ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Ηχητικά δείγματα από:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— ΦΩΝΕΣ —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "Χάρβεϊ Χάρβινγκτον: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Δρ Φάρφενφάρφερ: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— ΠΡΟΣΘΕΤΑ —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{ΛΑΤΡΕΨΕ"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Έξοδος"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Κλείνει το μενού ρυθμίσεων."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Γενικά"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Κύρια ένταση"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Ρυθμίζει τη συνολική ένταση του παιχνιδιού."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Ένταση μουσικής"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Ρυθμίζει την ένταση της μουσικής υπόκρουσης."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Ένταση ήχων"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Ρυθμίζει την ένταση των ηχητικών εφέ και των φωνών."
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

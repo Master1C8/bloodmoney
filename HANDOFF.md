@@ -529,15 +529,37 @@ Runtime receipt `dist/probe.sjEawWeB/probe-result.json`, SHA-256
 `7063ba8be61338650c1151be00194e038b204c164032aa31e41b590df9870469`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=hu tests/run-crossOver-probe.command`.
 
-Greek (`el`) has a complete working draft in `dist/el-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`51e71a416027d3d768aa5186f06455511d891ff388517f0fc2243ed791946a6c`.
+Greek (`el`) passed editorial review, packaging, and runtime checks
+with 201 translations and 13 preserved strings.
 The approved glossary layer SHA-256 is
 `0bdc2b3a204462bfd1e39f9163d52753282d3976b148da88c3dad24c3c08dd8f`.
+The four amounts use Greek grouping (`25.000`). The repeated offers,
+player and doctor neutrality, and one-space courtroom join are preserved.
+Independent reviewer `greek_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cde8-9324-7d33-ba44-bbf19b839b82`) reviewed the
+[214-ID closure](review/el-c01.json), the [35-ID correction delta](review/el-c02.json),
+and the [four-ID final delta](review/el-c03.json), which passed.
+
+Build `dist/el-fdb229d9a621db29`, pack SHA-256
+`4e525aecf68029a904492f8bf2dc24e5c8e1a55e212d4086dad69e0eb18d0d31`.
+The verifier checked 485 files. Comic Kids and M+ 1m cover all 124 used
+code points, and CrossOver loaded the Greek font mapping. All 168 dialogue
+rows and nine shaking groups rendered without overflow, extra pages,
+or drawing-order errors. The intro advanced, settings and help displayed,
+and credits scrolled. All eight patched files match the tested game.
+Runtime receipt `dist/probe.HsfBJwZC/probe-result.json`, SHA-256
+`3806cc749e6e9e24d46b031acfb75ea2c0a9b929ab690a30af85ae2b0dd59e84`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=el tests/run-crossOver-probe.command`.
+
+Romanian (`ro`) has a complete working draft in `dist/ro-author-baseline.json`
+with 198 translations and 16 preserved strings, SHA-256
+`4eb3309156ed9498c77713f1dff6edf02d537b9dde925b1dba230ea675f33640`.
+The approved glossary layer SHA-256 is
+`7e2607fd5be64ef34f7c23d76adf59a03c1923297e02aee6f4c08575eaab3291`.
 The draft passed in-memory reinsertion and protected-value comparison.
-The Greek profile routes Greek characters and the ellipsis to M+ 1m.
-All 125 used code points are covered. Next is the Greek author audit,
-independent review, and CrossOver verification.
+The font profile routes extended Latin, the Romanian comma-below letters,
+and the ellipsis to M+ 1m. All 76 used code points are covered. Next is the
+Romanian author audit, independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
