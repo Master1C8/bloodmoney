@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "ko",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-cjk",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "안녕! 난 하비 하빙턴이야. 내 가판대에 온 걸 환영해! 나를 한 번 클릭할 때마다 1달러씩 줄게.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "꽤 괜찮은 거래지?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "시작하기 전에 팁 하나. 난 늘 클릭이 작은 마법 주문 같다고 해. 믿으면 믿을수록 더 많은 걸 해 주거든.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "계속 클릭해 봐. 무슨 일이 생기나 보자고!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "잠깐, 왜 갑자기 이렇게… 이이이이이이이이이이익!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "이런. (몇 초만 기다려!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "어서, 할 수 있어!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "클릭할 때마다 위대한 일에 한 발짝 더 가까워져!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "계속해, 지금 기세가 좋잖아!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "네 손끝에 힘이 깃들어 있어!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "어, 저기 봐! 위에 상점 버튼 보이지?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "저게 노랗게 빛나면 새로 살 수 있게 된 멋진 물건이 있다는 뜻이야. 가서 봐, 친구야!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "하하, 그만해! 아니, 농담이야. 계속해!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "와, 이제 진짜 요령을 익혔네!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "히히, 간지러워!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "그렇게 클릭해 주니 오늘 하루가 즐거워지네!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "클릭할 때마다 위대한 일에 한 발짝 더 가까워져!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "어, 이봐! 바늘을… 샀구나! 헤헤, 어, 어떻게 되나 보자고!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "아야, 알았어, 알았어! 이젠 간지러운 정도는 아닌데, 넌 여전히 기세가 좋네!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "와, 넌, 어… 내가 참을 수 있는 고통의 한계를 진짜 넘어서는구나!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "네 그… 열정? 그게 참 대단해. 그래, 열정이라고 해 두자! 아야…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "윽! 나, 나도 여기 있다는 거 잊지 마! 그래도 계속 클릭해. 잘하고 있어… 아마도?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "아야, 이젠 별로 재미없네! 그래도 봐, 벌써 천 달러 넘게 벌었잖아. 이 정도면 자랑할 만하지!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "우리 잠깐 쉬고 다른 걸 해 보는 건 어때? 이를테면… 글쎄, 베개 싸움이나 좀 덜… 뾰족한 거?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "게, 게임을 하는 건 너니까 네가 정하는 거지! 감당할 수 있겠다 싶으면 계속해!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "헤헤… 어떤 면에선 이게, 이게 침 맞는 거랑 비슷하네! 엄청나게… 아픈 침이지만.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "으윽, 저어어엉말 아파지기 시작했어. 조, 조금만 천천히 해 주면 안 될까…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…계속 클릭하느라 손이 피곤하겠어! 다, 다른 거 해 보는 건 어때? 좀 덜… 뾰족한 거.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "수, 수술비가 얼마라고 했지? 25,000? …아, 거, 거의 다 모았네!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "그게… 앗! 망치를 산 거야? 그, 그걸로 뭘 하려고?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "저기, 바늘로 재밌게 놀긴 했지만 너무 막 나가지는 말자, 알겠지?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "정말 그러려는 건 아니지… 내 말은, 설마 그러진 않겠지?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "윽! 맙소사! 그, 그런 뜻이 아니었어!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "설마 그걸 계속 쓸 건 아니지? 안 쓸 거라고 말해 줘!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "그냥… 시험해 보는 거지, 그게 다지? 그렇지?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "으악! 그만해! 이제 하나도 안 웃겨!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "아, 이제 그만! 나 무섭단 말이야, 알겠어?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "제발… 이렇게 빌게, 그만해! 이건 이제 게임이 아니야!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "한 대 한 대가… 너무 생생하게 느껴져! 나한테 무슨 일이 일어나는 거야?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "맙소사! 다, 다시 깃털로 돌아가면 안 될까? 차라리 바늘도 괜찮아!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "이 망치만은… 제발 그만! 으아악!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(흐느끼며) 제발 그만해! 정말 아프단 말이야!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "내, 내가 보너스를 줄게! 그래, 날 안 때리면 돈을 두 배로 줄게!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "윽! 시, 싫다고? 필요 없어? 그냥 날 계속 때리고 싶은 거야?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "맙소사, 가슴에 감각이 없어…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "뭐, 뭘 산 거야? 가위? 아, 안 돼, 안 돼, 안 돼!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "제발, 제발 나한테 쓸 건 아니라고 말해 줘! 그러면 정말 안 돼, 친구야!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "윽!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "너… 대체 무슨 짓이야?! 내 눈! 맙소사, 내 눈!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "넌 괴물이야! 너 대체 뭐가 문제야?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "어떻게 이럴 수 있어? 어떻게 이렇게 잔인할 수 있냐고! 내, 내 얼굴을 망가뜨렸잖아!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "널 믿었는데! 너한텐 그냥 게임인 거 알아, 하, 하지만 나한텐 게임이 아니라 내 인생이야!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "으윽… 진짜 계속할 거구나, 그렇지?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "저, 저기, 이젠 아무 해도 없는 클릭이 아니야. 네가 나한테 심한 상처를 입히고 있어!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "젠장, 날 그냥 마음대로 갖고 놀아도 되는 장난감으로 보는 거야?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "나, 나도 이 가판대 밖에 내 삶이 있어!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(흐느끼며) 제발, 이제 그만해! 너무 아프단 말이야!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "내, 내가 보너스를 줄게! 그래, 지금 그만두면 돈을 두 배로 줄게!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "맙소사! 멀쩡한 눈까지 못 보게 만들려는 거야?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "저기, 이, 이제 거의 끝났잖아, 그렇지? 25,000달러만 있으면 되는 거잖아?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "성… 성냥? 나한테 불이라도 붙이려고?! 이제 됐어, 더는 못 참겠어!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "저기, 내가 좀… 유난을 떨었다면 미안한데, 이건 절대 안 돼! 이제 그만!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "네가 이겼어, 됐지? 너보다 클릭 잘하는 사람은 없어. 그러니 제발, 이렇게 빌게…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "정말 끔찍해지기 전에 그만해!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "무슨 짓을 한 거야?! 맙소사, 뜨거워! 옷에 불이 붙었어!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "살려 줘! 벗겨 줘! 옷 좀 벗겨 줘!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "왜?! 내가 너한테 대체 뭘 잘못했는데?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "아, 제발 그만! 뭐든 줄 테니까 이러지 마!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "나한테도 친구와 가족이 있어! 날 아껴 주는 사람들 생각도 좀 해 봐!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "내, 내가 보너스를 줄게! 그래, 지금 그만두면 돈을 두 배로 줄게!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "아니, 이 가판대에 있는 돈 전부 줄게. 제발 살려만 줘!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "싫어? 이 돈도 필요 없어? 나한테 뭘 원하는데? 말해 줘, 그대로 할게!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "제발 그만해, 나한테 아내가 있어! 아들도 있어! 내가 필요하단 말이야!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "왜 그만두질 않는 거야? 제발 부탁이니 그만해!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "미안해, 알겠지? 내가 뭘 했든 미안하다고!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "내 목숨은 이 게임보다 소중해. 제발 나 좀 살려 줘!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(처량하게 흐느낀다)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "저기, 이, 이제 거의 끝났잖아, 그렇지? 25,000달러만 있으면 되는 거잖아?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "칼이라고? 빌어먹을! 이러다 날 죽일 거지, 그렇지?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "맙소사, 맙소사, 맙소사… 내가 이런 일을 당할 이유는 없잖아…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "날 봐. 제발, 이러지 마!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shake아-\\.\\. 아악- \\|씨발! \\|이 가학적인 새끼야!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…그래, 마음대로 해. 그 역겨운 머리에서 떠오르는 대로 나한테 다 해 보라고! 이젠 좆도 상관없으니까!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "아… 아아… 이제 그만…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shake제발… 못 해… 더는 못 버티겠어…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shake그냥 빨리 죽여 줘… 못 하겠어… 더는 못 견디겠어…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(처량하게 끙끙댄다)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shake씨발…! 엿 먹어…! (흐느낀다)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shake너… 있잖아. 네가 왜 이러는지 이제 확실히 알 것 같아.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "나를 더 아프게 할수록 더 많은 돈을 벌 수 있다는 걸 알아낸 거야.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "꼴 좋다. 세상에 좋은 일 좀 해 보려다가, 사람 돕던 놈이 제 장사에 갈기갈기 찢기는군.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "선행을 하면 꼭 벌을 받는다는 말이 맞나 봐.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "그래도 이 말만은 해 줘야겠어, 이 뒤틀린 개자식아.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "그 ‘수술’ 받겠다고 모은 돈이 아니야. 넌 지옥행 표를 사려고 돈을 모은 거야.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "이제 스스로가 자랑스러워? 그 피 묻은 돈으로 차갑고 새까만 네 심장이 좀 따뜻해졌어?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "네가 뭐가 됐는지 봐. 괴물이야. 도대체 뭘 위해서?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "네 화면에 그려진 선과 파스텔 색깔일 뿐이라서 내 목숨은 아무 가치도 없다고 생각하겠지. 틀렸어.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "아무것도 아닌 건 너야. 망가진 건 너라고.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "너, 넌 그저 반격도 못 하는 사람한테 화풀이하는 가엾고 외로운 영혼이야.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "현실에선 겁나서 못 하겠지, 안 그래? 반격할 수 있는 사람한테는 말이야.\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "밖에 나가서 정말로 누군가를 고문할 배짱도 없는 겁쟁이지?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "헤헤헤… 그래, 그럴 줄 알았어.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "너 같은 게 이 세상에 존재하도록 허락한 무언가와 마주하면, 지옥을 맛보게 될 걸 아니까.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "그 의자에 편히 앉아서 조그만 마우스로 열심히 딸깍거리고 있겠지…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "나한테 무슨 짓을 해도 아무 대가도 치르지 않을 걸 잘 아니까.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "헤헤헤, 한심하네. 그냥… 계속 클릭해. 달리 할 일도 없잖아, 안 그래?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "속았지."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "네가 정말 주도권을 쥐고 있다고 생각해? 계속 날 찌르고 쑤셔도 내가 그냥 참을 줄 알았어?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "선을 넘었어, 친구야. 이번엔 내 차례야."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "입장이 뒤바뀌면 얼마나 즐거울지 어디 두고 보자."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "네 빌어먹을 목숨이 걸린 것처럼 클릭해, 이 쓰레기야.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "컷! 이 부분은 건너뛸게!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shake너-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\Shake아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아아악!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shake네가 존나 싫어! 이 미친 새끼야!<br>반드시 대가를 치르게 해 주겠어!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shake내가- \\|내가-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "내가… \\|뭘 할 수 있겠어? 아무것도 못 하잖아, 안 그래?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "너한텐 내가 그저… 그저 색칠된 선 몇 개일 뿐이야.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "네 좆같은 인생이 좀 나아 보이도록 마음껏 고문해도 되는 불쌍한 그림이라고.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "얼마든지 욕을 퍼부을 수는 있지만… \\|하지만…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "힘을 가진 건 너야. 너한텐 내가 그냥… 그저 웃음거리일 뿐이지.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "그 이상은 아니야.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "어이! 수술에 필요한 돈을 모은 모양이네."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "물론 이번에도 손님 한 분이 만족하셨군!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "아니… 설마 그러진 않겠지…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "제발, 그러지 않을 거라고 말해 줘…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…네가 이겼어, 됐지…? 쏘, 쏘지만 말아 줘…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…알았어! 알았다고! 여기! 가져가! 다 가져가!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "제발, 그냥… 그냥 저리 가서 날 내버려 둬…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "아직도 모자라? 나한테 이미 충분히 심한 짓을 했잖아?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "제발… 그냥… (흐느낀다)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]“상태가 꽤 심각합니다. 유감스럽지만 수술만이 유일한 치료 방법입니다. 비용이 많이 들 겁니다. 총 25,000달러입니다.”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]가슴이 철렁 내려앉는다. 듣고 싶지 않은 이야기였다. 이렇게 짧은 시간 안에 어떻게 그렇게 큰돈을 마련한단 말인가?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]머리를 식히려고 차를 몰고 나선다. 그러다 길에서 기묘한 광경이 눈에 들어온다."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]길가에 아담한 가판대가 있고, 친절해 보이는 남자가 그곳을 운영하고 있다."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]그 남자의 목소리가 당신의 목소리와 무척 비슷하다는 점도 눈치챈다. 아니, 완전히 똑같다."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]호기심이 생겨 길가에 차를 세우고 가판대로 향한다."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]당신이 차를 타고 떠나자 하비는 가판대에서 손을 흔들며 작별 인사를 한다."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]선한 사마리아인을 오후 내내 클릭하는 것만으로 이렇게 많은 돈을 벌 줄 누가 알았을까?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]마침내 왔다. 지금껏 애써 온 건 바로 이 순간을 위해서였다."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]이제 수술을 받고 인생의 이 장을 마무리할 때다."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]그동안 당신은 손에 피를 그리 많이 묻히지 않고 해낸 일이 자랑스럽지 않을 수 없다."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]그동안 당신은 손에 피 한 방울 묻히지 않고 해낸 일이 자랑스럽지 않을 수 없다."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{좋은 결말"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]하비의 훼손된 몸을 가판대에 남겨 둔다. 이제 됐다고 생각한다."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]하비에게 가한 무의미한 고문이 마음을 무겁게 짓누른다.<br>하지만 적어도 이제는 부자가 됐다."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]마침내 왔다. 지금껏 애써 온 건 바로 이 순간을 위해서였다."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]차에 올라 떠난다. 긴 하루였다."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]수술은 별 탈 없이 끝나고, 두어 달만 지나면 다시 완전히 건강해질 것이다…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]하지만 일이 언제나 그렇게 간단할 수는 없다."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]신체를 훼손하고 중상해를 입힌 일을 영원히 덮어 둘 수는 없는 법이다."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]어느새 법정에서 하비 하빙턴과 직접 마주한다."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]알아보기 힘들 만큼 모습이 달라졌지만, 영혼을 꿰뚫는 그 섬뜩한 눈빛은 어떤 증언보다도 많은 것을 말해 준다."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]모든 증거가 당신을 가리킨다. 아무래도 당신을 기다리는 건 "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "아주 맛깔나는 종신형인 모양이다."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{보통 결말"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]총성이 울린다. 그렇게 하비는 더는 이 세상에 없다."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]노동의 대가로 주머니를 가득 채운 채 그 자리에 서 있다."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]자, 이제 그동안 돈을 모아 온 그 수술을 받을 때다!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…그렇지?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]알고 보니 그 수술은 사실 애초에 필요 없었다.<br>받을 수 있었다면 좋았겠지만, 목숨을 구해 줄 수술은 아니었다."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]아니, 당신은 그저 손쉽게 부자가 되고 싶었을 뿐이다."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]부당하게 손에 넣은 돈다발을 챙겨 미니밴에 올라타고, 저무는 해를 향해 떠날 채비를 한다."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]경찰이 눈치채기 전에 멀리 달아나는 게 좋겠다."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{나쁜 결말"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "디버그 빌드는 여기까지."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "하비가 어떻게 완성될지 어서 보고 싶다…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "- 게임 크레디트 -"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "게임: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "엔진: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "개발: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "아트: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "각본: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "아래에 기재되지 않은 모든 작업: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "캐스팅 감독: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "- 음악 -"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[도입부]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "작곡: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "샘플 출처:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[메인 테마]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "작곡: 글쎄, 아마 Kevin McLeod였나, 까먹었음"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "어쨌든 로열티 프리 곡이니까"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "편집: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[나쁜 결말]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "작곡: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "샘플 출처:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "- 출연 -"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "하비 하빙턴: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "파펜파퍼 의사: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "- 플러그인 -"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{숭배하라"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]나가기"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "설정 메뉴를 닫습니다."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]일반"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]전체 음량"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "게임의 전체 음량을 조절합니다."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]음악 음량"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "배경 음악의 음량을 조절합니다."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]소리 음량"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "효과음과 목소리의 음량을 조절합니다."
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}
