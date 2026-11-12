@@ -135,7 +135,32 @@ The archive verifier checked all 485 files. CrossOver drew 168 dialogue rows
 without overflow or extra pages and verified introductory progression, settings,
 and scrolling credits. The eight localized files match the player build. Runtime
 receipt `dist/probe.X07mm6MH/probe-result.json`, SHA-256 `c2e23804530d9127698def595bff05472fe8cb2ac90a5559b8882e372d0de71e`.
-The next text locale is Brazilian Portuguese (`pt-BR`).
+
+Brazilian Portuguese (`pt-BR`) passed editorial review, packaging, and runtime
+checks. It accounts for all 214 inventory IDs with 195 translations and 19
+preserved strings. The 41-entry glossary layer SHA-256 is
+`48c8150ac94a78f13aee3bbf9924e9e36eb270e2ab874cb255f208d8599e0902`.
+The full English Doctor Farfenfarffer credit is retained because the original
+title carries no gender and the localized glossary title uses masculine
+agreement.
+Independent reviewer `ptbr_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd32-8b5a-7811-a79e-617955b8d199`) reviewed the
+[214-ID closure](review/pt-BR-c01.json) and passed the
+[19-ID correction delta](review/pt-BR-c02.json).
+
+Build `dist/pt-BR-4b3c0758f62962ef`, pack SHA-256
+`e5860401ee5ad68102ccbdf6242fe0904f55160ba59c28406998cf37b3af3ae3`.
+The archive verifier checked 485 files and seven unit tests passed. The
+original Comic Kids face covers all 92 printable code points in the pack.
+CrossOver rendered all 168 dialogue rows without overflow or extra pages,
+advanced the introduction, and displayed settings, help, and scrolling
+credits. The seven localized files match the player build byte for byte.
+The probe injects dialogue groups into the game windows for layout checks.
+It does not play through every story route.
+Runtime receipt `dist/probe.52UtISph/probe-result.json`, SHA-256
+`73d696fa078d96944301e8f125f136e2e6168d8697ad6bbe3978a65d89ea1b18`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=pt-BR tests/run-crossOver-probe.command`.
+The next text locale is French (`fr`).
 
 The initial script probe ran the actual RPG Maker MV 1.6.1 message, options help
 and scroll windows under NW.js 0.100.0 in CrossOver at 1280 × 720. Its source
