@@ -11,8 +11,11 @@
     const withoutControls = value => value.replace(/<br>|\\(?:[a-z]+\[\d+\]|[{}])/gi, "");
     const amountText = withoutControls(textAt("Map002/1/1/9"));
     const nextLine = withoutControls(textAt("Map002/1/1/12"));
+    const cjk = pack.fontProfile === "noto-cjk";
     const joinedCourtText = ["Map004/1/1/43", "Map004/1/1/44"].map(textAt);
-    const courtBoundary = joinedCourtText[0].trimEnd().split(/\s+/).pop() + " " + joinedCourtText[1].trimStart().split(/\s+/)[0];
+    const courtBoundary = cjk
+        ? joinedCourtText[0].slice(-8) + joinedCourtText[1].slice(0, 8)
+        : joinedCourtText[0].trimEnd().split(/\s+/).pop() + " " + joinedCourtText[1].trimStart().split(/\s+/)[0];
     fs.writeFileSync(output, JSON.stringify({ status: "started" }) + "\n");
     const draws = new WeakMap();
     const shakingDraws = new WeakMap();
@@ -53,6 +56,7 @@
 
     function checkDialogueLayout(message) {
         const layout = { groups: 0, rows: 0, shakingGroups: 0, additionalPages: [], overflow: [] };
+        if (cjk) layout.directionErrors = [];
         const savedWidth = $gameSystem._messageWidth;
         try {
             for (let map = 1; map <= 6; map++) {
@@ -77,9 +81,16 @@
                             $gameMessage.setBackground(background);
                             $gameMessage.setPositionType(position);
                             lines.forEach((line) => $gameMessage.addText(line));
-                            message.startMessage();
-                            if (map === 4 && lines.length === 2 && !message._textState.text.includes(courtBoundary)) {
-                                throw new Error("The courtroom text lost its word separator");
+                            try {
+                                message.startMessage();
+                            } catch (error) {
+                                throw new Error("Message " + id + ": " + error.message, { cause: error });
+                            }
+                            if (map === 4 && lines.length === 2) {
+                                const rendered = message._textState.text;
+                                if (!(cjk ? rendered.replace(/\n/g, "") : rendered).includes(courtBoundary)) {
+                                    throw new Error("The courtroom fragments did not join as authored");
+                                }
                             }
                             let bitmap = message.contents;
                             let pages = 1;
@@ -90,6 +101,13 @@
                                 const drawn = [...(draws.get(bitmap) || []), ...shaking];
                                 if (drawn.some((row) => row.y < bitmap.height && row.x + row.width > bitmap.width + 1)) {
                                     layout.overflow.push(id);
+                                }
+                                if (cjk) {
+                                    const visible = drawn.filter(row => row.y >= 0 && row.y < bitmap.height);
+                                    if (visible.some((row, i) => i > 0 && (row.y < visible[i - 1].y ||
+                                        (row.y === visible[i - 1].y && row.x < visible[i - 1].x)))) {
+                                        layout.directionErrors.push(id);
+                                    }
                                 }
                             }
                             for (let steps = 0; message._textState; steps++) {
@@ -129,6 +147,10 @@
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene, 120000);
         console.info("[BLOODMONEY QA] Title scene ready");
+        if (cjk) {
+            if (!PluginManager._scripts.includes("BLOODMONEYCjk")) throw new Error("CJK plugin not loaded");
+            result.cjkPlugin = "BLOODMONEYCjk";
+        }
         // PluginManager installs the shaking hook asynchronously before the title.
         const originalShake = Window_Message.prototype.createShakingCharacter;
         Window_Message.prototype.createShakingCharacter = function (state, char, width, ...rest) {
@@ -209,7 +231,7 @@
         $gameMap.event(1).erase();
         $gameMap._interpreter.clear();
         result.layout = checkDialogueLayout(message);
-        if (result.layout.rows !== 168 || result.layout.overflow.length) {
+        if (result.layout.rows !== 168 || result.layout.overflow.length || result.layout.directionErrors?.length) {
             throw new Error("Localized dialogue layout or coverage failed");
         }
         fs.writeFileSync(output, JSON.stringify({ ...result, status: "credits-pending" }, null, 2) + "\n");

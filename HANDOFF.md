@@ -307,7 +307,34 @@ The eight localized files and both font files match the tested game.
 Runtime receipt `dist/probe.aBzBqaJW/probe-result.json`, SHA-256
 `551139ca06f62d71ad872224222f7bee3fd4aaf00a2350818a54de0c97b9a9d3`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=cs tests/run-crossOver-probe.command`.
-The next text locale is Japanese (`ja`).
+
+Japanese (`ja`) passed editorial review, packaging, and runtime checks. It
+accounts for 201 translations and 13 preserved strings. The approved
+glossary layer SHA-256 is
+`d381e418fd7f9245cf9338371d3e63ae8c9a11556625ec00808b18639aaf796f`.
+Harvey uses `相棒` in the pitch, plea, and reversal. The Doctor uses the
+approved neutral title `ファーフェンファーファー医師` and retains Noel Thrappas.
+The first CrossOver run stopped on a scream whose repeated small kana formed
+an unbreakable unit wider than the message window. Shortening the repeat
+kept the sustained scream and passed the final layout and editorial checks.
+Independent reviewer `japanese_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd87-3a7d-7a71-94f4-9cea8ea185c9`) reviewed the
+[214-ID closure](review/ja-c01.json) and passed the
+[31-ID correction delta](review/ja-c02.json).
+
+Build `dist/ja-75330b77d6f8796c`, pack SHA-256
+`d4c326e175808dbcf719896c90f3ee3205a51797d64b41196630a30024b640c3`.
+The verifier checked all 490 files. CrossOver loaded `BLOODMONEYCjk` and
+the pinned Noto Sans JP face, whose cmap covers all 546 used code points.
+All 168 dialogue rows and nine shaking groups fit with no overflow,
+extra pages, or drawing-order errors. The courtroom fragments joined
+without a space. The introduction advanced, settings and help displayed,
+and credits scrolled. All 13 patched or added files match the tested game.
+Runtime receipt `dist/probe.IuiYVM3z/probe-result.json`, SHA-256
+`26eae4c3c292d2b79d7f7a03f9bb427222089f7158d49442116166f1bf7e383f`.
+Probe source SHA-256 `fe05162eff90e053bbee04d145d9d4c33e7b1a3905fc4ebb8c531fc2d515a4e1`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=ja tests/run-crossOver-probe.command`.
+The next text locale is Korean (`ko`).
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -410,7 +437,8 @@ paginated, and scrolling checks also passed.
 Runtime receipt `dist/probe.56ufJo9E/probe-result.json`, SHA-256
 `d5d9fb6fb2b51887ed0de9a4e0c07f84ece78725551f0f638b50f189be268e9d`.
 Probe source SHA-256 `72ef1189fee01c54951f95a7b53b32a759d41f22009d6b6775e3e3b6559afa6a`.
-The translated CJK packs still need corpus coverage and player-build QA.
+Japanese passed corpus coverage and player-build QA. Korean and both Chinese
+locales remain at the synthetic-fixture stage.
 
 The next shaped-script probe has [pinned Noto font inputs](renderers/shaping-fonts.json)
 for Arabic and Persian, Hebrew, Hindi, and Thai. Font and license bytes match
