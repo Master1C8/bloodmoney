@@ -280,17 +280,57 @@ static BOOL readUtf8File(const wchar_t *path, wchar_t *output, DWORD outputCount
     return TRUE;
 }
 
-static BOOL gameIsRunning(void) {
+static BOOL directoryIdentity(const wchar_t *path, BY_HANDLE_FILE_INFORMATION *identity) {
+    HANDLE directory = CreateFileW(path, FILE_READ_ATTRIBUTES,
+        FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE,
+        NULL, OPEN_EXISTING, FILE_FLAG_BACKUP_SEMANTICS, NULL);
+    if (directory == INVALID_HANDLE_VALUE) return FALSE;
+    BOOL found = GetFileInformationByHandle(directory, identity);
+    CloseHandle(directory);
+    return found;
+}
+
+static BOOL sameDirectory(const wchar_t *path, const wchar_t *target,
+    const BY_HANDLE_FILE_INFORMATION *targetIdentity) {
+    if (_wcsicmp(path, target) == 0) return TRUE;
+    BY_HANDLE_FILE_INFORMATION identity;
+    return targetIdentity && directoryIdentity(path, &identity)
+        && identity.dwVolumeSerialNumber == targetIdentity->dwVolumeSerialNumber
+        && identity.nFileIndexHigh == targetIdentity->nFileIndexHigh
+        && identity.nFileIndexLow == targetIdentity->nFileIndexLow;
+}
+
+static BOOL gameIsRunning(const wchar_t *folder) {
+    wchar_t target[MAX_PATH], executable[MAX_PATH];
+    DWORD length = GetFullPathNameW(folder, MAX_PATH, target, NULL);
+    if (!length || length >= MAX_PATH) return FALSE;
+    if (_snwprintf_s(executable, MAX_PATH, _TRUNCATE, L"%ls\\BLOODMONEY!.exe", target) < 0) return FALSE;
+    if (GetFileAttributesW(executable) == INVALID_FILE_ATTRIBUTES) {
+        if (_snwprintf_s(executable, MAX_PATH, _TRUNCATE, L"%ls\\Click Me\\BLOODMONEY!.exe", target) < 0
+            || GetFileAttributesW(executable) == INVALID_FILE_ATTRIBUTES) return FALSE;
+        *wcsrchr(executable, L'\\') = L'\0';
+        wcscpy_s(target, MAX_PATH, executable);
+    }
+    BY_HANDLE_FILE_INFORMATION identity;
+    BOOL hasIdentity = directoryIdentity(target, &identity);
+
     HANDLE snapshot = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0);
     if (snapshot == INVALID_HANDLE_VALUE) return FALSE;
     PROCESSENTRY32W entry = {0};
     entry.dwSize = sizeof(entry);
     BOOL running = FALSE;
     for (BOOL found = Process32FirstW(snapshot, &entry); found; found = Process32NextW(snapshot, &entry)) {
-        if (_wcsicmp(entry.szExeFile, L"BLOODMONEY!.exe") == 0) {
-            running = TRUE;
-            break;
-        }
+        if (_wcsicmp(entry.szExeFile, L"BLOODMONEY!.exe") != 0) continue;
+        HANDLE process = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, entry.th32ProcessID);
+        if (!process) continue;
+        wchar_t image[MAX_PATH];
+        DWORD size = MAX_PATH;
+        BOOL queried = QueryFullProcessImageNameW(process, 0, image, &size);
+        CloseHandle(process);
+        wchar_t *separator = queried ? wcsrchr(image, L'\\') : NULL;
+        if (!separator) continue;
+        *separator = L'\0';
+        if ((running = sameDirectory(image, target, hasIdentity ? &identity : NULL))) break;
     }
     CloseHandle(snapshot);
     return running;
@@ -306,19 +346,22 @@ static DWORD WINAPI installWorker(LPVOID parameter) {
     }
     wchar_t directory[MAX_PATH], temporary[MAX_PATH], statusPath[MAX_PATH];
     wchar_t engine[MAX_PATH], commandLine[4096];
-    if (gameIsRunning()) {
-        wcscpy_s(result->message, 1024, L"Close BLOODMONEY! before installing the localization.");
+    if (!getModuleDirectory(directory, MAX_PATH)) {
+        wcscpy_s(result->message, 1024, L"Could not find the installer folder.");
+        goto done;
+    }
+    const wchar_t *game = request->gamePath[0] ? request->gamePath : directory;
+    if (gameIsRunning(game)) {
+        wcscpy_s(result->message, 1024, L"Close BLOODMONEY! from the selected game folder before installing.");
         goto done;
     }
     DWORD tempLength = GetTempPathW(MAX_PATH, temporary);
     if (!tempLength || tempLength >= MAX_PATH
-        || !getModuleDirectory(directory, MAX_PATH)
         || _snwprintf_s(engine, MAX_PATH, _TRUNCATE, L"%ls\\localization-engine.exe", directory) < 0
         || !GetTempFileNameW(temporary, L"vnr", 0, statusPath)) {
         wcscpy_s(result->message, 1024, L"Could not prepare the installation process.");
         goto done;
     }
-    const wchar_t *game = request->gamePath[0] ? request->gamePath : directory;
     // A final separator needs doubling before the closing command-line quote.
     size_t length = wcslen(game);
     const wchar_t *escape = game[length - 1] == L'\\' ? L"\\" : L"";

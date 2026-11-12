@@ -1135,6 +1135,11 @@ still starting. The same process subsequently opened a responsive
 several minutes of first-launch startup. The game was left running with
 Russian installed. This check covers Windows on ARM under Parallels.
 
+The installer's running-game check compares the selected game directory with
+the running executable's directory. Other BLOODMONEY! copies can stay open.
+In the BLOODMONEY CrossOver bottle, the guard detected a running probe when
+its own folder was selected and cleared the separate stock installation.
+
 The installer artwork update was checked in Windows 11 ARM64 under Parallels
 using the rebuilt ZIP. Windows loaded all six icon sizes and the separate
 sidebar bitmap, and the installer window showed both assets. The rebuilt ZIP
