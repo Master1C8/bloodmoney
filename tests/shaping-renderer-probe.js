@@ -150,10 +150,12 @@
     async function checkProgression(message, sample, family, profile) {
         const interpreter = $gameMap._interpreter;
         const startWait = message.startWait;
+        const newPage = message.newPage;
         const standardFace = message.standardFontFace;
         const drawText = Bitmap.prototype.drawText;
         const waits = [];
         let longest = 0;
+        let pages = 0;
         let readingDirection;
         const marker = "Next message.";
         const command = (code, parameters = []) => ({ code, indent: 0, parameters });
@@ -169,6 +171,10 @@
             waits.push(duration);
             return startWait.call(this, duration);
         };
+        message.newPage = function(state) {
+            newPage.call(this, state);
+            if (state.text.startsWith(profile.prefix)) pages++;
+        };
         Bitmap.prototype.drawText = function(text, ...args) {
             if (this === message.contents && typeof text === "string" && text.length > longest) {
                 longest = text.length;
@@ -177,9 +183,11 @@
             return drawText.call(this, text, ...args);
         };
         try {
+            const rows = Math.floor(message.contents.height / profile.lineHeight) + 1;
+            const continuation = Array(rows - 1).fill(sample).join("<br>");
             interpreter.setup([
                 command(101, ["", 0, 0, 2]),
-                command(401, [sample + "\\.\\|<br>" + sample]),
+                command(401, [sample + "\\.\\|<br>" + continuation]),
                 command(230, [1]),
                 command(101, ["", 0, 0, 2]),
                 command(401, [marker]),
@@ -192,16 +200,33 @@
                     index: state.index, length: state.text.length, lineHeight: state.height
                 };
             });
-            await wait("shaped dialogue pause", () => message.pause && !message._textState);
-            const image = ink(message.contents);
+            const pageBreak = await wait("shaped dialogue page break", () => {
+                const state = message._textState;
+                return message.pause && state && message.needsNewPage(state) && state.index;
+            });
+            const firstPage = ink(message.contents);
+            Input._currentState.ok = true;
+            await wait("second shaped dialogue page", () => pages === 2);
+            Input._currentState.ok = false;
+            await wait("shaped dialogue end pause", () => message.pause && !message._textState);
+            const lastPage = ink(message.contents);
+            const firstPageRows = Math.floor(message.contents.height / prefix.lineHeight);
+            const lastPageRows = rows - firstPageRows;
             if (!waits.includes(15) || !waits.includes(60) || longest <= 1 ||
-                readingDirection !== profile.direction || prefix.lineHeight !== profile.lineHeight ||
-                image.bounds[3] < prefix.lineHeight || image.bounds[2] < image.bounds[0] ||
-                image.bounds[0] <= 0 || image.bounds[2] >= message.contents.width - 1) {
+                readingDirection !== profile.direction || prefix.lineHeight < profile.lineHeight ||
+                pages !== 2 || pageBreak <= prefix.index || pageBreak >= prefix.length ||
+                firstPage.bounds[3] < (firstPageRows - 1) * prefix.lineHeight ||
+                firstPage.bounds[3] >= firstPageRows * prefix.lineHeight ||
+                lastPageRows < 1 || lastPage.bounds[3] < (lastPageRows - 1) * prefix.lineHeight ||
+                lastPage.bounds[3] >= lastPageRows * prefix.lineHeight ||
+                [firstPage, lastPage].some(({ bounds }) => bounds[2] < bounds[0] ||
+                    bounds[0] <= 0 || bounds[2] >= message.contents.width - 1)) {
                 throw new Error("Shaped event check failed: " +
-                    JSON.stringify({ waits, prefix, image, longest, readingDirection }));
+                    JSON.stringify({ waits, prefix, pages, pageBreak, firstPage, lastPage, longest, readingDirection }));
             }
-            const event = { prefix, waits: [...waits], bounds: image.bounds, longest, readingDirection };
+            const event = { prefix, waits: [...waits], pages, pageBreak, firstPageRows, lastPageRows,
+                bounds: [firstPage.bounds, lastPage.bounds],
+                longest, readingDirection };
             Input._currentState.ok = true;
             await wait("next event message", () => $gameMessage.allText().includes(marker));
             return { ...event, advanced: true };
@@ -214,6 +239,7 @@
             interpreter.clear();
             message.standardFontFace = standardFace;
             delete message.startWait;
+            delete message.newPage;
             Bitmap.prototype.drawText = drawText;
         }
     }

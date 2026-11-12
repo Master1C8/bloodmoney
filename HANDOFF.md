@@ -630,7 +630,20 @@ Runtime receipt `dist/probe.RDZhNVWm/probe-result.json`, SHA-256
 Probe source SHA-256 `270580eb1ad9bb05575362e7917db2e803a7c895bf830c772364bba503359d0b`.
 Message adapter SHA-256 `b33e62ab019b68a8335edd62d7133bed06d000a808116f4198e2f917515b98a6`.
 
+The follow-up used the same interpreter and natural page break, with
+enough explicit lines to fill the message window. The first Arabic run
+showed ink below its assigned 36 px row during gradual reveal. The adapter
+now sizes the row from the maximum ascent and descent of every rendered
+prefix, including the outline and a margin. All five fixtures reached two
+pages, paused at the break, and advanced to the second page and next event
+message through the engine's normal input path. Both pages fit their row
+and bitmap bounds. The tested dialogue line heights were 48 px for Arabic
+and Persian, 36 px for Hebrew, 40 px for Hindi, and 43 px for Thai.
+Runtime receipt `dist/probe.CDI56EG0/probe-result.json`, SHA-256
+`5d83ab7c30048f41c2f65f2261850fc5cff977f76a9f691c19d3e1bd3e21fe5f`.
+Probe source SHA-256 `85ed5f18b8a51d22e1a60e3bd8b8a4d5e3e82e9d35253762a1d2c3517fdf6081`.
+Message adapter SHA-256 `bee92f6a7fdb3e13e8ea786074a9a6244987e1486de94d621e8786a14f7b8ce8`.
+
 The message adapter is loaded only by the probe. Remaining integration work
-includes inline styles, shaking, help, credits, and native pagination.
-Verify the visual order of mixed-direction spans and full-corpus metrics
-before accepting these locales.
+includes inline styles, shaking, help, and credits. Verify the visual order
+of mixed-direction spans and full-corpus metrics before accepting these locales.

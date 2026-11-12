@@ -33,6 +33,32 @@ function wrapWithWaits(text, locale, width, measure) {
     }).join("\n");
 }
 
+function requiredLineHeight(bitmap, text, profile) {
+    const context = bitmap._context;
+    const baselineOffset = 0.7 * bitmap.fontSize;
+    const margin = bitmap.outlineWidth / 2 + 2;
+    let height = profile.lineHeight;
+    context.save();
+    try {
+        context.font = bitmap._makeFontNameText();
+        context.textBaseline = "alphabetic";
+        context.direction = profile.direction;
+        for (const line of text.split("\n")) {
+            const visible = line.replace(/\x1b[.|]/gu, "");
+            for (const { index, segment } of graphemes.segment(visible)) {
+                const prefix = visibleLine(visible.slice(0, index + segment.length));
+                const { actualBoundingBoxAscent, actualBoundingBoxDescent } = context.measureText(prefix);
+                // Match MV's baseline and leave room for the stroke on both sides.
+                height = Math.max(height, 2 * (actualBoundingBoxAscent + margin) - baselineOffset,
+                    2 * (actualBoundingBoxDescent + margin) + baselineOffset);
+            }
+        }
+    } finally {
+        context.restore();
+    }
+    return Math.ceil(height);
+}
+
 function installShapedMessage(WindowMessage, profileForText) {
     const prototype = WindowMessage.prototype;
     const newPage = prototype.newPage;
@@ -49,7 +75,9 @@ function installShapedMessage(WindowMessage, profileForText) {
             const padding = this.textPadding();
             const width = this.contents.width - state.left - 2 * padding;
             state.text = wrapWithWaits(state.text, profile.locale, width, text => this.textWidth(text));
-            layout = { ...profile, x: state.left + padding, width, row: null };
+            const lineHeight = requiredLineHeight(this.contents, state.text, profile);
+            if (lineHeight > this.contents.height) throw new Error("Shaped line exceeds message window height");
+            layout = { ...profile, x: state.left + padding, width, lineHeight, row: null };
             states.set(state, layout);
         }
         if (!layout) return;
