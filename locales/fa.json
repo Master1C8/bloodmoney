@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "fa",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "noto-shaped",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "سلام! اسمم هاروی هاروینگتونه. به غرفه‌ام خوش اومدی! هر بار روی من کلیک کنی، بهت یه دلار می‌دم.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "معاملهٔ خوبیه، نه؟"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "قبل از شروع یه نکته بگم. همیشه می‌گم کلیک‌ها مثل وردهای کوچیکن. هرچی بیشتر باورشون کنی، بیشتر به کارت میان.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "همین‌طور کلیک کن و ببین چی می‌شه!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "یه لحظه، چرا حس می‌کنم این‌قدر… آآآآآآآآآآآآآآآآآآآآآآآآآآآآآ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "ای وای. (چند ثانیه صبر کن!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "یالا، از پسش برمی‌آی!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "هر کلیک یه قدم به شکوه و عظمت نزدیک‌ترت می‌کنه!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "ادامه بده، خوب افتادی رو دور!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "قدرت تو نوک انگشتاته!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "اِ، نگاه کن! اون دکمهٔ فروشگاه رو اون بالا می‌بینی؟"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "وقتی زرد شد و درخشید، یعنی یه چیز باحال تازه برای خرید هست. برو یه نگاهی بنداز، رفیق!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "هاها، بس کن! نه بابا، شوخی کردم، ادامه بده!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "واو، قشنگ داره دستت میاد!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "هی‌هی، قلقلکم میاد!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "با این کلیک‌ها روزم رو شیرین کردی!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "هر کلیک یه قدم به شکوه و عظمت نزدیک‌ترت می‌کنه!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "اِ، ببین! یه… سوزن گرفتی! هه‌هه، بـ… ببینیم چی می‌شه!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "آخ، باشه، باشه! دیگه نمی‌شه اسمشو گذاشت قلقلک، ولی تو هنوز با قدرت ادامه می‌دی!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "واو، داری، اِ… حسابی از حد تحمل دردم رد می‌شی!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "این… پشتکارت تحسین‌برانگیزه؟ آره، اسمشو بذاریم پشتکار! آخ…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "آخ! یـ… یادت باشه منم این تو هستم! ولی به کلیک کردن ادامه بده، عالی پیش می‌ری… فکر کنم؟\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "آخ، دیگه واقعاً خوش نمی‌گذره! ولی ببین، حالا بیشتر از هزار دلار داری. جای افتخار داره!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "شاید بهتر باشه یه کم استراحت کنیم و یه چیز دیگه امتحان کنیم؟ مثلاً… چه می‌دونم، جنگ بالش یا یه چیز کمتر… نوک‌تیز؟\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "فـ… فکر کنم تو بازیکنی، پس اختیار دست توئه! اگه فکر می‌کنی از پسش برمی‌آی، ادامه بده!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "هه‌هه… یه جورایی این… این شبیه طب سوزنیه! یه طب سوزنی واقعاً… دردناک.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "اوخ، دردش داره خیییلی بیشتر می‌شه. می‌تـ… می‌تونی یه کم آهسته‌تر پیش بری…؟\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…دست‌هات حتماً خیلی خسته‌ان! چـ… چطوره یه چیز دیگه امتحان کنیم؟ یه چیز کمتر… نوک‌تیز.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "گـ… گفتی هزینهٔ اون عمل جراحی چقدره؟ ۲۵٬۰۰۰؟ …اوه، کـ… کم مونده!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "اون… اوه! چکش خریدی؟ مـ… می‌خوای باهاش چی کار کنی؟\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "ببین، می‌دونم با اون سوزن خوش گذشت، ولی دیگه زیاده‌روی نکنیم، باشه؟\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "واقعاً نمی‌خوای… یعنی، این کارو نمی‌کنی، نه؟\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "غخ! خدایا! این… این منظورم نبود!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "واقعاً نمی‌خوای باز هم از اون استفاده کنی، نه؟ بگو دیگه ازش استفاده نمی‌کنی!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "فقط داری… امتحانش می‌کنی، همین؟ مگه نه؟!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "آخ! بس کن! این دیگه خنده‌دار نیست!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "آخ، دیگه بسه! داری منو می‌ترسونی، باشه؟\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "خواهش می‌کنم… التماست می‌کنم، بس کن! این دیگه بازی نیست!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "هر ضربه… تک‌تکشون رو چقدر واقعی حس می‌کنم! چه بلایی داره سرم میاد؟\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "خدایا! مـ… می‌شه لطفاً برگردیم سراغ پر؟ اصلاً حتی همون سوزن!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "فقط… نه این چکش! آآخ!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(نالهٔ خفه) خواهش می‌کنم، بس کن! این ضربه‌هات واقعاً درد دارن!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "مـ… می‌تونم بهت پاداش بدم! آره، اگه منو نزنی، پولت را دو برابر می‌کنم!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "آخ! نـ… نه؟ نمی‌خوایش؟ فقط می‌خوای هی منو بزنی؟\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "خدایا، دیگه سینه‌ام رو حس نمی‌کنم…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "چی… چی خریدی الان؟ قیچی؟ وای نه، نه، نه، نه!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "خواهش می‌کنم، خواهش می‌کنم بگو نمی‌خوای از اون روی من استفاده کنی! این کار اصلاً درست نیست، رفیق!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "غخ!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "تو… این دیگه چه کوفتیه؟! چشمم! خدایا، چشمم!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "تو هیولایی! چه مرگته، آخه؟!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "چطور تونستی؟ چطور تونستی این‌قدر بی‌رحم باشی؟ تـ… تو قیافه‌ام رو از ریخت انداختی!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "بهت اعتماد کردم! می‌دونم برای تو فقط یه بازیه، و… ولی برای من بازی نیست، زندگی منه!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "آخ… واقعاً می‌خوای به این کار ادامه بدی، نه؟\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "بـ… ببین، این دیگه فقط چند تا کلیک بی‌ضرر نیست. داری بدجوری بهم آسیب می‌زنی!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "لعنتی، فکر کردی من یه اسباب‌بازیم که هر طور دلت خواست باهام بازی کنی؟!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "من… من بیرون از این غرفه هم یه زندگی دارم!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(نالهٔ خفه) خواهش می‌کنم، دیگه بس کن! داری بدجوری زجرم می‌دی!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "مـ… می‌تونم بهت پاداش بدم! آره، اگه همین حالا دست برداری، پولت را دو برابر می‌کنم!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "خدایا! داری سعی می‌کنی اون چشم سالمم رو هم کور کنی، هان؟!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "گوش کن، دـ… دیگه داره تموم می‌شه، نه؟ فقط ۲۵٬۰۰۰ دلار لازم داشتی، مگه نه؟\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "یه… کبریت؟ چی، می‌خوای آتیشم بزنی؟! بسه، دیگه طاقتم تموم شد!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "ببین، ببخشید اگه یه کم… شلوغش کردم، ولی این دیگه خط قرمزمه! بسه!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "تو بردی، باشه؟ بهترین کلیک‌کنندهٔ دنیایی، حالا خواهش می‌کنم، التماست می‌کنم…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "قبل از اینکه اوضاع واقعاً خراب بشه، دست بردار!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "چی کار کردی؟! خدایا، دارم می‌سوزم! لباسام، آتیش گرفتن!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "کمکم کن! درشون بیار! از تنم درشون بیار!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "چرا؟! من آخه با تو چی کار کردم؟!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "وای خواهش می‌کنم، دیگه بسه! هرچی بخوای بهت می‌دم، فقط این کارو نکن!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "دوست و رفیق دارم، خانواده دارم! به آدم‌هایی فکر کن که بیرون از اینجا براشون مهمم!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "مـ… می‌تونم بهت پاداش بدم! آره، اگه همین حالا دست برداری، پولت را دو برابر می‌کنم!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "اصلاً همهٔ پول غرفه رو بهت می‌دم، فقط رحم کن!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "نه؟ این پول رو نمی‌خوای؟ از من چی می‌خوای؟ بگو، انجامش می‌دم!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "خواهش می‌کنم بس کن، من زن دارم! پسر دارم! به من احتیاج دارن!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "چرا دست برنمی‌داری؟ تو رو به هرچی مقدسه، بس کن!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "ببخشید، باشه؟ هر کاری کردم، ببخشید!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "جون من بیشتر از این بازی می‌ارزه. خواهش می‌کنم بهم رحم کن!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(هق‌هق رقت‌انگیز)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "گوش کن، دـ… دیگه داره تموم می‌شه، نه؟ فقط ۲۵٬۰۰۰ دلار لازم داشتی، مگه نه؟\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "چاقو؟ لعنت! می‌خوای سر این قضیه منو بکشی، مگه نه؟!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "وای خدا، وای خدا، وای خدا… من سزاوار هیچ‌کدوم از اینا نیستم…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "نگاهم کن، التماست می‌کنم، این کارو نکن!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\Shakeآ-\\.\\. آخ- \\|کیرم توش! \\|حروم‌زادهٔ سادیستی!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…باشه پس. هر غلطی دلت می‌خواد باهام بکن، مریض! دیگه برام مهم نیست!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "آ… آخ… دیگه بسه…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\Shakeخواهش می‌کنم… نمی‌تونم… نمی‌تونم تحمل کنم…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\Shakeدیگه منو بکش… نمی‌تونم… طاقت ندارم…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(ناله‌های رقت‌انگیز)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\Shakeکیرم توش…! گوه بخور…! (هق‌هق می‌کند)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\Shakeتو… می‌دونی؟ فکر کنم دقیقاً فهمیدم چرا این کارو می‌کنی.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "فهمیدی هرچی بیشتر زجرم بدی، پول بیشتری گیرت میاد.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "سعی کردم یه کار خیر توی این دنیا بکنم. اینم سزاش. انگار همون خیرخواهی‌ام که کسب‌وکارش داره تکه‌تکه‌اش می‌کنه.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "انگار واقعاً هیچ کار خیری بی‌مجازات نمی‌مونه.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "ولی بذار یه چیزی بهت بگم، مادرجندهٔ روانی.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "از اول برای اون «عمل جراحی» پول جمع نمی‌کردی. داشتی پول بلیت جهنم رو جور می‌کردی.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "حالا از خودت راضی‌ای؟ این پول آغشته به خون دل سرد و سیاهت رو گرم می‌کنه؟\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "ببین چی شدی. یه هیولا. که چی؟"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "فکر می‌کنی جونم هیچ ارزشی نداره، فقط چون چند تا خط و رنگ پاستلی‌ام که رو صفحه‌ات کشیدن. ولی اشتباه می‌کنی.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "تویی که هیچی نیستی. زندگی توئه که هدر رفته.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "تـ… تو فقط یه آدم بدبخت و تنهایی که خشمت رو سر کسی خالی می‌کنی که نمی‌تونه از خودش دفاع کنه.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "شرط می‌بندم جرئت نداری واقعاً این کارو بکنی، نه؟ با کسی که بتونه مقابله‌به‌مثل کنه؟\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "این‌قدر بزدلی، لعنتی؟ جرئت نداری بری بیرون و یه آدم واقعی رو شکنجه کنی؟"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "هه‌هه‌هه… آره، فکرشو می‌کردم.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "چون می‌دونی وقتی با هرچی که صلاح دیده بذاره توی این دنیا وجود داشته باشی روبه‌رو شی، بدجوری تاوان می‌دی.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "شرط می‌بندم خیلی راحت رو اون صندلی نشستی و همین‌طور با اون ماوس کوچولوت کلیک می‌کنی…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "خوب هم می‌دونی که به‌خاطر کارایی که با من می‌کنی هیچ بلایی سرت نمیاد.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "هه‌هه‌هه، چقدر رقت‌انگیزی. فقط… فقط به کلیک کردن ادامه بده، کار بهتری که نداری، نه؟\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "گولت زدم."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "فکر می‌کنی واقعاً همه‌چیز دست توئه؟ فکر می‌کنی می‌تونی همین‌طور بهم سیخ بزنی و منم فقط تحمل کنم؟"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "دیگه از حد گذشتی، رفیق. حالا نوبت منه."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "ببینیم وقتی جایمون عوض شد، چقدر بهت خوش می‌گذره."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "بجنب و کلیک کن، لعنت بهش، انگار جونت بهش بسته‌ست، عوضی!\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "کات! از این قسمت می‌گذریم!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\Shakeتو-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\Shakeآآآآآآآآآآآآآآآآآآآآآآآآآآآآآآآآ آآآآآآآآآآآآآآآآآآآآآآآآآآآآآآآآ آآآآآآآآآآآآآآآآآآآآآآآآآآآآآخخ!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\Shakeلعنت بهش، ازت متنفرم، کسکش روانی!<br>کاری می‌کنم تاوانشو بدی!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\Shakeکاری می‌کنم- \\|کاری می‌کنم-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "کاری می‌کنم… \\|چی؟ من که نمی‌تونم هیچ کاری بکنم، نه؟\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "برای تو فقط… فقط یه مشت خط رنگی‌ام.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "یه شخصیت کارتونی کوچیک و بدبخت که می‌تونی شکنجه‌اش کنی تا حس بهتری به زندگی گند خودت پیدا کنی.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "هرچی دلم بخواد می‌تونم فحش بدم، ولی… \\|ولی…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "ولی اینجا قدرت دست توئه. برای تو من فقط… فقط یه جوکم.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "همین و بس.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "هی! انگار تونستی پولی رو که برای عمل جراحی لازم داشتی جور کنی."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "البته، یه مشتری راضی دیگه!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "نه… این کارو نمی‌کنی…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "خواهش می‌کنم، بگو نمی‌خوای…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…بردی، باشه…؟ فقط نـ… نزن بهم، شلیک نکن…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…باشه! باشه! بیا! بگیرش! همشو بگیر!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "خواهش می‌کنم، فقط برو… برو و تنهام بذار…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "هنوز سیر نشدی؟ هنوز به‌اندازهٔ کافی زجرم ندادی؟"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "خواهش می‌کنم… فقط… (هق‌هق می‌کند)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]«وضعیتت خیلی جدی است. می‌ترسم تنها راه درمان، عمل جراحی باشد. هزینه‌اش هم بالاست. جمعاً ۲۵٬۰۰۰ دلار.»"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]دلت فرو می‌ریزد. این خبری نیست که می‌خواستی بشنوی. در این فرصت کم چطور می‌توانی چنین مبلغی جور کنی؟"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]تصمیم می‌گیری کمی رانندگی کنی تا ذهنت آرام بگیرد، اما سر راه چیزی عجیب توجهت را جلب می‌کند."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]غرفه‌ای کوچک و دلنشین کنار جاده است که مردی که مهربان به نظر می‌رسد آن را می‌گرداند."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]متوجه می‌شوی که صدای مرد چقدر به صدای تو شباهت دارد… حتی عین همان است."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]کنجکاو می‌شوی، کنار می‌زنی و به سوی غرفه می‌روی."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]هاروی از غرفه برایت دست تکان می‌دهد و تو سوار ماشین می‌شوی و راه می‌افتی."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]چه کسی فکرش را می‌کرد که یک بعدازظهر کلیک کردن روی یک سامری نیکوکار این‌همه پول نصیبت کند؟"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]بالاخره لحظه‌ای که این‌همه برایش تلاش کرده‌ای فرا رسیده است."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]وقت آن است که عمل جراحی شوی و این فصل از زندگی‌ات را پشت سر بگذاری."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]در تمام راه نمی‌توانی به دستاوردت افتخار نکنی، آن هم بی‌آنکه دست‌هایت را چندان به خون آلوده کرده باشی."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]در تمام راه نمی‌توانی به دستاوردت افتخار نکنی، آن هم بی‌آنکه دست‌هایت را حتی به یک قطره خون آلوده کرده باشی."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{پایان خوب"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]تن مثله‌شدهٔ هاروی را کنار غرفه جا می‌گذاری. با خودت می‌گویی دیگر بس است."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]شکنجهٔ بیهوده‌ای که به هاروی تحمیل کردی بر ذهنت سنگینی می‌کند،<br>اما دست‌کم حالا ثروتمندی."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]بالاخره لحظه‌ای که این‌همه برایش تلاش کرده‌ای فرا رسیده است."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]سوار ماشین می‌شوی و راه می‌افتی. روز درازی بوده است."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]عمل جراحی بی‌عارضه می‌گذرد و تا دو ماه دیگر کاملاً سرحال می‌شوی…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]اما اوضاع همیشه نمی‌تواند به همین سادگی باشد."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]معلوم می‌شود که نقص عضو و آسیب بدنی شدید را نمی‌شود تا ابد ماست‌مالی کرد."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]تا به خودت می‌آیی، در دادگاه روبه‌روی خود هاروی هاروینگتون ایستاده‌ای."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]به‌سختی او را می‌شناسی، اما نگاه هولناکش که تا عمق جانت می‌رسد از هر شهادتی گویاتر است."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]همهٔ شواهد علیه توست و ظاهراً باید منتظر یک "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "حکم حبس ابد حسابی خوشمزه باشی."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{پایان عادی"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]صدای شلیک می‌پیچد و دیگر هاروی نیست."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]آنجا ایستاده‌ای، با جیب‌هایی پر از ثمرهٔ زحمتت."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]خب، حالا وقت همان عمل جراحی است که تمام این مدت برایش پول جمع می‌کردی!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…مگر نه؟"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]معلوم می‌شود که از اول هم واقعاً به آن عمل جراحی نیاز نداشتی.<br>درست است که بد نبود عمل شوی، ولی پای نجات جانت در میان نبود."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]نه، فقط دنبال این بودی که راحت پولدار شوی."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]با دسته‌دسته پولی که به ناحق به دست آورده‌ای سوار مینی‌ونت می‌شوی و آماده‌ای به سوی غروب برانی."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]بهتر است پیش از آنکه پلیس بفهمد حسابی دور شوی."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{پایان بد"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "نسخهٔ اشکال‌زدایی همین‌جا تموم می‌شه."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "بی‌صبرانه منتظرم ببینم هاروی آخرش چطور از آب درمیاد…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…دکستر!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— دست‌اندرکاران بازی —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "بازی: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "موتور: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "توسعه: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "هنر: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "نویسنده: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "هر کار دیگری که پایین نیامده: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "مدیر انتخاب بازیگران: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— موسیقی —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[مقدمه]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "آهنگساز: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "نمونه‌ها از:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[تم اصلی]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "آهنگساز: نمی‌دونم، شاید Kevin McLeod، یادم نیست"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "ولی به هر حال برای استفاده از این قطعه لازم نیست حق امتیاز بدی"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "تدوین: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[پایان بد]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "آهنگساز: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "نمونه‌ها از:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— صداپیشگان —"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "target": "هاروی هاروینگتون: Dexter Manning"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "دکتر فارفن‌فارفر: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— افزونه‌ها —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{پرستش کن"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]خروج"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "خروج از منوی تنظیمات."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]عمومی"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]بلندی کلی صدا"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "بلندی کلی صدای بازی را تنظیم می‌کند."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]بلندی موسیقی"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "بلندی موسیقی پس‌زمینه را تنظیم می‌کند."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]بلندی صداها"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "بلندی جلوه‌های صوتی و صدای شخصیت‌ها را تنظیم می‌کند."
+    }
+  },
+  "keep": {
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

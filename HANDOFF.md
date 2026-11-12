@@ -678,17 +678,44 @@ settings, help, intro progression, and credits. Runtime receipt
 `dist/ar-author-probe-prefix/probe-result.json`, SHA-256
 `b038125719eb30c9c134160b8dc9a86131f4f96f2ba9d24985c0fe26f2a5ec27`.
 
-Persian (`fa`) has a complete working draft in `dist/fa-author-baseline.json`
-with 199 translations and 15 preserved strings, SHA-256
-`175b0a4811079a8ee9b2531c825f70b79773254a148dd5bf96f32e01916f292e`.
-The approved glossary layer SHA-256 is
+Persian (`fa`) passed editorial review, packaging, and runtime checks with
+201 translations and 13 preserved strings. The approved glossary layer SHA-256 is
 `d22805ba05edf076fcfff878107140bcf54886907308d4cb3cf295e171dd02aa`.
-All 103 used code points are covered by the pinned Noto Sans Arabic face.
-The 490-file draft passed the CrossOver probe for all 168 dialogue rows,
-nine settings strings, intro progression and scrolling credits. Runtime
-receipt `dist/fa-author-probe/probe-result.json`, SHA-256
+Independent reviewer `persian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1ce2a-ee7f-7623-a0f0-95ec98b2617d`) reviewed the
+[214-ID closure](review/fa-c01.json), [93-ID correction delta](review/fa-c02.json),
+and [14-ID final delta](review/fa-c03.json), which passed. Two nonlexical
+cries use Persian script with the source timing and grouping.
+
+Build `dist/fa-f407d001f870ba32`, pack SHA-256
+`158a60b0ed7b24775ae961a9624f8f0fc15bc9ae6a3ff0e2b4933ea22c0e5aee`.
+The verifier checked all 490 files and all 13 patched files match the
+CrossOver probe copy. The pinned Noto Sans Arabic face covers all 102 used
+code points and loaded in CrossOver. All 168 dialogue rows, nine shaking
+groups, and nine settings strings passed layout and direction checks.
+The intro advanced and credits scrolled. Runtime receipt
+`dist/probe.SU0XolvZ/probe-result.json`, SHA-256
 `32da81c763f97306dbba1f7156d0c64b10e81991519822763b095e77e783bbe7`.
+Run with `BLOODMONEY_PROBE_LOCALE=fa tests/run-crossOver-probe.command`.
+
+Hebrew (`he`) has a complete working draft in `dist/he-author-baseline.json`
+with 199 translations and 15 preserved strings, SHA-256
+`485b6e0f45b570ee866dcb5561cc680af9d41f89715ddd4040b930fd10a7fe7c`.
+The approved glossary layer SHA-256 is
+`f751578bf8e215b1066ebbf613b955b2a47252a0dea68aba825a9593d97ad390`.
+The pinned Noto Sans Hebrew face covers all 90 used code points. The
+490-file draft passed CrossOver layout and direction checks for 168
+dialogue rows and all nine settings strings. The intro advanced and
+credits scrolled. Runtime receipt `dist/he-author-probe/probe-result.json`,
+SHA-256 `8d9a74229564ee63a7d8bf3a051bf4b51fd2c15cc6fc5e9e284e9a8ed84db190`.
 Editorial review and checks of the reviewed pack are pending.
+
+Hindi (`hi`) has a 40-line special-scene draft in `dist/hi-special.txt`,
+SHA-256 `5011c4b0e9f9b1e7e4f739586acf121ca9d4347c6c5a134682552f1a2d56ab98`.
+The approved glossary layer SHA-256 is
+`9dbb024e088ef41c5af91648ccaef6060349e939fd1f47b0fcd9ab980a6650c0`.
+The draft covers the recurring lines, ending variants and credits cues,
+with matching engine controls. The ordinary corpus remains to be drafted.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
