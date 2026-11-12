@@ -2,7 +2,10 @@
 (() => {
     const fs = require("fs");
     const path = require("path");
-    const output = path.resolve(path.dirname(process.mainModule.filename), "..", "probe-result.json");
+    const www = path.dirname(process.mainModule.filename);
+    const output = path.resolve(www, "..", "probe-result.json");
+    const wrapModule = path.join(www, "cjk-lines.js");
+    const wrap = fs.existsSync(wrapModule) ? require(wrapModule).wrapCjkLine : null;
     const samples = {
         latin: "«AV» Příliš žluťoučký; İ ı Ş ğ. 25 000 $",
         greek: "«Άλφα» ΐ ΰ • 25 000 $",
@@ -20,6 +23,12 @@
         arabic: "اختبار: مرحبًا، 25 000 $ (ABC)",
         persian: "آزمایش: می‌روم، ۲۵٬۰۰۰ $ (ABC)",
         hebrew: "בדיקה: שָׁלוֹם, 25 000 $ (ABC)"
+    };
+    const wrapSamples = {
+        ja: ["JP", samples.japaneseWrap + "（Harvey 25 000）"],
+        ko: ["KR", "이 문장은 좁은 창에서 문장 부호와 숫자를 포함한 문장이 제대로 줄 바꿈되는지 확인하기 위한 시험입니다.（Harvey 25 000）"],
+        zh: ["SC", samples.chineseWrap + "（Harvey 25 000）"],
+        "zh-TW": ["TC", "這段文字沒有空格，專門用來檢查狹窄的對話框能否在正確的位置換行，並讓末尾的標點仍然清楚可見。（Harvey 25 000）"]
     };
     const result = { status: "started", engine: Utils.RPGMAKER_VERSION, nw: process.versions.nw };
     const draws = new WeakMap();
@@ -72,10 +81,33 @@
         const scroll = scene._scrollTextWindow;
         $gameSystem._messageWidth = 612;
         result.samples = {};
-        for (const [id, sample] of Object.entries(samples)) {
+        const fixtures = wrap ? Object.entries(wrapSamples) :
+            Object.entries(samples).map(([id, sample]) => [id, [null, sample]]);
+        for (const [id, [fontCode, sample]] of fixtures) {
+            if (fontCode) {
+                const face = new FontFace("ProbeCJK", "url(fonts/NotoSans" + fontCode + "-Regular.otf)");
+                await face.load();
+                document.fonts.add(face);
+                for (const window of [message, help, scroll]) {
+                    window.standardFontFace = () => face.family;
+                    window.resetFontSettings();
+                }
+            }
+            function prepared(window, padding = 0) {
+                if (!wrap) return sample;
+                const measure = text => Array.from(text).reduce((width, char) =>
+                    width + window.contents.measureTextWidth(char), 0);
+                const lines = wrap(sample, window.contentsWidth() - padding, measure);
+                if (lines.join("") !== sample) throw new Error("CJK wrap altered source graphemes");
+                return lines.join("\n");
+            }
             message.terminateMessage();
             $gameMessage.addText(sample);
             message.startMessage();
+            if (wrap) {
+                message._wordWrap = false;
+                message._textState.text = prepared(message, message.newLineX());
+            }
             for (let step = 0; message._textState; step++) {
                 if (step >= 2048) throw new Error("Dialogue stalled: " + id);
                 message.pause = false;
@@ -85,15 +117,25 @@
             }
             const dialogue = describe(message.contents, sample);
             draws.delete(help.contents);
-            help.setText(sample);
+            help.setText(prepared(help, help.textPadding()));
             const optionsHelp = describe(help.contents, sample);
             message.terminateMessage();
             $gameMessage.setScroll(2, false);
-            $gameMessage.add(sample);
+            $gameMessage.add(prepared(scroll, scroll.textPadding()));
             scroll.startMessage();
             const credits = describe(scroll.contents, sample);
             scroll.terminateMessage();
             if (!dialogue.chunks || !optionsHelp.chunks || !credits.chunks) throw new Error("Missing draw calls: " + id);
+            if (wrap) {
+                for (const surface of [dialogue, optionsHelp, credits]) {
+                    if (!surface.logicalOrder || surface.rightEdge > surface.bitmapWidth + 1) {
+                        throw new Error("CJK layout failed: " + id + " " + JSON.stringify(surface));
+                    }
+                }
+                for (const face of document.fonts) {
+                    if (face.family === "ProbeCJK") document.fonts.delete(face);
+                }
+            }
             result.samples[id] = { dialogue, optionsHelp, credits };
         }
         message.pause = false;

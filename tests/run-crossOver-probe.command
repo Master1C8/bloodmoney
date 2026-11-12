@@ -4,18 +4,21 @@ cd -- "$(dirname -- "$0")/.."
 archive="${BLOODMONEY_ARCHIVE:-$HOME/Downloads/BLOODMONEY (1).zip}"
 locale="${BLOODMONEY_PROBE_LOCALE:-ru}"
 game=$(python3 localize.py verify --archive "$archive" --locale "$locale")
-case "${BLOODMONEY_PROBE_MODE:-localization}" in
+mode="${BLOODMONEY_PROBE_MODE:-localization}"
+case "$mode" in
     localization) script=tests/runtime-probe.js ;;
-    renderer) script=tests/script-renderer-probe.js ;;
+    renderer|renderer-cjk) script=tests/script-renderer-probe.js ;;
     *) printf 'Unknown probe mode\n' >&2; exit 2 ;;
 esac
 probe=$(mktemp -d "$PWD/dist/probe.XXXXXXXX")
-python3 - "$game" "$probe" "$script" "locales/$locale.json" <<'PY'
+python3 - "$game" "$probe" "$script" "locales/$locale.json" "$mode" <<'PY'
 from pathlib import Path
+import hashlib
+import json
 import shutil
 import sys
 
-source, probe, script, pack = map(Path, sys.argv[1:])
+source, probe, script, pack = map(Path, sys.argv[1:5])
 for entry in source.iterdir():
     if entry.name.startswith(".") or entry.suffix in (".log", ".dxvk-cache"):
         continue
@@ -31,6 +34,15 @@ if page.count("</body>") != 1:
 index.write_text(page.replace("</body>", '<script src="runtime-probe.js"></script></body>'))
 shutil.copy2(script, probe / "www/runtime-probe.js")
 shutil.copy2(pack, probe / "www/probe-pack.json")
+if sys.argv[5] == "renderer-cjk":
+    manifest = json.loads(Path("renderers/cjk-fonts.json").read_bytes())
+    for record in (*manifest["fonts"].values(), manifest["license"]):
+        asset = Path(manifest["directory"]) / record["file"]
+        payload = asset.read_bytes()
+        if hashlib.sha256(payload).hexdigest() != record["sha256"]:
+            raise ValueError(f"Unexpected CJK font input: {asset}")
+        (probe / "www/fonts" / asset.name).write_bytes(payload)
+    shutil.copy2("renderers/cjk-lines.js", probe / "www/cjk-lines.js")
 PY
 printf 'Probe working folder: %s\n' "$probe"
 windows_game="Z:${probe//\//\\}"
@@ -41,7 +53,7 @@ export CX_GRAPHICS_BACKEND=dxvk
     --cx-app "$windows_game\\BLOODMONEY!.exe" \
     --user-data-dir="$windows_game\\.nw-profile" \
     --disable-direct-composition --use-angle=d3d11 --in-process-gpu \
-    --enable-logging=stderr >"$probe/wine.log" 2>&1
+    --enable-logging=stderr --log-level=1 >"$probe/wine.log" 2>&1
 python3 - "$probe/probe-result.json" <<'PY'
 import json
 import sys

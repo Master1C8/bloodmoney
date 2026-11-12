@@ -119,8 +119,23 @@ player build byte for byte. Runtime receipt `dist/probe.ULQikw4q/probe-result.js
 `BLOODMONEY_PROBE_LOCALE=es tests/run-crossOver-probe.command`.
 
 The locale picker is `Launch BLOODMONEY Localized.command`. The Russian
-shortcut uses the same launcher and selects `ru` directly. The next locale
-is Spanish for Latin America (`es-419`) with its own glossary and review.
+shortcut uses the same launcher and selects `ru` directly.
+
+Latin American Spanish (`es-419`) passed its own editorial, build and runtime
+checks. It accounts for all 214 inventory IDs with 197 translations and 17
+preserved strings. Its approved glossary layer SHA-256 is
+`8cb228a5eb04b1973278981258c3ddeca3dd7bdf7abc37187a0f96761580e198`.
+Independent reviewer `latam_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd27-1e11-7df1-8035-d46eb5fdb8b5`) reviewed the
+[161-ID closure](review/es-419-c01.json), [22-ID correction delta](review/es-419-c02.json)
+and [three-ID final delta](review/es-419-c03.json), which passed.
+
+Build `dist/es-419-f7122717b1d8e573`, pack SHA-256 `7cfff8c0978557b480c84abb072cc894c8229e491a7b2201fb5afb6576242065`.
+The archive verifier checked all 485 files. CrossOver drew 168 dialogue rows
+without overflow or extra pages and verified introductory progression, settings,
+and scrolling credits. The eight localized files match the player build. Runtime
+receipt `dist/probe.X07mm6MH/probe-result.json`, SHA-256 `c2e23804530d9127698def595bff05472fe8cb2ac90a5559b8882e372d0de71e`.
+The next text locale is Brazilian Portuguese (`pt-BR`).
 
 The initial script probe ran the actual RPG Maker MV 1.6.1 message, options help
 and scroll windows under NW.js 0.100.0 in CrossOver at 1280 × 720. Its source
@@ -144,3 +159,19 @@ The narrow-window receipt is `dist/probe.lvcjT1Yc/probe-result.json`, SHA-256
 `9b06f4ee22164a256ad457e20f0c8bd928d6afb39cd3bcf740aaf8078287b2ad`.
 Its exact probe source SHA-256 is
 `2ffb32d7ce1f3d9ab9749cc5b85adf35ef3250e3a6ab04844c4785f8ddd250fd`.
+
+A CJK prelayout candidate now passes synthetic tests for `ja`, `ko`, `zh`,
+and `zh-TW` in the actual dialogue, options help, and credit windows. The probe
+uses each locale's pinned regional [Noto Sans CJK face](renderers/cjk-fonts.json)
+and the [line-break helper](renderers/cjk-lines.js). Long samples fit the
+576 px dialogue width in multiple lines while retaining punctuation, embedded
+Latin names, nonbreaking numbers, and character order.
+
+Run `BLOODMONEY_PROBE_MODE=renderer-cjk tests/run-crossOver-probe.command`
+with the pinned fonts and OFL license staged in the directory specified by
+`renderers/cjk-fonts.json`. The runner verifies every input SHA-256. Receipt
+`dist/probe.XWPw5y6J/probe-result.json`, SHA-256 `a960c4b55bfff53e29e1919535d65de62d3cb74255d13f81b869408e2f42e1d1`.
+Probe SHA-256 `933440e26475ef8a2025d51fd8b93ef149f150664918774d489e2f447ef1ede1`.
+Wrapper SHA-256 `24392c93b984f2eef6bb94e39bb158e626611801ff985eb77497ff45fb5adb8c`.
+The fixture covers plain-text layout. Shipping integration still needs to
+handle engine control sequences, font-size changes, and all real corpus rows.

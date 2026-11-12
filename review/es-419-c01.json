@@ -1,0 +1,817 @@
+{
+  "schema": 1,
+  "locale": "es-419",
+  "baselineLocale": "es",
+  "baselinePackSha256": "faac33918a7e2d258f283152c4e480dd3ef6f85cde30ce3215342dfe7bb320ef",
+  "reviewedPackSha256": "fe2b198699cd6edd800edece8b91006c08812e1e5dc59dfdf0744e165a4189f6",
+  "inventorySha256": "1dc6ef6fcf84ae36711c2b1dcc8ecb8eb346e7c795ab1b9055daa4b0a0ace4bd",
+  "specialCasesSha256": "bd0c541acb65c89e5f6565b03c2beef4b59f26c0c7c92e6e09869725cf1910c2",
+  "glossaryLayerSha256": "8cb228a5eb04b1973278981258c3ddeca3dd7bdf7abc37187a0f96761580e198",
+  "authorReviewed": {
+    "translated": 197,
+    "preserved": 17
+  },
+  "changed": [
+    {
+      "id": "Map001/1/1/12",
+      "before": "Un consejillo antes de empezar: siempre digo que los clics son como pequeños hechizos. Cuanto más creas en ellos, más harán por ti.\\|",
+      "after": "Un consejito antes de empezar: siempre digo que los clics son como pequeños hechizos. Cuanto más creas en ellos, más harán por ti.\\|"
+    },
+    {
+      "id": "Map001/1/3/4",
+      "before": "¡Venga, tú puedes!\\|",
+      "after": "¡Vamos, tú puedes!\\|"
+    },
+    {
+      "id": "Map001/1/3/42",
+      "before": "Cuando se ilumine en amarillo, es que hay algo nuevo y chulo que comprar. ¡Échale un vistazo, anda!",
+      "after": "Cuando se ilumine de amarillo, es que hay un artículo nuevo e interesante para comprar. ¡Ve a verlo!"
+    },
+    {
+      "id": "Map001/1/4/7",
+      "before": "¡Ja, ja! ¡Para! Nah, es broma, ¡sigue!\\|",
+      "after": "¡Ja, ja! ¡Para! No, es broma. ¡Sigue!\\|"
+    },
+    {
+      "id": "Map001/1/4/19",
+      "before": "¡Vaya, le estás cogiendo el tranquillo!\\|",
+      "after": "¡Vaya, ya le estás agarrando la onda!\\|"
+    },
+    {
+      "id": "Map001/1/5/6",
+      "before": "¡Anda! Tienes… ¡una aguja! Je, je. A ver… A ver qué tal va esto.\\|",
+      "after": "¡Ah, mira! Tienes… ¡una aguja! Je, je. A ver… A ver qué tal sale esto.\\|"
+    },
+    {
+      "id": "Map001/1/5/20",
+      "before": "¡Ay! ¡Vale, vale! Esto ya no son precisamente cosquillas, ¡pero tú sigues a tope!\\|",
+      "after": "¡Ay! ¡Bueno, bueno! Ya no son precisamente cosquillas, ¡pero tú sigues con todo!\\|"
+    },
+    {
+      "id": "Map001/1/5/81",
+      "before": "¡Ay! Esto ya no tiene mucha gracia. Pero oye, ya llevas más de mil pavos, ¡eso sí que es para sacar pecho!\\|",
+      "after": "¡Ay! Esto ya no es tan divertido. Pero mira, ya llevas más de mil dólares. ¡De eso sí puedes sentir orgullo!\\|"
+    },
+    {
+      "id": "Map001/1/6/6",
+      "before": "Eso es… ¡Ah! ¿Has comprado un martillo? ¿Q-qué vas a hacer con eso?\\|",
+      "after": "Eso es… ¡Ah! ¿Compraste un martillo? ¿Q-qué vas a hacer con eso?\\|"
+    },
+    {
+      "id": "Map001/1/6/13",
+      "before": "Oye, sé que nos hemos divertido con la aguja, pero no nos pasemos, ¿vale?\\|",
+      "after": "Oye, sé que nos divertimos con la aguja, pero no exageremos, ¿sí?\\|"
+    },
+    {
+      "id": "Map001/1/6/18",
+      "before": "En serio, no querrás… Vamos, que no lo harías, ¿verdad?\\|",
+      "after": "No querrás hacerlo de verdad… Digo, no lo harías, ¿cierto?\\|"
+    },
+    {
+      "id": "Map001/1/8/10",
+      "before": "¡Ghh! ¡Dios! Eso… ¡Eso no es lo que quería decir!\\|",
+      "after": "¡Ghh! ¡Dios! Eso… ¡Eso no era lo que quería decir!\\|"
+    },
+    {
+      "id": "Map001/1/8/55",
+      "before": "¡Ah! ¡Ya basta! Me estás asustando, ¿vale?\\|",
+      "after": "¡Ah, basta! Me estás asustando, ¿sí?\\|"
+    },
+    {
+      "id": "Map001/1/8/87",
+      "before": "Cada golpe… ¡Noto cada golpe de verdad! ¿Qué me está pasando?\\|",
+      "after": "Cada golpe… ¡Cada golpe se siente tan real! ¿Qué me está pasando?\\|"
+    },
+    {
+      "id": "Map001/1/8/103",
+      "before": "¡DIOS! ¿Podemos… podemos volver a la pluma, por favor? ¡Me vale hasta la aguja!\\|",
+      "after": "¡DIOS! ¿Podemos… podemos volver a la pluma, por favor? ¡Hasta la aguja me sirve!\\|"
+    },
+    {
+      "id": "Map001/1/8/151",
+      "before": "Te… ¡Te puedo dar un extra! Sí, ¡si dejas de pegarme, te doblo el dinero!\\|",
+      "after": "Te… ¡Te puedo dar un bono! Sí, ¡si dejas de golpearme, te duplico el dinero!\\|"
+    },
+    {
+      "id": "Map001/1/8/167",
+      "before": "¡AH! ¿N-no? ¿No quieres? ¿Solo quieres seguir pegándome?\\|",
+      "after": "¡AH! ¿N-no? ¿No quieres? ¿Solo quieres seguir golpeándome?\\|"
+    },
+    {
+      "id": "Map001/1/11/43",
+      "before": "Tú… ¡¿PERO QUÉ COÑO?! ¡Mi ojo! ¡¡DIOS, MI OJO!!\\|",
+      "after": "Tú… ¡¿PERO QUÉ DEMONIOS?! ¡Mi ojo! ¡¡DIOS, MI OJO!!\\|"
+    },
+    {
+      "id": "Map001/1/11/47",
+      "before": "¡Eres un monstruo! ¡¿Qué coño te pasa?!\\|",
+      "after": "¡Eres un monstruo! ¡¿Qué diablos te pasa?!\\|"
+    },
+    {
+      "id": "Map001/1/11/65",
+      "before": "¿Cómo has podido? ¿Cómo puedes ser tan cruel? Me… ¡Me has desfigurado!\\|",
+      "after": "¿Cómo pudiste? ¿Cómo puedes ser tan cruel? Me… ¡Me desfiguraste!\\|"
+    },
+    {
+      "id": "Map001/1/11/113",
+      "before": "O-oye, esto ya no son unos clics inofensivos. ¡Me estás haciendo daño de verdad!\\|",
+      "after": "O-oye, esto ya no son clics inofensivos. ¡De verdad me estás lastimando!\\|"
+    },
+    {
+      "id": "Map001/1/11/129",
+      "before": "Joder, ¡¿crees que soy un juguete para que te diviertas?!\\|",
+      "after": "Maldición, ¡¿crees que soy un juguete para que te diviertas?!\\|"
+    },
+    {
+      "id": "Map001/1/11/161",
+      "before": "(gimotea) Por favor, ¡para ya! ¡Me estás haciendo muchísimo daño!\\|",
+      "after": "(gimotea) Por favor, ¡ya basta! ¡Me estás causando muchísimo dolor!\\|"
+    },
+    {
+      "id": "Map001/1/11/177",
+      "before": "Te… ¡Te puedo dar un extra! Sí, ¡si paras ahora, te doblo el dinero!\\|",
+      "after": "Te… ¡Te puedo dar un bono! Sí, ¡si paras ahora, te duplico el dinero!\\|"
+    },
+    {
+      "id": "Map001/1/11/209",
+      "before": "Oye, ya… ya casi hemos acabado, ¿no? Solo necesitabas 25 000 dólares, ¿verdad?\\|",
+      "after": "Oye, ya… ya casi termina, ¿no? Solo necesitabas 25 000 dólares, ¿verdad?\\|"
+    },
+    {
+      "id": "Map001/1/12/7",
+      "before": "¿Una… cerilla? ¿Qué, vas a prenderme fuego? ¡Se acabó, ya he tenido suficiente!\\|",
+      "after": "¿Un… fósforo? ¿Qué, vas a prenderme fuego? ¡Se acabó, ya tuve suficiente!\\|"
+    },
+    {
+      "id": "Map001/1/12/14",
+      "before": "Mira, perdona si me he puesto un poco… dramático, pero hasta aquí hemos llegado. ¡Se acabó!\\|",
+      "after": "Mira, perdón si me puse un poco… dramático, pero hasta aquí llegamos. ¡Se acabó!\\|"
+    },
+    {
+      "id": "Map001/1/12/21",
+      "before": "Has ganado, ¿vale? Nadie hace clic como tú. Ahora, por favor, te lo suplico…\\|",
+      "after": "Ganaste, ¿sí? Nadie hace clic como tú. Ahora, por favor, te lo suplico…\\|"
+    },
+    {
+      "id": "Map001/1/12/25",
+      "before": "¡Para antes de que esto se ponga feo de verdad!\\|",
+      "after": "¡Detente antes de que esto se ponga realmente feo!\\|"
+    },
+    {
+      "id": "Map001/1/14/30",
+      "before": "¡¿Qué has hecho?! ¡Dios, cómo quema! ¡Me arde la ropa!\\|",
+      "after": "¡¿Qué hiciste?! ¡Dios, cómo quema! ¡La ropa se me está incendiando!\\|"
+    },
+    {
+      "id": "Map001/1/14/38",
+      "before": "¡¿Por qué?! ¡¿Qué te he hecho yo?!\\|",
+      "after": "¡¿Por qué?! ¡¿Qué te hice yo?!\\|"
+    },
+    {
+      "id": "Map001/1/14/86",
+      "before": "Te… ¡Te puedo dar un extra! Sí, ¡si paras ahora, te doblo el dinero!\\|",
+      "after": "Te… ¡Te puedo dar un bono! Sí, ¡si paras ahora, te duplico el dinero!\\|"
+    },
+    {
+      "id": "Map001/1/14/90",
+      "before": "¡Es más, te doy todo el dinero del puesto! ¡Apiádate de mí!\\|",
+      "after": "¡Es más, te doy todo el dinero del puesto! ¡Ten piedad!\\|"
+    },
+    {
+      "id": "Map001/1/14/122",
+      "before": "¡Por favor, para, tengo mujer! ¡Un hijo! ¡Me necesitan!\\|",
+      "after": "¡Por favor, para! ¡Tengo esposa! ¡Un hijo! ¡Me necesitan!\\|"
+    },
+    {
+      "id": "Map001/1/14/138",
+      "before": "¿Por qué no paras? ¡Para, por lo que más quieras!\\|",
+      "after": "¿Por qué no paras? ¡Detente, por lo más sagrado!\\|"
+    },
+    {
+      "id": "Map001/1/14/154",
+      "before": "¡Lo siento, ¿vale?! ¡Haya hecho lo que haya hecho, lo siento!\\|",
+      "after": "¡Lo siento, ¿sí?! ¡Haya hecho lo que haya hecho, lo siento!\\|"
+    },
+    {
+      "id": "Map001/1/14/203",
+      "before": "Oye, ya… ya casi hemos acabado, ¿no? Solo necesitabas 25 000 dólares, ¿verdad?\\|",
+      "after": "Oye, ya… ya casi termina, ¿no? Solo necesitabas 25 000 dólares, ¿verdad?\\|"
+    },
+    {
+      "id": "Map001/1/15/7",
+      "before": "¿Un cuchillo? ¡Joder! ¡Vas a matarme por esto, ¿verdad?!\\|",
+      "after": "¿Un cuchillo? ¡Maldición! ¡Vas a matarme por esto, ¿verdad?!\\|"
+    },
+    {
+      "id": "Map001/1/17/19",
+      "before": "\\ShakeA-\\.\\. Ah… \\|¡JODER! \\|¡Maldita bestia sádica!\\|",
+      "after": "\\ShakeA-\\.\\. Ah… \\|¡MIERDA! \\|¡Maldita bestia sádica!\\|"
+    },
+    {
+      "id": "Map001/1/17/26",
+      "before": "…Muy bien. ¡Haz conmigo lo que te dé la puta gana! ¡Ya me da igual!\\|",
+      "after": "…Está bien. ¡Haz conmigo lo que se te dé la puta gana! ¡Ya me da igual!\\|"
+    },
+    {
+      "id": "Map001/1/17/74",
+      "before": "\\ShakeMátame de una vez… No puedo… No lo aguanto más…\\|",
+      "after": "\\ShakeMátame de una vez… No puedo… Ya no lo soporto…\\|"
+    },
+    {
+      "id": "Map001/1/17/105",
+      "before": "\\Shake¡Joder…! ¡Que te jodan…! (solloza)\\|",
+      "after": "\\Shake¡Mierda…! ¡Vete a la mierda…! (solloza)\\|"
+    },
+    {
+      "id": "Map001/1/17/142",
+      "before": "Me está bien empleado por intentar hacer el bien. Vaya benefactor: mi propio negocio me está haciendo pedazos.\\|",
+      "after": "Esto me pasa por intentar hacer el bien. Vaya benefactor: mi propio negocio me está haciendo pedazos.\\|"
+    },
+    {
+      "id": "Map001/1/17/146",
+      "before": "Al final va a ser verdad que ninguna buena acción queda sin castigo.\\|",
+      "after": "Parece que sí es cierto que ninguna buena acción queda sin castigo.\\|"
+    },
+    {
+      "id": "Map001/1/17/162",
+      "before": "Pero te voy a decir una cosa, pedazo de mierda con la mente retorcida.\\|",
+      "after": "Pero te voy a decir algo, pedazo de mierda con la mente retorcida.\\|"
+    },
+    {
+      "id": "Map001/1/17/178",
+      "before": "Nunca has estado ahorrando para esa «operación» tuya. Estabas ahorrando para un billete al infierno.\\|",
+      "after": "Nunca estuviste ahorrando para esa «operación» tuya. Estabas ahorrando para un boleto al infierno.\\|"
+    },
+    {
+      "id": "Map001/1/17/194",
+      "before": "¿Ahora te sientes bien con quien eres? ¿Te calienta este dinero manchado de sangre ese corazón negro y frío que tienes?\\|",
+      "after": "¿Ahora te sientes bien con quien eres? ¿Este dinero manchado de sangre le da calor a ese corazón frío y negro que tienes?\\|"
+    },
+    {
+      "id": "Map001/1/17/210",
+      "before": "Mira en qué te has convertido. En un monstruo. ¿Y para qué?",
+      "after": "Mira en lo que te convertiste. En un monstruo. ¿Y para qué?"
+    },
+    {
+      "id": "Map001/1/17/274",
+      "before": "Apuesto a que te daría demasiado miedo hacerlo de verdad, ¿no? ¿A alguien que sí se pudiera defender?\\|",
+      "after": "Apuesto a que te daría demasiado miedo hacerlo de verdad, ¿no? ¿Hacérselo a alguien que sí pudiera defenderse?\\|"
+    },
+    {
+      "id": "Map001/1/17/290",
+      "before": "¿No tienes huevos para salir ahí fuera y torturar a alguien de verdad?",
+      "after": "¿Te faltan huevos para salir y torturar a alguien de verdad?"
+    },
+    {
+      "id": "Map001/1/17/306",
+      "before": "Je, je, je… Sí, ya me lo imaginaba.\\|",
+      "after": "Je, je, je… Sí, eso pensé.\\|"
+    },
+    {
+      "id": "Map001/1/17/310",
+      "before": "Porque sabes que lo pagarías caro si te encontraras cara a cara con lo que sea que tuvo a bien dejarte existir en este mundo.\\|",
+      "after": "Porque sabes que lo pagarías caro si te encontraras cara a cara con lo que sea que te permitió existir en este mundo.\\|"
+    },
+    {
+      "id": "Map001/1/17/326",
+      "before": "Seguro que estás de maravilla en esa silla tuya, haciendo clic con el ratoncito…\\|",
+      "after": "Seguro que estás muy a gusto en esa silla tuya, haciendo clic con el mouse…\\|"
+    },
+    {
+      "id": "Map001/1/17/330",
+      "before": "Sabes de sobra que no vas a pagar por nada de lo que me estás haciendo.\\|",
+      "after": "Sabes muy bien que no vas a sufrir ninguna consecuencia por lo que me estás haciendo.\\|"
+    },
+    {
+      "id": "Map001/1/17/381",
+      "before": "¿De verdad crees que tienes el control? ¿Crees que puedes seguir pinchándome y hurgándome y que me voy a aguantar?",
+      "after": "¿De verdad crees que tienes el control? ¿Crees que puedes seguir pinchándome y hurgándome y que lo voy a soportar?"
+    },
+    {
+      "id": "Map001/1/17/385",
+      "before": "Te has pasado de la raya, oye. Ahora me toca a mí.",
+      "after": "Te pasaste de la raya, ¿sabes? Ahora me toca a mí."
+    },
+    {
+      "id": "Map001/1/17/389",
+      "before": "A ver qué te parece ahora que se han cambiado las tornas.",
+      "after": "A ver qué tanto te gusta cuando se invierten los papeles."
+    },
+    {
+      "id": "Map001/1/17/393",
+      "before": "Haz clic como si te fuera la puta vida en ello, gilipollas.\\|",
+      "after": "Haz clic como si tu puta vida dependiera de eso, basura.\\|"
+    },
+    {
+      "id": "Map001/1/18/91",
+      "before": "\\Shake¡TE ODIO, JODER! ¡ESTÁS FATAL DE LA PUTA CABEZA!<br>¡TE VOY A HACER PAGAR POR ESTO!\\|",
+      "after": "\\Shake¡TE ODIO, MIERDA! ¡TIENES LA PUTA MENTE ENFERMA!<br>¡TE VOY A HACER PAGAR POR ESTO!\\|"
+    },
+    {
+      "id": "Map001/4/1/17",
+      "before": "¡Eh! Parece que ya has conseguido el dinero que necesitabas para la operación.",
+      "after": "¡Oye! Parece que ya conseguiste el dinero que necesitabas para la operación."
+    },
+    {
+      "id": "Map001/6/3/9",
+      "before": "…Has ganado, ¿vale…? Solo… Solo no me dispares…",
+      "after": "…Ganaste, ¿sí…? Solo… Solo no me dispares…"
+    },
+    {
+      "id": "Map001/6/3/26",
+      "before": "…¡Vale! ¡VALE! ¡Toma! ¡LLÉVATELO! ¡LLÉVATELO TODO!",
+      "after": "…¡Está bien! ¡ESTÁ BIEN! ¡Toma! ¡LLÉVATELO! ¡LLÉVATELO TODO!"
+    },
+    {
+      "id": "Map001/6/3/58",
+      "before": "¿No has tenido bastante? ¿No me has hecho pasar ya por suficiente?",
+      "after": "¿Todavía no es suficiente? ¿No me has hecho sufrir bastante?"
+    },
+    {
+      "id": "Map002/1/1/9",
+      "before": "<br>\\c[1]«Su estado es bastante grave. Me temo que solo se puede tratar con una operación. Y va a salir cara. 25 000 dólares en total».",
+      "after": "<br>\\c[1]«Su estado es bastante grave. Me temo que la única forma de tratarlo es con una operación. Y va a salir cara. 25 000 dólares en total»."
+    },
+    {
+      "id": "Map002/1/1/12",
+      "before": "<br>\\c[1]Se te cae el alma a los pies. Esto no es lo que querías oír. ¿Cómo vas a conseguir tanto dinero en tan poco tiempo?",
+      "after": "<br>\\c[1]Se te hunde el corazón. Esto no es lo que querías escuchar. ¿Cómo vas a conseguir tanto dinero en tan poco tiempo?"
+    },
+    {
+      "id": "Map002/1/1/18",
+      "before": "<br>\\c[1]Para despejarte, decides salir a dar una vuelta en coche, pero por el camino algo raro te llama la atención.",
+      "after": "<br>\\c[1]Para despejarte, sales a dar una vuelta en auto, pero algo extraño te llama la atención en el camino."
+    },
+    {
+      "id": "Map002/1/1/27",
+      "before": "<br>\\c[1]Te puede la curiosidad. Paras en el arcén y te acercas al puesto.",
+      "after": "<br>\\c[1]Te gana la curiosidad. Te orillas y te acercas al puesto."
+    },
+    {
+      "id": "Map003/1/1/3",
+      "before": "<br>\\c[1]Harvey se despide con la mano desde el puesto mientras te subes al coche y te vas.",
+      "after": "<br>\\c[1]Harvey se despide con la mano desde el puesto mientras subes al auto y te alejas."
+    },
+    {
+      "id": "Map003/1/1/7",
+      "before": "<br>\\c[1]Ya está. Este es el momento que llevas tanto tiempo persiguiendo.",
+      "after": "<br>\\c[1]Ya está. Este es el momento por el que te has esforzado todo este tiempo."
+    },
+    {
+      "id": "Map004/1/1/11",
+      "before": "<br>\\c[1]Ya está. Este es el momento que llevas tanto tiempo persiguiendo.",
+      "after": "<br>\\c[1]Ya está. Este es el momento por el que te has esforzado todo este tiempo."
+    },
+    {
+      "id": "Map004/1/1/13",
+      "before": "<br>\\c[1]Te subes al coche y te vas. Ha sido un día largo.",
+      "after": "<br>\\c[1]Subes al auto y te alejas. Ha sido un día largo."
+    },
+    {
+      "id": "Map004/1/1/15",
+      "before": "<br>\\c[1]La operación transcurre sin complicaciones y en apenas un par de meses volverás a estar en plena forma…",
+      "after": "<br>\\c[1]La operación transcurre sin complicaciones y en apenas un par de meses recuperarás tu condición física por completo…"
+    },
+    {
+      "id": "Map004/1/1/37",
+      "before": "<br>\\c[1]Resulta que las mutilaciones y las lesiones graves no son algo que puedas esconder bajo la alfombra para siempre.",
+      "after": "<br>\\c[1]Resulta que no puedes ocultar para siempre las mutilaciones y las lesiones graves como si no hubiera pasado nada."
+    },
+    {
+      "id": "Map004/1/1/39",
+      "before": "<br>\\c[1]Antes de que te des cuenta, estás en un tribunal, cara a cara con el mismísimo Harvey Harvington.",
+      "after": "<br>\\c[1]Antes de darte cuenta, ya estás en una sala del tribunal, frente al mismísimo Harvey Harvington."
+    },
+    {
+      "id": "Map005/1/1/20",
+      "before": "<br>\\c[1]No. Lo que de verdad te atraía era la idea de hacerte con una fortuna fácil.",
+      "after": "<br>\\c[1]No. Lo único que te atraía era la posibilidad de hacerte de una fortuna sin esfuerzo."
+    },
+    {
+      "id": "Map005/1/1/22",
+      "before": "<br>\\c[1]Te subes a tu monovolumen con los fajos de dinero mal ganado. Te dispones a alejarte hacia la puesta de sol.",
+      "after": "<br>\\c[1]Subes a tu miniván con los fajos de dinero mal ganado. Te preparas para alejarte rumbo a la puesta de sol."
+    },
+    {
+      "id": "Map005/1/1/24",
+      "before": "<br>\\c[1]Mejor largarse antes de que se entere la poli.",
+      "after": "<br>\\c[1]Mejor vete lejos antes de que la policía se dé cuenta."
+    },
+    {
+      "id": "Map006/1/1/20",
+      "before": "DIRECCIÓN DE REPARTO: JCGonzo",
+      "after": "DIRECCIÓN DE CASTING: JCGonzo"
+    },
+    {
+      "id": "Map006/1/1/26",
+      "before": "Muestras de:",
+      "after": "Samples de:"
+    },
+    {
+      "id": "Map006/1/1/33",
+      "before": "pero, total, es una pista que se puede usar sin pagar regalías",
+      "after": "pero, al fin y al cabo, es una pista libre de regalías"
+    },
+    {
+      "id": "Map006/1/1/38",
+      "before": "Muestras de:",
+      "after": "Samples de:"
+    },
+    {
+      "id": "options/exit/HelpDesc",
+      "before": "Cierra el menú de ajustes.",
+      "after": "Cierra el menú de configuración."
+    },
+    {
+      "id": "options/bgmVolume/Name",
+      "before": "\\i[80]Volumen de la música",
+      "after": "\\i[80]Volumen de música"
+    },
+    {
+      "id": "options/seVolume/Name",
+      "before": "\\i[80]Volumen del sonido",
+      "after": "\\i[80]Volumen de sonido"
+    }
+  ],
+  "components": {
+    "context": [
+      "Map001/1/1/8",
+      "Map001/1/1/12",
+      "Map001/1/1/19",
+      "Map001/1/3/4",
+      "Map001/1/3/12",
+      "Map001/1/3/38",
+      "Map001/1/3/42",
+      "Map001/1/4/7",
+      "Map001/1/4/19",
+      "Map001/1/4/31",
+      "Map001/1/5/6",
+      "Map001/1/5/20",
+      "Map001/1/5/35",
+      "Map001/1/5/65",
+      "Map001/1/5/81",
+      "Map001/1/5/96",
+      "Map001/1/6/6",
+      "Map001/1/6/13",
+      "Map001/1/6/18",
+      "Map001/1/8/10",
+      "Map001/1/8/17",
+      "Map001/1/8/39",
+      "Map001/1/8/55",
+      "Map001/1/8/71",
+      "Map001/1/8/87",
+      "Map001/1/8/103",
+      "Map001/1/8/119",
+      "Map001/1/8/135",
+      "Map001/1/8/151",
+      "Map001/1/8/167",
+      "Map001/1/8/182",
+      "Map001/1/11/34",
+      "Map001/1/11/43",
+      "Map001/1/11/47",
+      "Map001/1/11/65",
+      "Map001/1/11/81",
+      "Map001/1/11/97",
+      "Map001/1/11/113",
+      "Map001/1/11/129",
+      "Map001/1/11/145",
+      "Map001/1/11/161",
+      "Map001/1/11/177",
+      "Map001/1/11/193",
+      "Map001/1/11/209",
+      "Map001/1/12/7",
+      "Map001/1/12/14",
+      "Map001/1/12/21",
+      "Map001/1/12/25",
+      "Map001/1/14/30",
+      "Map001/1/14/34",
+      "Map001/1/14/38",
+      "Map001/1/14/54",
+      "Map001/1/14/70",
+      "Map001/1/14/86",
+      "Map001/1/14/90",
+      "Map001/1/14/106",
+      "Map001/1/14/122",
+      "Map001/1/14/138",
+      "Map001/1/14/154",
+      "Map001/1/14/170",
+      "Map001/1/14/187",
+      "Map001/1/14/203",
+      "Map001/1/15/7",
+      "Map001/1/15/14",
+      "Map001/1/17/19",
+      "Map001/1/17/26",
+      "Map001/1/17/43",
+      "Map001/1/17/58",
+      "Map001/1/17/74",
+      "Map001/1/17/89",
+      "Map001/1/17/105",
+      "Map001/1/17/121",
+      "Map001/1/17/137",
+      "Map001/1/17/142",
+      "Map001/1/17/146",
+      "Map001/1/17/162",
+      "Map001/1/17/178",
+      "Map001/1/17/194",
+      "Map001/1/17/210",
+      "Map001/1/17/226",
+      "Map001/1/17/258",
+      "Map001/1/17/274",
+      "Map001/1/17/290",
+      "Map001/1/17/306",
+      "Map001/1/17/310",
+      "Map001/1/17/326",
+      "Map001/1/17/330",
+      "Map001/1/17/345",
+      "Map001/1/17/376",
+      "Map001/1/17/381",
+      "Map001/1/17/385",
+      "Map001/1/17/389",
+      "Map001/1/17/393",
+      "Map001/1/18/86",
+      "Map001/1/18/91",
+      "Map001/1/18/95",
+      "Map001/4/1/17",
+      "Map001/4/1/21",
+      "Map001/6/3/9",
+      "Map001/6/3/26",
+      "Map001/6/3/43",
+      "Map001/6/3/58",
+      "Map001/6/3/62",
+      "Map002/1/1/9",
+      "Map002/1/1/12",
+      "Map002/1/1/18",
+      "Map002/1/1/20",
+      "Map002/1/1/23",
+      "Map002/1/1/27",
+      "Map003/1/1/3",
+      "Map003/1/1/5",
+      "Map003/1/1/7",
+      "Map003/1/1/9",
+      "Map004/1/1/9",
+      "Map004/1/1/11",
+      "Map004/1/1/13",
+      "Map004/1/1/15",
+      "Map004/1/1/20",
+      "Map004/1/1/37",
+      "Map004/1/1/39",
+      "Map004/1/1/41",
+      "Map005/1/1/18",
+      "Map005/1/1/20",
+      "Map005/1/1/22",
+      "Map005/1/1/24",
+      "Map005/1/1/26",
+      "Map006/1/1/19",
+      "Map006/1/1/20",
+      "Map006/1/1/22",
+      "Map006/1/1/25",
+      "Map006/1/1/26",
+      "Map006/1/1/27",
+      "Map006/1/1/32",
+      "Map006/1/1/33",
+      "Map006/1/1/34",
+      "Map006/1/1/37",
+      "Map006/1/1/38",
+      "Map006/1/1/39",
+      "options/exit/Name",
+      "options/exit/HelpDesc",
+      "options/bgmVolume/Name",
+      "options/bgmVolume/HelpDesc",
+      "options/seVolume/Name",
+      "options/seVolume/HelpDesc"
+    ],
+    "glossaryAndCases": [
+      "Map001/1/1/6",
+      "Map001/1/1/12",
+      "Map001/1/1/19",
+      "Map001/1/3/12",
+      "Map001/1/3/38",
+      "Map001/1/3/42",
+      "Map001/1/4/55",
+      "Map001/1/5/172",
+      "Map001/1/8/151",
+      "Map001/1/11/177",
+      "Map001/1/11/209",
+      "Map001/1/14/86",
+      "Map001/1/14/203",
+      "Map001/1/17/142",
+      "Map001/1/17/146",
+      "Map001/1/17/178",
+      "Map001/1/17/194",
+      "Map001/1/17/376",
+      "Map001/1/17/381",
+      "Map001/1/17/385",
+      "Map001/1/17/389",
+      "Map001/1/17/393",
+      "Map002/1/1/9",
+      "Map003/1/1/5",
+      "Map003/1/1/12",
+      "Map003/1/1/16",
+      "Map003/1/1/20",
+      "Map004/1/1/37",
+      "Map004/1/1/43",
+      "Map004/1/1/44",
+      "Map004/1/1/46",
+      "Map005/1/1/11",
+      "Map005/1/1/18",
+      "Map005/1/1/20",
+      "Map005/1/1/26",
+      "Map006/1/1/32",
+      "Map006/1/1/33",
+      "Map006/1/1/42",
+      "Map006/1/1/43",
+      "Map006/1/1/57"
+    ],
+    "runtimeBindings": [
+      "Map001/1/5/172",
+      "Map001/1/11/209",
+      "Map001/1/14/203",
+      "Map002/1/1/9",
+      "Map004/1/1/43",
+      "Map004/1/1/44"
+    ],
+    "mandatoryRegressions": [
+      "Map001/1/17/19",
+      "Map001/1/18/86",
+      "Map003/1/1/20",
+      "Map004/1/1/46",
+      "Map005/1/1/26",
+      "options/exit/Name",
+      "options/exit/HelpDesc",
+      "options/category/0/Name",
+      "options/masterVolume/Name",
+      "options/masterVolume/HelpDesc",
+      "options/bgmVolume/Name",
+      "options/bgmVolume/HelpDesc",
+      "options/seVolume/Name",
+      "options/seVolume/HelpDesc"
+    ],
+    "exactRepetitions": [
+      "Map006/1/1/28"
+    ]
+  },
+  "closure": [
+    "Map001/1/1/6",
+    "Map001/1/1/8",
+    "Map001/1/1/12",
+    "Map001/1/1/19",
+    "Map001/1/3/4",
+    "Map001/1/3/12",
+    "Map001/1/3/38",
+    "Map001/1/3/42",
+    "Map001/1/4/7",
+    "Map001/1/4/19",
+    "Map001/1/4/31",
+    "Map001/1/4/55",
+    "Map001/1/5/6",
+    "Map001/1/5/20",
+    "Map001/1/5/35",
+    "Map001/1/5/65",
+    "Map001/1/5/81",
+    "Map001/1/5/96",
+    "Map001/1/5/172",
+    "Map001/1/6/6",
+    "Map001/1/6/13",
+    "Map001/1/6/18",
+    "Map001/1/8/10",
+    "Map001/1/8/17",
+    "Map001/1/8/39",
+    "Map001/1/8/55",
+    "Map001/1/8/71",
+    "Map001/1/8/87",
+    "Map001/1/8/103",
+    "Map001/1/8/119",
+    "Map001/1/8/135",
+    "Map001/1/8/151",
+    "Map001/1/8/167",
+    "Map001/1/8/182",
+    "Map001/1/11/34",
+    "Map001/1/11/43",
+    "Map001/1/11/47",
+    "Map001/1/11/65",
+    "Map001/1/11/81",
+    "Map001/1/11/97",
+    "Map001/1/11/113",
+    "Map001/1/11/129",
+    "Map001/1/11/145",
+    "Map001/1/11/161",
+    "Map001/1/11/177",
+    "Map001/1/11/193",
+    "Map001/1/11/209",
+    "Map001/1/12/7",
+    "Map001/1/12/14",
+    "Map001/1/12/21",
+    "Map001/1/12/25",
+    "Map001/1/14/30",
+    "Map001/1/14/34",
+    "Map001/1/14/38",
+    "Map001/1/14/54",
+    "Map001/1/14/70",
+    "Map001/1/14/86",
+    "Map001/1/14/90",
+    "Map001/1/14/106",
+    "Map001/1/14/122",
+    "Map001/1/14/138",
+    "Map001/1/14/154",
+    "Map001/1/14/170",
+    "Map001/1/14/187",
+    "Map001/1/14/203",
+    "Map001/1/15/7",
+    "Map001/1/15/14",
+    "Map001/1/17/19",
+    "Map001/1/17/26",
+    "Map001/1/17/43",
+    "Map001/1/17/58",
+    "Map001/1/17/74",
+    "Map001/1/17/89",
+    "Map001/1/17/105",
+    "Map001/1/17/121",
+    "Map001/1/17/137",
+    "Map001/1/17/142",
+    "Map001/1/17/146",
+    "Map001/1/17/162",
+    "Map001/1/17/178",
+    "Map001/1/17/194",
+    "Map001/1/17/210",
+    "Map001/1/17/226",
+    "Map001/1/17/258",
+    "Map001/1/17/274",
+    "Map001/1/17/290",
+    "Map001/1/17/306",
+    "Map001/1/17/310",
+    "Map001/1/17/326",
+    "Map001/1/17/330",
+    "Map001/1/17/345",
+    "Map001/1/17/376",
+    "Map001/1/17/381",
+    "Map001/1/17/385",
+    "Map001/1/17/389",
+    "Map001/1/17/393",
+    "Map001/1/18/86",
+    "Map001/1/18/91",
+    "Map001/1/18/95",
+    "Map001/4/1/17",
+    "Map001/4/1/21",
+    "Map001/6/3/9",
+    "Map001/6/3/26",
+    "Map001/6/3/43",
+    "Map001/6/3/58",
+    "Map001/6/3/62",
+    "Map002/1/1/9",
+    "Map002/1/1/12",
+    "Map002/1/1/18",
+    "Map002/1/1/20",
+    "Map002/1/1/23",
+    "Map002/1/1/27",
+    "Map003/1/1/3",
+    "Map003/1/1/5",
+    "Map003/1/1/7",
+    "Map003/1/1/9",
+    "Map003/1/1/12",
+    "Map003/1/1/16",
+    "Map003/1/1/20",
+    "Map004/1/1/9",
+    "Map004/1/1/11",
+    "Map004/1/1/13",
+    "Map004/1/1/15",
+    "Map004/1/1/20",
+    "Map004/1/1/37",
+    "Map004/1/1/39",
+    "Map004/1/1/41",
+    "Map004/1/1/43",
+    "Map004/1/1/44",
+    "Map004/1/1/46",
+    "Map005/1/1/11",
+    "Map005/1/1/18",
+    "Map005/1/1/20",
+    "Map005/1/1/22",
+    "Map005/1/1/24",
+    "Map005/1/1/26",
+    "Map006/1/1/19",
+    "Map006/1/1/20",
+    "Map006/1/1/22",
+    "Map006/1/1/25",
+    "Map006/1/1/26",
+    "Map006/1/1/27",
+    "Map006/1/1/28",
+    "Map006/1/1/32",
+    "Map006/1/1/33",
+    "Map006/1/1/34",
+    "Map006/1/1/37",
+    "Map006/1/1/38",
+    "Map006/1/1/39",
+    "Map006/1/1/42",
+    "Map006/1/1/43",
+    "Map006/1/1/57",
+    "options/exit/Name",
+    "options/exit/HelpDesc",
+    "options/category/0/Name",
+    "options/masterVolume/Name",
+    "options/masterVolume/HelpDesc",
+    "options/bgmVolume/Name",
+    "options/bgmVolume/HelpDesc",
+    "options/seVolume/Name",
+    "options/seVolume/HelpDesc"
+  ],
+  "closureSha256": "b4b31da3aec06ef49bb4b267ae9fdb69d6d4d55923a3825efbce898689cf953b"
+}
