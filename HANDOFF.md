@@ -21,7 +21,7 @@ The owner excluded texture translation. The original ZIP SHA-256 is
 | source | `localize.py inventory` covers 168 dialogue strings, 37 scrolling strings and nine settings strings within the implemented adapter. Generated inventory SHA-256 `1dc6ef6fcf84ae36711c2b1dcc8ecb8eb346e7c795ab1b9055daa4b0a0ace4bd`. Includes four debug dialogue strings and 11 blank scrolling lines outside the nonempty denominator. Inspected all six maps, common events, active plugins, default system terms, art, and voice bindings. Common events drive the shop and other mechanics without additional display strings. Title commands, the medical bill, booth and shop signs, shop items, and game-over artwork use original textures. See [scene decisions](localization-cases.json). |
 | glossary | Passed locally against VN Revival's reviewed 41-ID standard source and Russian layer. Parsed source SHA-256 `948af1e6c8f5806d9ad831a16cc8716136aa3720e074b8be48054350b1e0ebbc`; Russian compact layer SHA-256 `6171560fb0275e1a92ef24bebfca7fe82acb9bc19ce687b794ea764e54c01499`. Harvey uses masculine agreement; the player and Doctor Farfenfarffer use neutral wording where the source gives no cue. |
 | translate-edit | Complete for the scoped corpus. Translated 168 dialogue lines, 24 scrolling strings and nine settings strings. Kept 13 titles and contributor or track names with explicit reasons. Schema 2 requires all 214 nonempty IDs to be accounted for. |
-| editorial | Complete author semantic comparison of the source and target. The [review record](review/ru-c01.json) identifies corrected IDs and related text. Independent diff review remains pending. |
+| editorial | Complete author semantic comparison and clean independent delta review on the final pack. See [editorial evidence](#editorial-evidence). |
 | resources | Original font binaries, textures and voices preserved. Comic Kids lacks Cyrillic; the Russian pack binds the game’s bundled M+ 1m face to U+0400–045F and U+2026 in `GameFont`. Font rendering checks are recorded under Runtime evidence. Texture localization is out of scope by owner instruction. |
 | package | `localize.py build` and `verify` validate the pinned archive, complete coverage, exact protected values, and deployed bytes. See build receipt below. |
 | runtime | The player build uses a separate NW.js profile and save path. Runtime evidence below distinguishes actual rendering and dialogue advance from full route playthrough. |
@@ -31,26 +31,37 @@ The owner excluded texture translation. The original ZIP SHA-256 is
 
 | Locale | Phase | Translated and edited / total | Glossary | Editorial | Fonts | Textures | Build | Runtime | Visual | Screenshot upload/review | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `ru` | delivery | 201/201 plus 13 preserved identities | verified | author review complete, independent diff pending | see below | source art by scope | see below | see below | not-run | not-run | local |
+| `ru` | delivery | 201/201 plus 13 preserved identities | verified | author and independent review passed | see below | source art by scope | see below | see below | not-run | not-run | local |
+
+## Editorial evidence
+
+The author reviewed all 201 translated slots and 13 preserved identities.
+Independent reviewer `russian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cd0a-4dce-77b1-8bb0-d0db42b0d993`) reviewed the 87-ID [initial closure](review/ru-c01.json).
+The [first correction cycle](review/ru-c02.json) covers 33 delta IDs and
+accounts for the eight missed regression dependencies. The [final correction
+cycle](review/ru-c03.json) independently passed all eight delta IDs on pack
+SHA-256 `aae26c5febab681649a1490249d771a243664bcf1dc709d17a9d1ce6229ac808`
+and delta SHA-256 `8ad6069e9e4f2837ed1cf18bb6aa0babda32e0a352ed29f79c1f1a4be093b72b`.
+The final audit compared the revised wording, protected controls, neutral
+player address, and immediate scene dependencies.
 
 ## Build and runtime evidence
 
-Build `dist/ru-023ce5824b743540` contains the complete Russian pack, SHA-256
-`3e827ea5319d3e1f6ce90f52aa2263bd28e0616b958fe08f4242deafef5357bc`. The archive verifier checked all 485 original
-files against the expected output, including eight permitted changes. Seven
-regression tests passed. The bundled fonts cover every code point in the pack.
+Build `dist/ru-df8f4da63d712bcf` contains the edited Russian pack, SHA-256
+`aae26c5febab681649a1490249d771a243664bcf1dc709d17a9d1ce6229ac808`. The archive verifier checked all 485 files
+against the expected output, including eight permitted changes. Seven regression
+tests passed. The bundled fonts cover all assigned code points.
 
 The final CrossOver probe passed with RPG Maker MV 1.6.1, NW.js 0.100.0 and
-WebGL at 1280 × 720. It opened the actual options scene and the introduction,
-advanced between the first two Russian messages, and drew all 168 dialogue
-rows in their 166 message groups through the game renderer. No group exceeded
-the window width or added a page. The original scrolling event drew the
-Russian credits and advanced the scroll. The probe's eight localized files
-matched the player build byte for byte. Full branch playthrough and independent
-editorial review remain pending.
+WebGL at 1280 × 720. It opened settings and the introduction, advanced the
+dialogue, and rendered all 168 dialogue rows in 166 message groups. The probe
+detected no horizontal overflow or additional pages. The original scrolling
+event rendered the Russian credits and advanced the scroll. All eight tested
+localized files matched the player build byte for byte. Complete gameplay
+through every branch remains outside this runtime probe.
 
-Runtime receipt `dist/probe.Xm6IDHDo/probe-result.json`, SHA-256
-`81a8aa9066fceb4950ecb14f11683b8271e0dfcbd608484de11b946838658ae0`.
+Runtime receipt `dist/probe.Lu1LICVa/probe-result.json`, SHA-256 `81a8aa9066fceb4950ecb14f11683b8271e0dfcbd608484de11b946838658ae0`.
 Probe source SHA-256 `b96886bd07c703de38f36d9862b2f5366caa242abbe0794359ef12f380969ebf`.
 
 ## Pilot feasibility evidence

@@ -82,7 +82,7 @@
     },
     "Map001/1/5/35": {
       "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
-      "target": "Ого, ты, э-э… уже проверяешь, сколько боли я могу вынести!\\|"
+      "target": "Ого, ты, э-э… уже выходишь за пределы того, что я могу вытерпеть!\\|"
     },
     "Map001/1/5/50": {
       "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
@@ -118,7 +118,7 @@
     },
     "Map001/1/5/172": {
       "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
-      "target": "С-сколько там нужно на операцию? 25 000? О… М-мы уже почти у цели!\\|"
+      "target": "С-сколько, говоришь, стоит та операция? 25 000? О… М-мы уже почти у цели!\\|"
     },
     "Map001/1/6/6": {
       "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
@@ -158,7 +158,7 @@
     },
     "Map001/1/8/87": {
       "source": "Each hit... each one feels so real! What's happening to me?\\|",
-      "target": "Каждый удар… Я чувствую его, будто всё это по-настоящему! Что со мной происходит?\\|"
+      "target": "Каждый удар… Каждый удар ощущается как настоящий! Что со мной происходит?\\|"
     },
     "Map001/1/8/103": {
       "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
@@ -238,7 +238,7 @@
     },
     "Map001/1/11/193": {
       "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
-      "target": "Боже! Хочешь лишить меня и здорового глаза, да?!\\|"
+      "target": "Боже! Хочешь, чтобы я и здоровым глазом ничего не видел, да?!\\|"
     },
     "Map001/1/11/209": {
       "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
@@ -366,7 +366,7 @@
     },
     "Map001/1/17/142": {
       "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
-      "target": "Так мне и надо. Хотел сделать доброе дело, а теперь меня рвут на части из-за моей же затеи.\\|"
+      "target": "Так мне и надо. Хотел сделать доброе дело. Вот и доигрался благодетель: меня рвёт на части моя же затея.\\|"
     },
     "Map001/1/17/146": {
       "source": "Guess no good deed really does go unpunished.\\|",
@@ -418,11 +418,11 @@
     },
     "Map001/1/17/326": {
       "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
-      "target": "Спорим, тебе так уютно в своём кресле, можно сидеть и щёлкать мышкой…\\|"
+      "target": "Спорим, тебе так уютно в своём кресле, пока ты щёлкаешь мышкой…\\|"
     },
     "Map001/1/17/330": {
       "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
-      "target": "И прекрасно знать, что за всё, что ты со мной делаешь, тебе ничего не будет.\\|"
+      "target": "Ты ведь прекрасно знаешь, что за всё, что ты со мной делаешь, тебе ничего не будет.\\|"
     },
     "Map001/1/17/345": {
       "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
@@ -438,7 +438,7 @@
     },
     "Map001/1/17/385": {
       "source": "You've gone too far, buddy. It's my turn now.",
-      "target": "Ну всё, это уже слишком. Теперь моя очередь."
+      "target": "Слушай, ты уже за чертой. Теперь моя очередь."
     },
     "Map001/1/17/389": {
       "source": "Let's see how much you like it when the tables are turned.",
@@ -450,7 +450,7 @@
     },
     "Map001/1/18/2": {
       "source": "CUT! We're skipping this part!",
-      "target": "СНЯТО! Эту часть пропускаем!"
+      "target": "СТОП! Эту часть пропускаем!"
     },
     "Map001/1/18/80": {
       "source": "\\ShakeYou-\\|\\|\\|",
@@ -478,7 +478,7 @@
     },
     "Map001/1/18/108": {
       "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
-      "target": "Жалкий мультяшка, которого можно мучить, чтобы забыть, какая у тебя паршивая жизнь.\\|"
+      "target": "Жалкий мультяшка, которого можно мучить, чтобы твоя паршивая жизнь казалась чуть лучше.\\|"
     },
     "Map001/1/18/112": {
       "source": "I can talk as much shit as I want, but... \\|But...\\|",
@@ -542,7 +542,7 @@
     },
     "Map002/1/1/20": {
       "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
-      "target": "<br>\\c[1]У обочины стоит затейливый киоск. За прилавком мужчина с приветливым лицом."
+      "target": "<br>\\c[1]У обочины стоит затейливый киоск. Его держит мужчина с приветливым лицом."
     },
     "Map002/1/1/23": {
       "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
@@ -586,7 +586,7 @@
     },
     "Map004/1/1/9": {
       "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
-      "target": "<br>\\c[1]Бессмысленные мучения Харви теперь на твоей совести,<br>зато денег хоть отбавляй."
+      "target": "<br>\\c[1]Тебя гложет мысль о том, какие бессмысленные пытки Харви пришлось пережить из-за тебя,<br>зато денег теперь хоть отбавляй."
     },
     "Map004/1/1/11": {
       "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
@@ -638,7 +638,7 @@
     },
     "Map005/1/1/9": {
       "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
-      "target": "<br>\\c[1]Теперь пора сделать ту самую операцию, на которую и копились деньги!"
+      "target": "<br>\\c[1]А теперь пора сделать операцию, на которую ты всё это время копишь!"
     },
     "Map005/1/1/11": {
       "source": "<br>\\c[1]...Right?",
