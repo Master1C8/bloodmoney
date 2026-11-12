@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "tr",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-latin-extended",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Selam! Ben Harvey Harvington. Tezgâhıma hoş geldin! Bana her tıkladığında sana bir dolar vereceğim.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Kârlı iş, değil mi?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Başlamadan önce sana ufak bir tüyo: Hep derim, her tıklama küçük bir büyü gibidir. Onlara ne kadar inanırsan o kadar işine yararlar.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Tıklamaya devam et de bak neler olacak!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Bir dakika, niye kendimi böyle hissediyorum... İİİİİİİİİİİİİİİİİİİİİİİİİ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Eyvah. (Birkaç saniye bekle!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Hadi, yapabilirsin!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Her tıklamada büyük işler başarmaya bir adım daha yaklaşıyorsun!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Devam et, hızını aldın bir kere!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Güç parmaklarının ucunda!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Aa, bak! Yukarıdaki dükkân düğmesini görüyor musun?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Düğme sarı yanmaya başlayınca alabileceğin yeni, güzel bir eşya var demektir. Git bir bak, dostum!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Haha, yapma! Yok, şaka şaka, devam et!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Vay, bu işi bayağı kaptın!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hihihi, gıdıklanıyorum!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Tıklamalarınla günümü güzelleştiriyorsun!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Her tıklamada büyük işler başarmaya bir adım daha yaklaşıyorsun!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Aa, bak! Bir... iğne almışsın! Hehe, b-bakalım nasıl olacak!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Ah, tamam, tamam! Bu artık gıdıklamak sayılmaz ama sen hız kesmiyorsun!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Vay, şey... acı eşiğimi bayağı aştın!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Senin bu... azmine hayranım? Evet, öyle diyelim! Ah...\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Ah! B-bak, burada ben de varım, unutma! Ama tıklamaya devam et, çok iyi gidiyorsun... sanırım?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Ah, artık pek eğlenceli değil bu! Ama bak, bin doları geçtin. Gurur duyulur buna!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Diyorum ki bir ara verip başka bir şey mi denesek? Mesela... ne bileyim, yastık savaşı ya da ucu daha az... sivri bir şey?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "O-oyuncu sensin sonuçta, karar da senin! Kaldırabileceğini düşünüyorsan devam et!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hehe... Bir bakıma a-akupunktur gibi bu! Gerçekten... çok acı veren bir akupunktur.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Ahh, artık çoook acımaya başladı. Biraz y-yavaşlasan olmaz mı...?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "...Ellerin çok yorulmuştur! B-başka bir şey denesek? Ucu daha az... sivri bir şey.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "A-ameliyat kaç paraydı, ne demiştin? 25.000? ...Aa, az k-kaldı!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Bu... Aa! Çekiç mi aldın? O-onu ne yapacaksın?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Bak, iğneyle eğlendik, tamam, ama işi çığırından çıkarmayalım, olur mu?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Gerçekten yapmak istemezsin... Yani, yapmazsın, değil mi?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Igh! Tanrım! Ö-öyle demek istemedim!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Onu kullanmaya devam etmeyeceksin, değil mi? Kullanmayacağını söyle!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Sadece... deniyorsun, o kadar. Değil mi?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Ah! Dur! Hiç komik değil artık!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Ah, yeter! Beni korkutuyorsun, anladın mı?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Lütfen... yalvarırım, dur! Bu artık oyun değil!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Her darbe... her biri o kadar gerçek geliyor ki! Bana ne oluyor?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "Tanrım! T-tüye dönsek olmaz mı, lütfen? Hatta iğneye bile razıyım!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Bu çekiç olmasın da! AHH!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(inler) Lütfen, dur! Canımı çok yakıyor!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Sana... sana bir prim verebilirim! Evet, bana vurmazsan paranı ikiye katlarım!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "AH! H-hayır mı? İstemiyor musun? Bana vurmaya devam etmek mi istiyorsun?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Tanrım, göğsümü hissetmiyorum...\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Ne... Ne aldın sen az önce? Makas mı? Olamaz, hayır, hayır, hayır!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Lütfen, lütfen onu bana karşı kullanmayacağını söyle! Sakın ha, dostum!\\|"
+    },
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "target": "IGH!!!\\|\\|\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Sen... BU NE LAN?! Gözüm! TANRIM, GÖZÜM!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Canavarsın sen! Senin neyin var lan?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Nasıl yaparsın? Nasıl bu kadar acımasız olursun? B-beni tanınmaz hâle getirdin!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Sana güvenmiştim! Senin için bu sadece bir oyun, biliyorum, a-ama benim için değil, bu benim hayatım!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ngh... Bunu yapmaya devam edeceksin, değil mi?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "B-bak, bu artık zararsız birkaç tıklama değil, beni ciddi ciddi yaralıyorsun!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "Lanet olsun, beni oynayıp duracağın bir oyuncak mı sanıyorsun?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Bu tezgâhın dışında da b-benim bir hayatım var!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(inler) Lütfen, yeter artık! Canımı çok yakıyorsun!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Sana... sana bir prim verebilirim! Evet, şimdi durursan paranı ikiye katlarım!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Tanrım! Sağlam gözümü de kör etmeye çalışıyorsun, ha?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Bak, b-bitmek üzere, değil mi? Sana sadece 25.000 dolar lazımdı, değil mi?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Bir... kibrit mi? Ne yani, beni ateşe mi vereceksin?! Yeter artık, canıma tak etti!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Bak, biraz... abarttıysam kusura bakma ama buraya kadar! Daha fazla olmaz!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Kazandın, tamam mı? Bu zamana dek senden iyi tıklayan olmadı, şimdi lütfen, yalvarırım...\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "İşler iyice kötüye gitmeden dur!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Ne yaptın sen?! Tanrım, yanıyorum! Kıyafetlerim, kıyafetlerim tutuştu!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Yardım et! Çıkar şunu! Üstümden çıkar!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Neden?! Ben sana ne yaptım ki?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Ah, lütfen, yeter! Ne istersen veririm, yeter ki bunu yapma!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Arkadaşlarım var, ailem var! Bu tezgâhın dışında beni sevenleri düşün!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Sana... sana bir prim verebilirim! Evet, şimdi durursan paranı ikiye katlarım!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Hatta tezgâhtaki bütün parayı veririm, yeter ki bana acı!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Hayır mı? Bu parayı istemiyor musun? Benden ne istiyorsun? Söyle, yapayım!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Lütfen dur, karım var! Oğlum var! Bana ihtiyaçları var!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Niye durmuyorsun? Allah aşkına, dur artık!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Özür dilerim, tamam mı? Ne yaptıysam özür dilerim!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Benim hayatım bu oyundan daha değerli, lütfen, acı bana!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(acınası hıçkırıklar)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Bak, b-bitmek üzere, değil mi? Sana sadece 25.000 dolar lazımdı, değil mi?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Bıçak mı? Lanet olsun! Bu işin sonunda beni öldüreceksin, değil mi?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Tanrım, Tanrım, Tanrım... Bunların hiçbirini hak etmedim...!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Bana bak, yalvarırım, yapma!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeA-\\.\\. Ahh- \\|SİKTİR! \\|Seni sadist piç!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "...Peki öyleyse. O sapık aklından ne geçiyorsa yap bana, sikimde bile değil artık!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "A... ahh... Yeter artık...\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeLütfen... Ben... Dayanamıyorum...\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeÖldür beni de bitsin artık... Ben... Kaldıramıyorum...\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(acınası iniltiler)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeSiktir...! Siktir git...! (hıçkırır)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeSen... Biliyor musun? Galiba bunu niye yaptığını tam olarak anladım.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Bana ne kadar çok acı çektirirsen o kadar çok para kazandığını anladın.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Dünyada biraz iyilik yapmaya kalkarsam olacağı bu. Demek ben de kendi işi yüzünden paramparça olan o hayırseverim.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Demek hiçbir iyilik cezasız kalmıyormuş.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "Ama sana bir şey söyleyeyim, seni sapık orospu çocuğu.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Bunca zamandır o «ameliyatın» için para biriktirmiyordun. Cehenneme bilet parası biriktiriyordun.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Şimdi kendinle gurur duyuyor musun? Bu kanlı para o buz gibi, kapkara yüreğini ısıttı mı?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Ne hâle geldiğine bak. Bir canavar oldun. Ne uğruna?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Ekranına çizilmiş birkaç çizgiden ve pastel renkten ibaretim diye hayatımı değersiz sanıyorsun. Ama yanılıyorsun.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Hiçbir şey olmayan sensin. Boşa giden de sensin.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "S-sen karşılık veremeyen birinden öfkesini çıkaran zavallı, yalnız birisin.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Eminim bunu gerçekten yapmaya korkardın, değil mi? Karşılık verebilecek birine?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Dışarı çıkıp gerçekten birine işkence etmeye götün yemiyor mu?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hehehe... Evet, ben de öyle düşünmüştüm.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Çünkü bu dünyaya gelmene izin vermeyi kim ya da ne uygun gördüyse, onunla yüz yüze geldiğinde bunun bedelini ağır ödeyeceğini biliyorsun.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Sandalyende rahatına bakıp o ufak farenle tık tık tıklıyorsundur şimdi...\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Bana yaptıklarının hiçbir sonucuyla yüzleşmeyeceğini de bal gibi biliyorsun.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hehehe, acınacak hâldesin. T-tıklamaya devam et, yapacak daha iyi bir şeyin yok, değil mi?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Yedin numarayı."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Gerçekten kontrolün sende olduğunu mu sanıyorsun? Beni böyle dürtüp duracaksın da ben buna katlanacağım, öyle mi?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Çok ileri gittin, dostum. Şimdi sıra bende."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Bakalım roller değişince ne kadar hoşuna gidecek."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Tıkla lan, canın buna bağlıymış gibi tıkla, seni siktiğimin piçi!\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "KES! Bu kısmı atlıyoruz!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeSen-\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeSENDEN NEFRET EDİYORUM, SİKTİĞİMİN SAPIĞI!<br>BUNUN BEDELİNİ ÖDETECEĞİM SANA!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeSana- \\|Sana-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Sana... \\|ne yapacağım ki? Hiçbir şey yapamam, değil mi?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Senin gözünde ben... bir yığın renkli çizgiden ibaretim.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Kendi boktan hayatın biraz daha katlanılır gelsin diye işkence edebileceğin zavallı bir çizgi film karakteriyim.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "İstediğim kadar atıp tutabilirim ama... \\|Ama...\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "Ama güç sende. Senin gözünde ben... sadece bir şakayım.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "O kadar.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Aa! Bakıyorum da ameliyatın için gereken parayı toplamışsın."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Bir memnun müşteri daha, tabii ki!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Hayır... Yapmazsın..."
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Lütfen, yapmayacağını söyle..."
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "...Sen kazandın, tamam mı...? Yeter ki... yeter ki beni vurma..."
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "...Peki! PEKİ! Al! AL ŞUNU! HEPSİNİ AL!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Lütfen, artık... Artık git ve beni rahat bırak..."
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Doymadın mı? Bana yeterince çektirmedin mi?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Lütfen... artık... (hıçkırır)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]«Durumun epey ciddi. Korkarım tek tedavi yolu ameliyat. Epey masraflı olacak. Toplam 25.000 dolar.»"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]İçine bir ağırlık çöküyor. Duymak istediğin şey bu değildi. Bu kadar kısa sürede o kadar parayı nereden bulacaksın?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Kafanı dağıtmak için arabayla biraz dolaşmaya karar veriyorsun. Yolda tuhaf bir manzara gözüne çarpıyor."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Yol kenarına kurulmuş, cana yakın görünen bir adamın işlettiği şirin bir tezgâh bu."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Adamın sesinin seninkine çok benzediği de dikkatinden kaçmıyor... Hatta tıpatıp aynı."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Merak edip arabayı kenara çekiyor ve tezgâha doğru yürüyorsun."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Arabana binip uzaklaşırken Harvey tezgâhtan sana el sallıyor."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Bir öğleden sonrayı iyiliksever birine tıklayarak geçirmenin bu kadar para getireceği kimin aklına gelirdi?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]İşte bu. Bunca zamandır uğruna çabaladığın an geldi."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Artık ameliyat olup hayatının bu sayfasını kapatma zamanı."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Yol boyunca, eline çok fazla kan bulaştırmadan başardığın şeyle gurur duymadan edemiyorsun."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Yol boyunca, eline hiç kan bulaştırmadan başardığın şeyle gurur duymadan edemiyorsun."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{İYİ SON"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Harvey'nin lime lime olmuş bedenini tezgâhta bırakıyorsun. Yeter bu kadar, diye düşünüyorsun."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Harvey'ye boş yere çektirdiğin işkence vicdanına yük oluyor,<br>ama en azından artık zenginsin."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]İşte bu. Bunca zamandır uğruna çabaladığın an geldi."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Arabana binip uzaklaşıyorsun. Uzun bir gün oldu."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]Ameliyat sorunsuz geçiyor. Bir iki aya kalmaz sapasağlam olacaksın..."
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]Ama işler her zaman bu kadar basit olamaz."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Anlaşılan, birini sakat bırakıp ağır bedensel zarara yol açtığın gerçeğini sonsuza dek örtbas edemiyorsun."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Daha ne olduğunu anlayamadan mahkeme salonunda Harvey Harvington'ın ta kendisiyle yüz yüze geliyorsun."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Onu tanımakta zorlanıyorsun ama ruhunun ta içine işleyen o ürkütücü bakış, her türlü tanıklıktan daha çok şey anlatıyor."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Bütün deliller seni işaret ediyor. Görünüşe bakılırsa seni bekleyen şey "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "tadından yenmez bir müebbet hapis cezası."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{NORMAL SON"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Silah sesi yankılanıyor. Ve işte, Harvey artık yok."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Orada öylece duruyorsun. Emeğinin meyvesi ceplerini doldurmuş."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Şimdi bunca zamandır para biriktirdiğin o ameliyatı olma vakti!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]...Öyle değil mi?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Meğer o ameliyata aslında hiç ihtiyacın olmamış.<br>Olsan iyi olurdu tabii ama hayatını kurtaracak falan değildi."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Yok, tek derdin kolay yoldan zengin olmaktı."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]Deste deste haksız kazancınla minivanına biniyor, gün batımına doğru yola çıkmaya hazırlanıyorsun."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Polis fark etmeden buralardan iyice uzaklaşsan iyi olur."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{KÖTÜ SON"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Hata ayıklama sürümünün sonu."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Harvey'nin bitmiş hâlini görmek için sabırsızlanıyorum..."
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "- OYUNUN YAPIM EKİBİ -"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "OYUN: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "MOTOR: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "GELİŞTİRİCİ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "ÇİZİMLER: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "SENARYO: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "AŞAĞIDA BELİRTİLMEYEN DİĞER HER ŞEY: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "OYUNCU SEÇİMİ YÖNETMENİ: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "- MÜZİK -"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Giriş]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "BESTE: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "Ses örneklerinin kaynakları:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Ana Tema]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "BESTE: bilmiyorum belki Kevin McLeod, unuttum"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "ama sonuçta kullanımı telif ücreti gerektirmeyen bir parça"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "DÜZENLEME: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Kötü Son]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "BESTE: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "Ses örneklerinin kaynakları:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "- SESLENDİREN OYUNCULAR -"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Doktor Farfenfarffer: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "- EKLENTİLER -"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{TAP"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Çık"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Ayarlar menüsünden çık."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Genel"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Ana Ses Düzeyi"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "Oyunun genel ses düzeyini ayarlar."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Müzik Ses Düzeyi"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "Arka plan müziğinin ses düzeyini ayarlar."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Ses Düzeyi"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "Ses efektlerinin ve seslendirmelerin düzeyini ayarlar."
+    }
+  },
+  "keep": {
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "reason": "The extended scream is nonlexical and remains legible in Turkish. Keep its rhythm and engine controls."
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "reason": "The performer’s name is the only utterance in the debug line. Preserve its spelling and the pause."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "The approved Turkish character name and the credited performer both retain their original spelling."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

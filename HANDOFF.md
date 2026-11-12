@@ -407,14 +407,40 @@ tested game. Runtime receipt `dist/probe.U5Qdycpf/probe-result.json`,
 SHA-256 `60a8a834908e6f50e498cb303a437f34447c2d9a5fc41c28bcd8635c95738853`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=zh-TW tests/run-crossOver-probe.command`.
 
-Turkish (`tr`) has a complete working draft in `dist/tr-author-baseline.json`
-with 198 translations and 16 preserved strings, SHA-256
-`a64d877c675b3b96583a6018c107ea820c36e1b6d6064a7b3002d7ddafa3b928`.
-Approved glossary layer SHA-256
+Turkish (`tr`) passed editorial review, packaging, and runtime checks
+with 198 translations and 16 preserved strings. The approved glossary layer SHA-256 is
 `1d8297f8927e091e3d30dcfac6ee83d5f389c5401dfa9270a5bd2ee802f778a2`.
+The four spoken amounts use Turkish grouping (`25.000`). The offer distinguishes
+the hammer condition from the two stop-now repetitions. The two courtroom
+fragments retain one separator. Independent reviewer `turkish_diff_review`
+(`gpt-6.1-sol`, high, session `01a1cdb1-f9bc-7db0-a10f-d3241b0b50e9`)
+reviewed the [214-ID closure](review/tr-c01.json), the
+[34-ID correction delta](review/tr-c02.json), and the
+[five-ID final delta](review/tr-c03.json), which passed.
+
+Build `dist/tr-61cf9c9fb5d16b47`, pack SHA-256
+`0c1d587a2e933970e57ba93f3285487e3d44be004acaf358fa457f4420582b90`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover all
+77 used code points, including six in the Latin-extended font range. The
+first CrossOver attempt failed in NW.js window startup before the probe ran.
+The final isolated launch loaded both font faces, rendered all 168 dialogue
+rows and nine shaking groups with no overflow or extra pages, and advanced
+the introduction. Settings and help displayed, and credits scrolled. All
+eight patched files match the tested game.
+Runtime receipt `dist/probe.Ppq7Cseh/probe-result.json`, SHA-256
+`e50feed4071ff33ddd8f5420f5a6c5454a497ab996481a7efa9c205bf1a0ca05`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=tr tests/run-crossOver-probe.command`.
+
+Ukrainian (`uk`) has a complete working draft in `dist/uk-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`e1baf74ad97bc60539610d5cde7f2720abef3571a6dd86fd169004d396d5085d`.
+The approved glossary layer SHA-256 is
+`f241439e02bc62a9180d1058098444644c42d3f51a72cb6bd6482b31f1b800f8`.
 The draft passed in-memory reinsertion and protected-value comparison.
-The bundled Latin-extended profile covers all 77 used code points.
-Next is the complete author audit, independent review, and CrossOver verification.
+The bundled Ukrainian font profile includes `Ґ` and `ґ`, and the assigned
+faces cover all 129 used code points. The Russian build still verifies at
+its original path. Next is the complete Ukrainian author audit, independent
+review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
