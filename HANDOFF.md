@@ -382,7 +382,39 @@ tested game.
 Runtime receipt `dist/probe.ikYiLeOV/probe-result.json`, SHA-256
 `7f43874ed4aa1b15592be7b46e267550b024d91a659535e8831862594df2fd0c`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=zh tests/run-crossOver-probe.command`.
-The next text locale is Traditional Chinese (`zh-TW`).
+
+Traditional Chinese (`zh-TW`) passed editorial review, packaging, and runtime
+checks. It accounts for 201 translations and 13 preserved strings. The
+approved glossary layer SHA-256 is
+`2564bfed60abdd1013bcd10da9d3ea1deca61b4ffd2c541a93b207d6e0b6fc56`.
+The pack uses Taiwanese terminology including `法芬法弗醫師` and
+`無期徒刑`. Harvey uses `朋友` in the pitch, plea, and reversal.
+The two courtroom fragments join without a space. Independent reviewer
+`traditional_chinese_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdaa-4d03-74f0-ad51-5119cf6bd06c`) reviewed the
+[214-ID closure](review/zh-TW-c01.json) and passed the
+[24-ID correction delta](review/zh-TW-c02.json). The delta covered four
+corrections and 20 context rows.
+
+Build `dist/zh-TW-4d1a35764365abd1`, pack SHA-256
+`462f99a6841acc641e119c0807d38ddd5ed4b3f9d7aaaa410f3495dd0df6090b`.
+The verifier checked 490 files. CrossOver loaded `BLOODMONEYCjk` and
+Noto Sans TC, whose cmap covers all 674 used code points. All 168 dialogue
+rows and nine shaking groups fit with no overflow, extra pages, or
+drawing-order errors. The introduction advanced, settings and help
+displayed, and credits scrolled. All 13 patched or added files match the
+tested game. Runtime receipt `dist/probe.U5Qdycpf/probe-result.json`,
+SHA-256 `60a8a834908e6f50e498cb303a437f34447c2d9a5fc41c28bcd8635c95738853`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=zh-TW tests/run-crossOver-probe.command`.
+
+Turkish (`tr`) has a complete working draft in `dist/tr-author-baseline.json`
+with 198 translations and 16 preserved strings, SHA-256
+`a64d877c675b3b96583a6018c107ea820c36e1b6d6064a7b3002d7ddafa3b928`.
+Approved glossary layer SHA-256
+`1d8297f8927e091e3d30dcfac6ee83d5f389c5401dfa9270a5bd2ee802f778a2`.
+The draft passed in-memory reinsertion and protected-value comparison.
+The bundled Latin-extended profile covers all 77 used code points.
+Next is the complete author audit, independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
@@ -485,8 +517,8 @@ paginated, and scrolling checks also passed.
 Runtime receipt `dist/probe.56ufJo9E/probe-result.json`, SHA-256
 `d5d9fb6fb2b51887ed0de9a4e0c07f84ece78725551f0f638b50f189be268e9d`.
 Probe source SHA-256 `72ef1189fee01c54951f95a7b53b32a759d41f22009d6b6775e3e3b6559afa6a`.
-Japanese, Korean, and Simplified Chinese passed corpus coverage and
-player-build QA. Traditional Chinese remains at the synthetic-fixture stage.
+Japanese, Korean, Simplified Chinese, and Traditional Chinese passed corpus
+coverage and player-build QA.
 
 The next shaped-script probe has [pinned Noto font inputs](renderers/shaping-fonts.json)
 for Arabic and Persian, Hebrew, Hindi, and Thai. Font and license bytes match
