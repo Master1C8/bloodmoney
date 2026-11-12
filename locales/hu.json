@@ -1,0 +1,866 @@
+{
+  "schema": 2,
+  "locale": "hu",
+  "archiveSha256": "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8",
+  "fontProfile": "bundled-hungarian",
+  "entries": {
+    "Map001/1/1/6": {
+      "source": "Hey there! My name is Harvey Harvington, and welcome to my booth! Each time you click me, I give you a dollar.\\|",
+      "target": "Szia! Harvey Harvington vagyok. Üdv a bódémnál! Ahányszor rám kattintasz, adok egy dollárt.\\|"
+    },
+    "Map001/1/1/8": {
+      "source": "Sounds like a sweet deal, doesn't it?",
+      "target": "Jó kis üzlet, mi?"
+    },
+    "Map001/1/1/12": {
+      "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
+      "target": "Kezdés előtt egy kis tipp. Mindig azt mondom, hogy a kattintások olyanok, mint az apró varázsigék. Minél jobban hiszel bennük, annál többet tesznek érted.\\|"
+    },
+    "Map001/1/1/19": {
+      "source": "Just keep clicking and see what happens!\\|",
+      "target": "Csak kattints tovább, aztán meglátod, mi lesz!\\|"
+    },
+    "Map001/1/1/32": {
+      "source": "Wait a minute, why do I feel so... EEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!",
+      "target": "Várjunk csak, miért érzem magam ilyen… ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ!!!"
+    },
+    "Map001/1/1/53": {
+      "source": "Uh oh. (Wait a couple seconds!)",
+      "target": "Hoppá. (Várj pár másodpercet!)"
+    },
+    "Map001/1/3/4": {
+      "source": "Come on, you can do it!\\|",
+      "target": "Gyerünk, menni fog!\\|"
+    },
+    "Map001/1/3/12": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Minden kattintással egy lépéssel közelebb kerülsz a nagysághoz!\\|"
+    },
+    "Map001/1/3/20": {
+      "source": "Keep going, you're on a roll!\\|",
+      "target": "Csak így tovább, most nagyon megy!\\|"
+    },
+    "Map001/1/3/28": {
+      "source": "You've got the power in your fingertips!\\|",
+      "target": "Az erő az ujjbegyeidben van!\\|"
+    },
+    "Map001/1/3/38": {
+      "source": "Oh hey, look! See the shop button up there?",
+      "target": "Hé, nézd csak! Látod ott fent a bolt gombját?"
+    },
+    "Map001/1/3/42": {
+      "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
+      "target": "Amint sárgán kezd világítani, tudhatod, hogy új, jó cuccot vehetsz a boltban. Nézd meg, haver!"
+    },
+    "Map001/1/4/7": {
+      "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
+      "target": "Haha, hagyd abba! Á, csak viccelek, folytasd!\\|"
+    },
+    "Map001/1/4/19": {
+      "source": "Wow, you're really getting the hang of this!\\|",
+      "target": "Hű, kezdesz igazán ráérezni!\\|"
+    },
+    "Map001/1/4/31": {
+      "source": "Heehee, that tickles!\\|",
+      "target": "Hihi, ez csikiz!\\|"
+    },
+    "Map001/1/4/43": {
+      "source": "You're making my day with these clicks!\\|",
+      "target": "Ezekkel a kattintásokkal feldobod a napom!\\|"
+    },
+    "Map001/1/4/55": {
+      "source": "Every click is a step closer to greatness!\\|",
+      "target": "Minden kattintással egy lépéssel közelebb kerülsz a nagysághoz!\\|"
+    },
+    "Map001/1/5/6": {
+      "source": "Oh, hey! You got... a needle! Hehe, let's- Let's see how this goes!\\|",
+      "target": "Ó, nézd csak! Szereztél egy… tűt! Hehe, n-nézzük, mi lesz ebből!\\|"
+    },
+    "Map001/1/5/20": {
+      "source": "Ouch, okay, okay! It's not exactly tickling anymore, but you're still going strong!\\|",
+      "target": "Au, jó, jó! Ez már nem éppen csiklandozás, de te még mindig nyomod rendesen!\\|"
+    },
+    "Map001/1/5/35": {
+      "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
+      "target": "Hű, te, öö… tényleg több fájdalmat okozol, mint amennyit elbírok!\\|"
+    },
+    "Map001/1/5/50": {
+      "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
+      "target": "Csodálom a… kitartásodat? Igen, maradjunk ennél! Au…\\|"
+    },
+    "Map001/1/5/65": {
+      "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
+      "target": "Á! C-csak ne feledd, hogy én is itt vagyok! De kattints tovább, remekül csinálod… azt hiszem?\\|"
+    },
+    "Map001/1/5/81": {
+      "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
+      "target": "Au, ez már nem igazán szórakoztató! De hé, már több mint ezer dolcsid van, erre büszke lehetsz!\\|"
+    },
+    "Map001/1/5/96": {
+      "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
+      "target": "Csak mondom, talán tarthatnánk egy kis szünetet, és kipróbálhatnánk valami mást. Mondjuk… nem is tudom, párnacsatát vagy valami kevésbé… hegyeset?\\|"
+    },
+    "Map001/1/5/111": {
+      "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
+      "target": "T-te vagy a játékos, gondolom, úgyhogy te döntesz! Folytasd, ha szerinted bírod!\\|"
+    },
+    "Map001/1/5/127": {
+      "source": "Hehe... In a way, this is- This is sorta like acupuncture! Really... painful acupuncture.\\|",
+      "target": "Hehe… Bizonyos értelemben ez… ez olyasmi, mint az akupunktúra! Nagyon… fájdalmas akupunktúra.\\|"
+    },
+    "Map001/1/5/142": {
+      "source": "Urgh, it's reaaally getting painful. If you c-could just slow down a bit...?\\|",
+      "target": "Uhh, ez már tééényleg fáj. N-nem tudnál kicsit lassítani…?\\|"
+    },
+    "Map001/1/5/157": {
+      "source": "...Your hands must be really tired! H-How about we try something else? Something less... pointy.\\|",
+      "target": "…Biztos elfáradt mindkét kezed! N-nem próbálunk ki valami mást? Valami kevésbé… hegyeset.\\|"
+    },
+    "Map001/1/5/172": {
+      "source": "H-How much did you say it was for that operation? 25,000? ...Oh, w-we're almost there!\\|",
+      "target": "M-mennyibe is kerül az a műtét, mit mondtál? 25 000? …Ó, m-már majdnem megvan!\\|"
+    },
+    "Map001/1/6/6": {
+      "source": "That's... Oh! You bought a hammer? W-what are you gonna do with that?\\|",
+      "target": "Az egy… Ó! Vettél egy kalapácsot? M-mit akarsz vele csinálni?\\|"
+    },
+    "Map001/1/6/13": {
+      "source": "Look, I know we've had our fun with the needle, but let's not go crazy here, okay?\\|",
+      "target": "Figyelj, tudom, hogy jól szórakoztunk a tűvel, de ne essünk túlzásba, jó?\\|"
+    },
+    "Map001/1/6/18": {
+      "source": "You don't actually want to... I mean, you wouldn't, right?\\|",
+      "target": "Ugye nem akarod tényleg… Mármint nem tennéd meg, ugye?\\|"
+    },
+    "Map001/1/8/10": {
+      "source": "Ghhk! Oh god! That's... that's not what I meant!\\|",
+      "target": "Ghh! Úristen! Én… én nem erre gondoltam!\\|"
+    },
+    "Map001/1/8/17": {
+      "source": "You're not actually going to keep using that, are you? Tell me you're not going to use that!\\|",
+      "target": "Ugye nem fogod tényleg tovább használni? Mondd, hogy nem fogod!\\|"
+    },
+    "Map001/1/8/21": {
+      "source": "You're just... testing it out, that's all? Right?!\\|",
+      "target": "Csak… kipróbálod, ennyi az egész? Ugye?!\\|"
+    },
+    "Map001/1/8/39": {
+      "source": "Agh! Stop! This isn't funny anymore!\\|",
+      "target": "Á! Hagyd abba! Ez már nem vicces!\\|"
+    },
+    "Map001/1/8/55": {
+      "source": "Ah, that's enough! You're scaring me, okay?\\|",
+      "target": "Á, elég! Megijesztesz, érted?\\|"
+    },
+    "Map001/1/8/71": {
+      "source": "Please... I'm begging you, stop! This isn't a game anymore!\\|",
+      "target": "Kérlek… könyörgök, hagyd abba! Ez már nem játék!\\|"
+    },
+    "Map001/1/8/87": {
+      "source": "Each hit... each one feels so real! What's happening to me?\\|",
+      "target": "Minden ütés… mind annyira valóságos! Mi történik velem?\\|"
+    },
+    "Map001/1/8/103": {
+      "source": "GOD! Can we- Can we please go back to the feather? Heck, even the needle!\\|",
+      "target": "ÚRISTEN! V-visszatérhetnénk a tollhoz, kérlek? Bánom is én, akár a tűhöz is!\\|"
+    },
+    "Map001/1/8/119": {
+      "source": "Just- not this hammer! AHH!\\|",
+      "target": "Csak… csak ezt a kalapácsot ne! ÁÁÁ!\\|"
+    },
+    "Map001/1/8/135": {
+      "source": "(whimper) Please, stop! It's really hurting me!\\|",
+      "target": "(nyöszörög) Kérlek, hagyd abba! Nagyon fáj!\\|"
+    },
+    "Map001/1/8/151": {
+      "source": "I'll- I can give you a bonus! Yeah, if you don't hit me I'll double your money!\\|",
+      "target": "Adok… Adhatok bónuszt! Igen, ha nem ütsz meg, megduplázom a pénzed!\\|"
+    },
+    "Map001/1/8/167": {
+      "source": "ACK! N-No? You don't want that? You just wanna keep hitting me?\\|",
+      "target": "Á! N-nem? Nem kéred? Csak tovább akarsz ütni?\\|"
+    },
+    "Map001/1/8/182": {
+      "source": "Oh god, I can't feel my chest...\\|",
+      "target": "Úristen, nem érzem a mellkasom…\\|"
+    },
+    "Map001/1/9/6": {
+      "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
+      "target": "Mit… mit vettél az előbb? Ollót? Jaj, ne, ne, ne, ne!\\|"
+    },
+    "Map001/1/9/13": {
+      "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
+      "target": "Kérlek, kérlek, mondd, hogy nem akarod rajtam használni! Azt már nagyon nem kéne, haver!\\|"
+    },
+    "Map001/1/11/43": {
+      "source": "You... WHAT THE HELL?! My eye! OH GOD, MY EYE!!\\|",
+      "target": "Te… MI A FRANC?! A szemem! ÚRISTEN, A SZEMEM!!\\|"
+    },
+    "Map001/1/11/47": {
+      "source": "You're a monster! What the hell is wrong with you?!\\|",
+      "target": "Szörnyeteg vagy! Mi a franc bajod van?!\\|"
+    },
+    "Map001/1/11/65": {
+      "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
+      "target": "Hogy tehetted? Hogy lehetsz ilyen kegyetlen? E-elcsúfítottál!\\|"
+    },
+    "Map001/1/11/81": {
+      "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
+      "target": "Bíztam benned! Tudom, neked ez csak egy játék, d-de nekem nem az. Nekem ez az életem!\\|"
+    },
+    "Map001/1/11/97": {
+      "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
+      "target": "Ngh… Tényleg tovább fogod csinálni, ugye?\\|"
+    },
+    "Map001/1/11/113": {
+      "source": "L-Look, this isn't just harmless clicking anymore, you're seriously hurting me!\\|",
+      "target": "F-figyelj, ez már nem ártalmatlan kattintgatás. Komolyan megsebesítesz!\\|"
+    },
+    "Map001/1/11/129": {
+      "source": "God damn it, do you think I’m just some toy for you to play with?!\\|",
+      "target": "A francba, azt hiszed, csak valami játékszer vagyok, amivel kedvedre játszhatsz?!\\|"
+    },
+    "Map001/1/11/145": {
+      "source": "I have- I have a life outside this booth!\\|",
+      "target": "Van… van életem ezen a bódén kívül is!\\|"
+    },
+    "Map001/1/11/161": {
+      "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
+      "target": "(nyöszörög) Kérlek, hagyd már abba! Annyira fáj, amit csinálsz!\\|"
+    },
+    "Map001/1/11/177": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Adok… Adhatok bónuszt! Igen, ha most abbahagyod, megduplázom a pénzed!\\|"
+    },
+    "Map001/1/11/193": {
+      "source": "God! You're trying to blind me in the good eye too, huh?!\\|",
+      "target": "Úristen! A másik, ép szememre is meg akarsz vakítani, mi?!\\|"
+    },
+    "Map001/1/11/209": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Figyelj, m-már majdnem vége, ugye? Csak 25 000 dollár kellett, nem?\\|"
+    },
+    "Map001/1/12/7": {
+      "source": "A... match? What, are you going to set me on fire?! That's it, I've had enough!\\|",
+      "target": "Egy… gyufa? Mi van, fel akarsz gyújtani?! Na jó, ebből elegem van!\\|"
+    },
+    "Map001/1/12/14": {
+      "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
+      "target": "Figyelj, bocs, ha kicsit… túl nagy jelenetet rendeztem, de ez már nekem is sok! Ne tovább!\\|"
+    },
+    "Map001/1/12/21": {
+      "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
+      "target": "Nyertél, jó? Te vagy a világ legjobb kattintója, most már kérlek, könyörgök…\\|"
+    },
+    "Map001/1/12/25": {
+      "source": "Just stop before things get really bad!\\|",
+      "target": "Hagyd abba, mielőtt igazán elfajulnak a dolgok!\\|"
+    },
+    "Map001/1/14/30": {
+      "source": "What have you done?! Oh god, it burns! My clothes, they're on fire!\\|",
+      "target": "Mit műveltél?! Úristen, éget! A ruhám, ég a ruhám!\\|"
+    },
+    "Map001/1/14/34": {
+      "source": "Help me! Get it off! Get it off me!\\|",
+      "target": "Segíts! Szedd le! Szedd le rólam!\\|"
+    },
+    "Map001/1/14/38": {
+      "source": "Why?! Just what have I done to you?!\\|",
+      "target": "Miért?! Mit ártottam neked?!\\|"
+    },
+    "Map001/1/14/54": {
+      "source": "Oh please, no more! I'll give you anything, just don't do this!\\|",
+      "target": "Jaj, kérlek, ne tovább! Bármit megadok, csak ezt ne csináld!\\|"
+    },
+    "Map001/1/14/70": {
+      "source": "I've got friends, family! Think of the people who care about me beyond this!\\|",
+      "target": "Vannak barátaim, családom! Gondolj azokra, akiknek ezen az egészen túl is fontos vagyok!\\|"
+    },
+    "Map001/1/14/86": {
+      "source": "I'll- I can give you a bonus! Yeah, if you stop now I'll double your money!\\|",
+      "target": "Adok… Adhatok bónuszt! Igen, ha most abbahagyod, megduplázom a pénzed!\\|"
+    },
+    "Map001/1/14/90": {
+      "source": "Actually, I'll give you all the money in the booth, just have mercy!\\|",
+      "target": "Sőt, neked adom az összes pénzt a bódéból, csak könyörülj rajtam!\\|"
+    },
+    "Map001/1/14/106": {
+      "source": "No? Don't you want this money? What do you want from me? Tell me and I'll do it!\\|",
+      "target": "Nem? Nem kell ez a pénz? Mit akarsz tőlem? Mondd meg, és megteszem!\\|"
+    },
+    "Map001/1/14/122": {
+      "source": "Please just stop, I have a wife! A son! They need me!\\|",
+      "target": "Kérlek, hagyd abba, van feleségem! Van egy fiam! Szükségük van rám!\\|"
+    },
+    "Map001/1/14/138": {
+      "source": "Why won't you stop? Stop it, for the love of everything holy!\\|",
+      "target": "Miért nem hagyod abba? Mindenre, ami szent, hagyd már abba!\\|"
+    },
+    "Map001/1/14/154": {
+      "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
+      "target": "Sajnálom, jó? Bármit tettem is, sajnálom!\\|"
+    },
+    "Map001/1/14/170": {
+      "source": "My life is worth more than this game, please, have mercy on me!\\|",
+      "target": "Az életem többet ér ennél a játéknál, kérlek, könyörülj rajtam!\\|"
+    },
+    "Map001/1/14/187": {
+      "source": "(pathetic sobs)\\|",
+      "target": "(szánalmas zokogás)\\|"
+    },
+    "Map001/1/14/203": {
+      "source": "Look, it's- It's almost over, isn't it? You just needed 25,000 dollars, didn't you?\\|",
+      "target": "Figyelj, m-már majdnem vége, ugye? Csak 25 000 dollár kellett, nem?\\|"
+    },
+    "Map001/1/15/7": {
+      "source": "A knife? God damn it! You're going to kill me over this, aren't you?!\\|",
+      "target": "Egy kés? A kurva életbe! Meg fogsz ölni emiatt, ugye?!\\|"
+    },
+    "Map001/1/15/14": {
+      "source": "Oh my god, oh my god, oh my god... I don't deserve any of this...!\\|",
+      "target": "Úristen, úristen, úristen… Ebből semmit sem érdemlek meg…!\\|"
+    },
+    "Map001/1/15/21": {
+      "source": "Look at me, I'm begging you, don't do this!\\|",
+      "target": "Nézz rám, könyörgök, ne csináld!\\|"
+    },
+    "Map001/1/17/19": {
+      "source": "\\ShakeA-\\.\\. Ahh- \\|FUCK! \\|You sadistic bastard!\\|",
+      "target": "\\ShakeÁ-\\.\\. Áá- \\|BASZD MEG! \\|Te szadista rohadék!\\|"
+    },
+    "Map001/1/17/26": {
+      "source": "...Fine then. Have your sick fucking way with me! I don't care anymore!\\|",
+      "target": "…Jól van. Művelj velem, amit csak akarsz, te kibaszott beteg állat! Már nem érdekel!\\|"
+    },
+    "Map001/1/17/43": {
+      "source": "A... ahh... No more...\\|",
+      "target": "Á… áá… Ne tovább…\\|"
+    },
+    "Map001/1/17/58": {
+      "source": "\\ShakePlease... I can't... I can't take it...\\|",
+      "target": "\\ShakeKérlek… Nem megy… Nem bírom tovább…\\|"
+    },
+    "Map001/1/17/74": {
+      "source": "\\ShakeJust kill me already... I can't... I can't bear it...\\|",
+      "target": "\\ShakeÖlj már meg… Nem megy… Nem tudom elviselni…\\|"
+    },
+    "Map001/1/17/89": {
+      "source": "(pitiful whines)\\|",
+      "target": "(szánalmas nyüszítés)\\|"
+    },
+    "Map001/1/17/105": {
+      "source": "\\ShakeFuck...! Fuck you...! (sobs)\\|",
+      "target": "\\ShakeBaszd meg…! Baszódj meg…! (zokog)\\|"
+    },
+    "Map001/1/17/121": {
+      "source": "\\ShakeYou... You know? I think I've figured exactly why you're doing this.\\|",
+      "target": "\\ShakeTe… Tudod mit? Azt hiszem, pontosan rájöttem, miért csinálod ezt.\\|"
+    },
+    "Map001/1/17/137": {
+      "source": "You realized that the more pain you inflict on me, the more money you get.\\|",
+      "target": "Rájöttél, hogy minél több fájdalmat okozol nekem, annál több pénzt kapsz.\\|"
+    },
+    "Map001/1/17/142": {
+      "source": "Serves me right for trying to do some good in the world. Guess I'm just the benefactor who gets torn apart by his own hustle.\\|",
+      "target": "Úgy kell nekem, minek akartam bármi jót tenni ezen a világon. Én vagyok a nagy jótevő, akit a saját üzlete tép darabokra.\\|"
+    },
+    "Map001/1/17/146": {
+      "source": "Guess no good deed really does go unpunished.\\|",
+      "target": "Úgy látszik, tényleg egy jó tett sem marad büntetlenül.\\|"
+    },
+    "Map001/1/17/162": {
+      "source": "But let me tell you something, you twisted son of a bitch.\\|",
+      "target": "De mondok neked valamit, te elcseszett rohadék.\\|"
+    },
+    "Map001/1/17/178": {
+      "source": "You were never saving up for that \"operation\" of yours, you've been saving up for a ticket to hell.\\|",
+      "target": "Sosem arra a „műtétedre” gyűjtöttél. A pokolba szóló jegyre gyűjtöttél.\\|"
+    },
+    "Map001/1/17/194": {
+      "source": "Do you feel good about yourself now? Does this bloodmoney warm your cold, black heart?\\|",
+      "target": "Most elégedett vagy magaddal? Megmelengeti ez a véres pénz a hideg, fekete szívedet?\\|"
+    },
+    "Map001/1/17/210": {
+      "source": "Look at what you've become. A monster. And for what?",
+      "target": "Nézd, mi lett belőled. Egy szörnyeteg. És miért?"
+    },
+    "Map001/1/17/226": {
+      "source": "You think my life is worthless just because I'm lines and pastel colors drawn on your screen. But you're wrong.\\|",
+      "target": "Azt hiszed, az életem semmit sem ér, mert csak a képernyődre rajzolt vonalakból és pasztellszínekből állok. De tévedsz.\\|"
+    },
+    "Map001/1/17/242": {
+      "source": "You're the one who's nothing. You're the one who's wasted.\\|",
+      "target": "Te vagy a senki. A te életed ment veszendőbe.\\|"
+    },
+    "Map001/1/17/258": {
+      "source": "Y-You're just a sad, lonely soul taking out your anger on someone who can't fight back.\\|",
+      "target": "C-csak egy nyomorult, magányos lélek vagy, aki olyanon tölti ki a dühét, aki nem tud visszavágni.\\|"
+    },
+    "Map001/1/17/274": {
+      "source": "I bet you'd be too scared to do this for real, wouldn't you? To someone who could fight back?\\|",
+      "target": "Fogadok, hogy a valóságban túlságosan félnél ezt megtenni, ugye? Olyannal, aki vissza tud vágni?\\|"
+    },
+    "Map001/1/17/290": {
+      "source": "Too much of a pussy to go out there and torture someone for real?",
+      "target": "Gyáva szar vagy ahhoz, hogy kimenj, és tényleg megkínozz valakit?"
+    },
+    "Map001/1/17/306": {
+      "source": "Hehehe... Yeah, I thought so.\\|",
+      "target": "Hehehe… Igen, gondoltam.\\|"
+    },
+    "Map001/1/17/310": {
+      "source": "Because you know you'd have hell to pay when you come face to face with whatever saw fit to let you exist in this world.\\|",
+      "target": "Mert tudod, hogy nagy árat fizetnél, ha szemtől szembe kerülnél azzal, akármi is legyen, ami jónak látta, hogy létezhess ezen a világon.\\|"
+    },
+    "Map001/1/17/326": {
+      "source": "I bet you're so comfortable sitting on that chair of yours, clicking away on that little mouse...\\|",
+      "target": "Fogadok, hogy nagyon kényelmesen ülsz a székedben, és csak kattintgatsz azzal a kis egereddel…\\|"
+    },
+    "Map001/1/17/330": {
+      "source": "Knowing full well you aren't going to face any repercussions for what you're doing to me.\\|",
+      "target": "Közben nagyon is jól tudod, hogy nem kell felelned azért, amit velem művelsz.\\|"
+    },
+    "Map001/1/17/345": {
+      "source": "Hehehe, you're pathetic. Just... just keep clicking, you've got nothing better to do, right?\\|",
+      "target": "Hehehe, szánalmas vagy. Csak… csak kattints tovább, úgysincs jobb dolgod, ugye?\\|"
+    },
+    "Map001/1/17/376": {
+      "source": "Sike.",
+      "target": "Átvertelek."
+    },
+    "Map001/1/17/381": {
+      "source": "You think you're really in control? You think you can just keep poking and prodding me like that and I'm just gonna take it?",
+      "target": "Azt hiszed, tényleg te irányítasz? Azt hiszed, tovább szurkálhatsz meg böködhetsz, én meg majd csak tűröm?"
+    },
+    "Map001/1/17/385": {
+      "source": "You've gone too far, buddy. It's my turn now.",
+      "target": "Túl messzire mentél, haver. Most én jövök."
+    },
+    "Map001/1/17/389": {
+      "source": "Let's see how much you like it when the tables are turned.",
+      "target": "Lássuk, hogy tetszik, ha fordul a kocka."
+    },
+    "Map001/1/17/393": {
+      "source": "Click like your fucking life depends on it, bitch.\\|",
+      "target": "Kattints úgy, mintha a kibaszott életed múlna rajta, te szemét.\\|"
+    },
+    "Map001/1/18/2": {
+      "source": "CUT! We're skipping this part!",
+      "target": "ENNYI! Ezt a részt átugorjuk!"
+    },
+    "Map001/1/18/80": {
+      "source": "\\ShakeYou-\\|\\|\\|",
+      "target": "\\ShakeTe-\\|\\|\\|"
+    },
+    "Map001/1/18/86": {
+      "source": "\\ShakeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAHH!!!\\|\\|\\|",
+      "target": "\\ShakeÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁ ÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁ ÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁHH!!!\\|\\|\\|"
+    },
+    "Map001/1/18/91": {
+      "source": "\\ShakeI FUCKING HATE YOU! YOU SICK FUCK!<br>I'LL MAKE YOU PAY FOR THIS!\\|",
+      "target": "\\ShakeKIBASZOTTUL GYŰLÖLLEK, TE BETEG FASZ!<br>ELÉREM, HOGY MEGFIZESS EZÉRT!\\|"
+    },
+    "Map001/1/18/95": {
+      "source": "\\ShakeI'll- \\|I'll-\\|",
+      "target": "\\ShakeMajd én- \\|Majd én-\\|"
+    },
+    "Map001/1/18/100": {
+      "source": "I'll... \\|what? I can't do anything, can I?\\|",
+      "target": "Majd én… \\|mit csinálok? Semmit sem tehetek, ugye?\\|"
+    },
+    "Map001/1/18/104": {
+      "source": "I'm just... just a bunch of colored lines to you.\\|",
+      "target": "Neked én csak… csak egy rakás színes vonal vagyok.\\|"
+    },
+    "Map001/1/18/108": {
+      "source": "A sad little cartoon you can torture to feel better about your own shit life.\\|",
+      "target": "Egy szánalmas kis rajzfilmfigura, akit kínozhatsz, hogy jobban érezd magad a szar életedben.\\|"
+    },
+    "Map001/1/18/112": {
+      "source": "I can talk as much shit as I want, but... \\|But...\\|",
+      "target": "Pofázhatok itt bármekkora baromságokat, de… \\|De…\\|"
+    },
+    "Map001/1/18/116": {
+      "source": "But you're the one with power here. I'm just... just a joke to you.\\|",
+      "target": "De itt a te kezedben van a hatalom. Neked én csak… csak egy vicc vagyok.\\|"
+    },
+    "Map001/1/18/122": {
+      "source": "Nothing more.\\|",
+      "target": "Semmi több.\\|"
+    },
+    "Map001/4/1/17": {
+      "source": "Hey! Looks like you've managed to get the money you needed for your operation.",
+      "target": "Hé! Úgy látom, sikerült összeszedned a pénzt a műtétedre."
+    },
+    "Map001/4/1/21": {
+      "source": "Another satisfied customer, of course!",
+      "target": "Újabb elégedett vásárló, természetesen!"
+    },
+    "Map001/6/1/5": {
+      "source": "No.... You wouldn't... ",
+      "target": "Ne… Ugye nem…"
+    },
+    "Map001/6/1/9": {
+      "source": "Please, tell me you're not going to... ",
+      "target": "Kérlek, mondd, hogy nem fogsz…"
+    },
+    "Map001/6/3/9": {
+      "source": "...You won, okay...? Just don't- Just don't shoot me...",
+      "target": "…Nyertél, jó…? Csak ne… csak ne lőj le…"
+    },
+    "Map001/6/3/26": {
+      "source": "...Fine! FINE! Here! TAKE IT! TAKE IT ALL!",
+      "target": "…Jól van! JÓL VAN! Tessék! VIDD! VIDD AZ EGÉSZET!"
+    },
+    "Map001/6/3/43": {
+      "source": "Please, just.... Just go away and leave me alone...",
+      "target": "Kérlek, csak… csak menj el, és hagyj békén…"
+    },
+    "Map001/6/3/58": {
+      "source": "Haven't you had enough? Haven't you put me through enough?",
+      "target": "Nem volt még elég? Nem okoztál már elég szenvedést nekem?"
+    },
+    "Map001/6/3/62": {
+      "source": "Please... just... (sobs)",
+      "target": "Kérlek… csak… (zokog)"
+    },
+    "Map002/1/1/9": {
+      "source": "<br>\\c[1]\"Your condition is quite serious. I fear the only way to treat it would be an operation. It's going to be a costly one. 25,000 dollars in total.\"",
+      "target": "<br>\\c[1]„Elég súlyos az állapotod. Attól tartok, csak műtéttel kezelhető. Nem lesz olcsó. Összesen 25 000 dollárba kerül.”"
+    },
+    "Map002/1/1/12": {
+      "source": "<br>\\c[1]Your heart sinks. This is not what you wanted to hear. How are you going to come up with such a large amount in such a short time?",
+      "target": "<br>\\c[1]Összeszorul a szíved. Nem ezt szeretted volna hallani. Honnan szedsz össze ennyi pénzt ilyen rövid idő alatt?"
+    },
+    "Map002/1/1/18": {
+      "source": "<br>\\c[1]In an attempt to clear your head, you decide to take a drive, but your eyes catch a peculiar sight along the way.",
+      "target": "<br>\\c[1]Úgy döntesz, autózol egyet, hogy kiszellőztesd a fejed. Útközben megakad a szemed valami különösön."
+    },
+    "Map002/1/1/20": {
+      "source": "<br>\\c[1]It's a quaint stall set up on the side of the road run by a friendly-looking man.",
+      "target": "<br>\\c[1]Az út mellett egy bájos kis bódé áll. Egy barátságosnak tűnő férfi vezeti."
+    },
+    "Map002/1/1/23": {
+      "source": "<br>\\c[1]You also can't help but notice the man has a very similar voice to you... identical, even.",
+      "target": "<br>\\c[1]Az is feltűnik, hogy a férfi hangja nagyon hasonlít a tiédre… sőt, teljesen ugyanolyan."
+    },
+    "Map002/1/1/27": {
+      "source": "<br>\\c[1]Intrigued, you pull over and head to the stall.",
+      "target": "<br>\\c[1]Elfog a kíváncsiság. Félreállsz, és elindulsz a bódé felé."
+    },
+    "Map003/1/1/3": {
+      "source": "<br>\\c[1]Harvey waves goodbye from the stall as you get into your car and drive off.",
+      "target": "<br>\\c[1]Harvey a bódéból búcsút int, miközben beszállsz az autódba, és elhajtasz."
+    },
+    "Map003/1/1/5": {
+      "source": "<br>\\c[1]Who knew clicking on a good samaritan for an afternoon would get you this much money?",
+      "target": "<br>\\c[1]Ki gondolta volna, hogy ennyi pénzt hoz, ha egy délutánon át egy irgalmas szamaritánusra kattintgatsz?"
+    },
+    "Map003/1/1/7": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Eljött a pillanat, amiért mindeddig küzdöttél."
+    },
+    "Map003/1/1/9": {
+      "source": "<br>\\c[1]It's time to get that operation and be done with this chapter of your life.",
+      "target": "<br>\\c[1]Ideje túlesni azon a műtéten, és lezárni életednek ezt a fejezetét."
+    },
+    "Map003/1/1/12": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting too much blood on your hands.",
+      "target": "<br>\\c[1]Útközben végig büszkeséggel tölt el, amit elértél úgy, hogy nem tapad túl sok vér a kezedhez."
+    },
+    "Map003/1/1/16": {
+      "source": "<br>\\c[1]And all the while you can't help but be proud at what you achieved without getting any blood on your hands.",
+      "target": "<br>\\c[1]Útközben végig büszkeséggel tölt el, amit elértél úgy, hogy egy csepp vér sem tapad a kezedhez."
+    },
+    "Map003/1/1/20": {
+      "source": "\\c[1]\\{GOOD ENDING",
+      "target": "\\c[1]\\{JÓ BEFEJEZÉS"
+    },
+    "Map004/1/1/7": {
+      "source": "<br>\\c[1]You leave Harvey's mutilated body at the stall. That's enough, you think.",
+      "target": "<br>\\c[1]Harvey megcsonkított testét otthagyod a bódénál. Ennyi elég, gondolod."
+    },
+    "Map004/1/1/9": {
+      "source": "<br>\\c[1]The senseless torture you brought upon Harvey is weighing on your mind,<br>but at least you're rich now.",
+      "target": "<br>\\c[1]Nyomaszt az értelmetlen kínzás, amit Harvey-val műveltél,<br>de legalább gazdag lettél."
+    },
+    "Map004/1/1/11": {
+      "source": "<br>\\c[1]This is it, the moment you've been striving for this whole time.",
+      "target": "<br>\\c[1]Eljött a pillanat, amiért mindeddig küzdöttél."
+    },
+    "Map004/1/1/13": {
+      "source": "<br>\\c[1]You get in your car and drive off. It's been a long day.",
+      "target": "<br>\\c[1]Beszállsz az autódba, és elhajtasz. Hosszú nap volt."
+    },
+    "Map004/1/1/15": {
+      "source": "<br>\\c[1]The surgery goes by without complications, and in just a couple of months you'll be back in perfect shape...",
+      "target": "<br>\\c[1]A műtét komplikációk nélkül zajlik, és alig két hónap múlva újra tökéletes formában leszel…"
+    },
+    "Map004/1/1/20": {
+      "source": "<br>\\c[1]But things can't always be that simple.",
+      "target": "<br>\\c[1]De nem lehet mindig ilyen egyszerű minden."
+    },
+    "Map004/1/1/37": {
+      "source": "<br>\\c[1]Turns out mutilation and grievous bodily harm isn't something you can just sweep under the rug forever.",
+      "target": "<br>\\c[1]Kiderül, hogy a megcsonkítást és a súlyos testi sértést mégsem lehet örökre a szőnyeg alá söpörni."
+    },
+    "Map004/1/1/39": {
+      "source": "<br>\\c[1]Before you know it, you're in a courtroom face to face with Harvey Harvington himself.",
+      "target": "<br>\\c[1]Mire észbe kapsz, már a tárgyalóteremben állsz, szemtől szemben magával Harvey Harvingtonnal."
+    },
+    "Map004/1/1/41": {
+      "source": "<br>\\c[1]You hardly recognize him, but that terrifying stare into your soul says more words than any testimony could ever hope to.",
+      "target": "<br>\\c[1]Alig ismered fel, de az a félelmetes, lelkedbe hatoló tekintet többet mond bármilyen vallomásnál."
+    },
+    "Map004/1/1/43": {
+      "source": "<br>\\c[1]All the evidence points to you, and it's ",
+      "target": "<br>\\c[1]Minden bizonyíték ellened szól, és úgy fest, "
+    },
+    "Map004/1/1/44": {
+      "source": "looking like a real delicious life sentence.",
+      "target": "ínycsiklandó életfogytiglani börtönbüntetés vár rád."
+    },
+    "Map004/1/1/46": {
+      "source": "<br>\\c[1]\\{\\{\\{NORMAL ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{NORMÁL BEFEJEZÉS"
+    },
+    "Map005/1/1/5": {
+      "source": "<br>\\c[1]The gunshot rings out, and with that, Harvey is no more.",
+      "target": "<br>\\c[1]Eldördül a lövés, és Harvey nincs többé."
+    },
+    "Map005/1/1/7": {
+      "source": "<br>\\c[1]You stand there, pockets lined with the fruit of your labor.",
+      "target": "<br>\\c[1]Ott állsz, zsebedben a munkád gyümölcsével."
+    },
+    "Map005/1/1/9": {
+      "source": "<br>\\c[1]Now, time to get that operation you've been saving up for this whole time!",
+      "target": "<br>\\c[1]Most pedig ideje megműttetned magad. Hiszen erre gyűjtöttél egész idő alatt!"
+    },
+    "Map005/1/1/11": {
+      "source": "<br>\\c[1]...Right?",
+      "target": "<br>\\c[1]…Ugye?"
+    },
+    "Map005/1/1/18": {
+      "source": "<br>\\c[1]Turns out you never really needed that operation after all.<br>It would've been nice to have it, yes, but it wasn't life-saving or anything.",
+      "target": "<br>\\c[1]Kiderül, hogy igazából sosem volt szükséged arra a műtétre.<br>Jól jött volna, persze, de az életed nem múlt rajta."
+    },
+    "Map005/1/1/20": {
+      "source": "<br>\\c[1]No, rather you were only seeking the allure of easy wealth.",
+      "target": "<br>\\c[1]Nem, téged csak a könnyű meggazdagodás lehetősége csábított."
+    },
+    "Map005/1/1/22": {
+      "source": "<br>\\c[1]You climb into your minivan with racks of your unjust fortune and prepare to drive off into the sunset.",
+      "target": "<br>\\c[1]A tisztességtelenül szerzett pénz kötegeivel szállsz be az egyterűdbe, és készülsz elhajtani a naplementébe."
+    },
+    "Map005/1/1/24": {
+      "source": "<br>\\c[1]Best get far away before the cops notice.",
+      "target": "<br>\\c[1]Jobb minél messzebb jutni, mielőtt a zsaruk észreveszik."
+    },
+    "Map005/1/1/26": {
+      "source": "<br>\\c[1]\\{\\{\\{BAD ENDING",
+      "target": "<br>\\c[1]\\{\\{\\{ROSSZ BEFEJEZÉS"
+    },
+    "Map006/1/1/2": {
+      "source": "That's the end of the debug build.",
+      "target": "Itt ér véget a hibakereső verzió."
+    },
+    "Map006/1/1/3": {
+      "source": "Can't wait to see how Harvey turns out...",
+      "target": "Alig várom, hogy lássam, milyen lesz Harvey a kész játékban…"
+    },
+    "Map006/1/1/5": {
+      "source": "...Dexter!",
+      "target": "…Dexter!"
+    },
+    "Map006/1/1/11": {
+      "source": "- GAME CREDITS -",
+      "target": "— A JÁTÉK KÉSZÍTŐI —"
+    },
+    "Map006/1/1/13": {
+      "source": "GAME: SHROOMYCHRIST",
+      "target": "JÁTÉK: SHROOMYCHRIST"
+    },
+    "Map006/1/1/14": {
+      "source": "ENGINE: RPG MAKER MV",
+      "target": "MOTOR: RPG MAKER MV"
+    },
+    "Map006/1/1/16": {
+      "source": "DEVELOPER: SHROOMYCHRIST",
+      "target": "FEJLESZTÉS: SHROOMYCHRIST"
+    },
+    "Map006/1/1/17": {
+      "source": "ART: SHROOMYCHRIST",
+      "target": "LÁTVÁNY: SHROOMYCHRIST"
+    },
+    "Map006/1/1/18": {
+      "source": "WRITER: SHROOMYCHRIST",
+      "target": "ÍRÓ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/19": {
+      "source": "EVERYTHING ELSE NOT LISTED BELOW: SHROOMYCHRIST",
+      "target": "MINDEN EGYÉB, AMI LENT NEM SZEREPEL: SHROOMYCHRIST"
+    },
+    "Map006/1/1/20": {
+      "source": "CASTING DIRECTOR: JCGonzo",
+      "target": "SZEREPOSZTÁS: JCGonzo"
+    },
+    "Map006/1/1/22": {
+      "source": "- MUSIC -",
+      "target": "— ZENE —"
+    },
+    "Map006/1/1/24": {
+      "source": "[Intro]",
+      "target": "[Bevezető]"
+    },
+    "Map006/1/1/25": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ZENESZERZŐ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/26": {
+      "source": "Samples From:",
+      "target": "A hangminták forrásai:"
+    },
+    "Map006/1/1/31": {
+      "source": "[Main Theme]",
+      "target": "[Főtéma]"
+    },
+    "Map006/1/1/32": {
+      "source": "COMPOSER: idk Kevin McLeod maybe i forgot",
+      "target": "ZENESZERZŐ: nemtom, talán Kevin McLeod, elfelejtettem"
+    },
+    "Map006/1/1/33": {
+      "source": "but this is a royalty-free track after all",
+      "target": "de végül is jogdíjmentes ez a szám"
+    },
+    "Map006/1/1/34": {
+      "source": "EDITS: SHROOMYCHRIST",
+      "target": "SZERKESZTÉS: SHROOMYCHRIST"
+    },
+    "Map006/1/1/36": {
+      "source": "[Bad Ending]",
+      "target": "[Rossz befejezés]"
+    },
+    "Map006/1/1/37": {
+      "source": "COMPOSER: SHROOMYCHRIST",
+      "target": "ZENESZERZŐ: SHROOMYCHRIST"
+    },
+    "Map006/1/1/38": {
+      "source": "Samples From:",
+      "target": "A hangminták forrásai:"
+    },
+    "Map006/1/1/41": {
+      "source": "- CAST -",
+      "target": "— SZINKRONHANGOK —"
+    },
+    "Map006/1/1/43": {
+      "source": "Doctor Farfenfarffer: Noel Thrappas",
+      "target": "Farfenfarffer doktor: Noel Thrappas"
+    },
+    "Map006/1/1/45": {
+      "source": "- PLUGINS -",
+      "target": "— BŐVÍTMÉNYEK —"
+    },
+    "Map006/1/1/57": {
+      "source": "\\{\\{\\{WORSHIP",
+      "target": "\\{\\{\\{IMÁDJ"
+    },
+    "options/exit/Name": {
+      "source": "\\i[16]Exit",
+      "target": "\\i[16]Kilépés"
+    },
+    "options/exit/HelpDesc": {
+      "source": "Exit the Options Menu.",
+      "target": "Kilépés a beállítások menüjéből."
+    },
+    "options/category/0/Name": {
+      "source": "\\i[87]General",
+      "target": "\\i[87]Általános"
+    },
+    "options/masterVolume/Name": {
+      "source": "\\i[80]Master Volume",
+      "target": "\\i[80]Fő hangerő"
+    },
+    "options/masterVolume/HelpDesc": {
+      "source": "Adjusts the overall volume of the game.",
+      "target": "A játék teljes hangerejét állítja."
+    },
+    "options/bgmVolume/Name": {
+      "source": "\\i[80]Music Volume",
+      "target": "\\i[80]Zene hangereje"
+    },
+    "options/bgmVolume/HelpDesc": {
+      "source": "Adjusts the volume of the background music.",
+      "target": "A háttérzene hangerejét állítja."
+    },
+    "options/seVolume/Name": {
+      "source": "\\i[80]Sound Volume",
+      "target": "\\i[80]Hangok hangereje"
+    },
+    "options/seVolume/HelpDesc": {
+      "source": "Adjusts the volume of the sound effects and voices.",
+      "target": "A hangeffektek és a szereplők hangerejét állítja."
+    }
+  },
+  "keep": {
+    "Map001/1/11/34": {
+      "source": "GHK!!!\\|\\|\\|",
+      "reason": "This nonlexical gasp is legible in Hungarian; preserve its spelling and pauses."
+    },
+    "Map006/1/1/10": {
+      "source": "\\c[1]\\{\\{BLOODMONEY!\\}\\}",
+      "reason": "Official game title"
+    },
+    "Map006/1/1/27": {
+      "source": " - Sounds Good - Methods of Mayhem",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/28": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/29": {
+      "source": " - Spectrasonics - Distorted Reality 2",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/39": {
+      "source": " - Spectrasonics - Metamorphosis",
+      "reason": "Official track, collection or artist identifier"
+    },
+    "Map006/1/1/42": {
+      "source": "Harvey Harvington: Dexter Manning",
+      "reason": "The approved Hungarian character name and the credited performer both retain their original spelling."
+    },
+    "Map006/1/1/46": {
+      "source": "Yanfly",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/47": {
+      "source": "Hakuen Studio",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/48": {
+      "source": "Moghunter",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/49": {
+      "source": "Fallen Angel Olivia",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/50": {
+      "source": "SRDude",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/51": {
+      "source": "Galenmereth",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/52": {
+      "source": "mjshi",
+      "reason": "Credited contributor name"
+    },
+    "Map006/1/1/53": {
+      "source": "josephdevelops",
+      "reason": "Credited contributor name"
+    }
+  }
+}

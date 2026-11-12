@@ -503,16 +503,41 @@ Runtime receipt `dist/probe.MekknGN6/probe-result.json`, SHA-256
 `7d34a11ee660c321c9076d93e0e2f131074973c2eb76933659ef96a624a3c3c7`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=sr tests/run-crossOver-probe.command`.
 
-Hungarian (`hu`) has a complete working draft in `dist/hu-author-baseline.json`
-with 199 translations and 15 preserved strings, SHA-256
-`e02aff46f5a4a2602ad782bf65b8372a3fd92f777fdcf3afa4e569d031d71fb6`.
+Hungarian (`hu`) passed editorial review, packaging, and runtime checks
+with 199 translations and 15 preserved strings.
 The approved glossary layer SHA-256 is
 `c584f4b870e3d87c13cdf4a4b73224463daecb4125a5bf2fd3589e3a1f07fb1e`.
+Independent reviewer `hungarian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdde-d2cc-7a41-9a1a-8f139259e141`) reviewed the
+[214-ID closure](review/hu-c01.json) and passed the
+[13-ID correction delta](review/hu-c02.json), including two corrections.
+The pack retains the four nonbreaking money amounts, both offer conditions,
+and the one-space courtroom join.
+
+Build `dist/hu-bf14b8a990434b57`, pack SHA-256
+`bcd82c4dc3dbfe7285d6be50ded1bf11b1f1fa37ee6d18ec8af5a5946ec2b8d3`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover
+all 84 used code points, and CrossOver loaded the ellipsis mapping.
+The first runtime check compared the courtroom join before removing the
+punctuation plugin's invisible wait after a comma. The corrected check
+passed on the same pack. A pinned-plugin comparison also rejected
+missing and double spaces. CrossOver rendered 168 dialogue rows and nine
+shaking groups without overflow, extra pages, or drawing-order errors.
+The intro advanced, settings and help displayed, and credits scrolled.
+All eight patched files match the tested game.
+Runtime receipt `dist/probe.sjEawWeB/probe-result.json`, SHA-256
+`7063ba8be61338650c1151be00194e038b204c164032aa31e41b590df9870469`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=hu tests/run-crossOver-probe.command`.
+
+Greek (`el`) has a complete working draft in `dist/el-author-baseline.json`
+with 201 translations and 13 preserved strings, SHA-256
+`51e71a416027d3d768aa5186f06455511d891ff388517f0fc2243ed791946a6c`.
+The approved glossary layer SHA-256 is
+`0bdc2b3a204462bfd1e39f9163d52753282d3976b148da88c3dad24c3c08dd8f`.
 The draft passed in-memory reinsertion and protected-value comparison.
-Its font profile routes extended Latin and the ellipsis to M+ 1m. All
-84 used code points are covered, and the other bundled profile outputs
-matched existing verified builds byte for byte. Next is the Hungarian
-author audit, independent review, and CrossOver verification.
+The Greek profile routes Greek characters and the ellipsis to M+ 1m.
+All 125 used code points are covered. Next is the Greek author audit,
+independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no

@@ -87,7 +87,8 @@
                                 throw new Error("Message " + id + ": " + error.message, { cause: error });
                             }
                             if (map === 4 && lines.length === 2) {
-                                const rendered = message._textState.text;
+                                // The punctuation plugin inserts invisible waits after commas.
+                                const rendered = message._textState.text.replace(/\x1b\./g, "");
                                 if (!(cjk ? rendered.replace(/\n/g, "") : rendered).includes(courtBoundary)) {
                                     throw new Error("The courtroom fragments did not join as authored");
                                 }
