@@ -2,7 +2,9 @@
 import copy
 import os
 from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 from zipfile import ZipFile
 
 import localize
@@ -89,6 +91,39 @@ class LocalizeTests(unittest.TestCase):
     def test_duplicate_pack_keys_are_rejected(self):
         with self.assertRaisesRegex(ValueError, "Duplicate key"):
             localize.parse('{"entries": {"same": 1, "same": 2}}')
+
+    def test_added_renderer_is_verified(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            archive = root / "test.zip"
+            with ZipFile(archive, "w") as source:
+                source.writestr("Click Me/www/index.html", "original")
+            with ZipFile(archive) as source:
+                name = "www/js/localization/cjk-message.js"
+                patches = {name: b"renderer"}
+                folder = root / "game"
+                self.assertEqual(localize.build(source, folder, patches), 2)
+                self.assertEqual(localize.verify(source, folder, patches), 2)
+                (folder / name).write_bytes(b"tampered")
+                with self.assertRaisesRegex(ValueError, f"Build verification failed: {name}"):
+                    localize.verify(source, folder, patches)
+                with self.assertRaisesRegex(ValueError, "Duplicate build path"):
+                    localize.build_members(source, {"www/INDEX.HTML": b"collision"})
+
+    def test_build_lookup_reuses_only_an_exact_legacy_payload(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            legacy = root / "dist" / "pl-0123456789abcdef"
+            legacy.mkdir(parents=True)
+            (legacy / "text").write_bytes(b"translated")
+            (legacy / "font").write_bytes(b"old")
+            payloads = {"text": b"translated", "font": b"new"}
+            with patch.object(localize, "ROOT", root):
+                target = localize.build_folder("pl", b"pack", payloads)
+                self.assertNotEqual(target, legacy)
+                self.assertEqual(localize.build_folder("pl", b"pack", dict(reversed(list(payloads.items())))), target)
+                (legacy / "font").write_bytes(b"new")
+                self.assertEqual(localize.build_folder("pl", b"pack", payloads), legacy)
 
 
 if __name__ == "__main__":

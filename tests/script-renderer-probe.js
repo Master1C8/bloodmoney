@@ -5,7 +5,8 @@
     const www = path.dirname(process.mainModule.filename);
     const output = path.resolve(www, "..", "probe-result.json");
     const cjkModule = path.join(www, "cjk-message.js");
-    const cjkMode = fs.existsSync(cjkModule);
+    const packagedCjk = fs.existsSync(path.join(www, "js", "plugins", "BLOODMONEYCjk.js"));
+    const cjkMode = packagedCjk || fs.existsSync(cjkModule);
     const samples = {
         latin: "«AV» Příliš žluťoučký; İ ı Ş ğ. 25 000 $",
         greek: "«Άλφα» ΐ ΰ • 25 000 $",
@@ -193,11 +194,29 @@
         const help = new Window_Help(2);
         const scroll = scene._scrollTextWindow;
         $gameSystem._messageWidth = 612;
-        if (cjkMode) {
+        if (packagedCjk) {
+            if (!PluginManager._scripts.includes("BLOODMONEYCjk")) {
+                throw new Error("CJK renderer is missing from the game plugin list");
+            }
+            result.cjkInstallation = "game-plugin";
+            const face = Array.from(document.styleSheets)
+                .find(sheet => sheet.href?.endsWith("/gamefont.css"));
+            const declaration = Array.from(face.cssRules)
+                .find(rule => rule.type === CSSRule.FONT_FACE_RULE &&
+                    rule.style.getPropertyValue("font-family") === "GameFont");
+            const source = declaration.style.getPropertyValue("src");
+            const loaded = await document.fonts.load("28px GameFont", samples.japanese);
+            if (!/NotoSans(?:JP|KR|SC|TC)-Regular\.otf/.test(source) ||
+                loaded.length !== 1 || loaded[0].status !== "loaded") {
+                throw new Error("The packaged GameFont declaration did not load the CJK face");
+            }
+            result.packagedGameFont = source;
+        } else if (cjkMode) {
             const { installCjkMessageWrapping, installCjkStaticWrapping } = require(cjkModule);
             installCjkMessageWrapping(Window_Message, Window_Base, Yanfly.Param);
             installCjkStaticWrapping(Window_Help, Window_Base, Yanfly.Param);
             installCjkStaticWrapping(Window_ScrollText, Window_Base, Yanfly.Param);
+            result.cjkInstallation = "probe";
         }
         result.samples = {};
         const fixtures = cjkMode ? Object.entries(wrapSamples) :

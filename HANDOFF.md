@@ -334,5 +334,20 @@ Runtime receipt `dist/probe.J6JMoRId/probe-result.json`, SHA-256
 `8d84464dbafe401c0c2eb7779669d7320aa2ec546b945e76dd73fa2d90d53a98`.
 Probe source SHA-256 `1b06d8437d29f7564be8a5a5a3ab44374b089c2b3358a5a4ef9783a2798051e1`.
 Hook module SHA-256 `e311a9f57d14a1ac314a2d6150b986966ab66fc84a77ba2772d0077d9136def5`.
-Player packaging, shaking text, and layout of the translated corpus remain
-open.
+
+The packer now supports `fontProfile: "noto-cjk"` for the four locales in
+[the font manifest](renderers/cjk-fonts.json). Stage the selected locale’s
+font and the license at the manifest’s declared directory. Packaging checks
+their SHA-256 values, binds the regional face as `GameFont`, appends
+`BLOODMONEYCjk` to the existing game plugin list, and verifies all 490
+files. A modified added plugin and a case-insensitive path collision were
+both rejected by the verifier.
+
+The packaged CrossOver fixture used the Dutch build as its base, selected
+the Japanese font, and booted the wrapping hook through the game plugin
+list. The generated patch bytes matched that fixture. The probe loaded the
+packaged Japanese `GameFont` declaration and exercised the four regional
+fonts with synthetic dialogue, help, and credits. Runtime receipt
+`dist/probe.cjk-package.fpwnkfzt/probe-result.json`, SHA-256
+`5370171afa7439b423439cf813c758bd24a0f0a07223be578ff50c534238f6a3`.
+Shaking text and checks against the translated CJK corpus remain open.

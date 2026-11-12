@@ -11,6 +11,8 @@ import sys
 import tempfile
 from zipfile import ZipFile
 
+from renderers.cjk_package import CJK_PLUGIN, cjk_resources
+
 ROOT = Path(__file__).resolve().parent
 ARCHIVE_SHA = "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8"
 ZIP_PREFIX = "Click Me/"
@@ -23,7 +25,14 @@ FONT_PROFILES = {
         b'    src: url("mplus-1m-regular.ttf");\n'
         b'    unicode-range: U+0400-045F, U+2026;\n'
         b'}\n'
-    )
+    ),
+    "bundled-latin-extended": (
+        b'\n\n@font-face {\n'
+        b'    font-family: GameFont;\n'
+        b'    src: url("mplus-1m-regular.ttf");\n'
+        b'    unicode-range: U+0100-017F;\n'
+        b'}\n'
+    ),
 }
 PLUGIN_HEADER = re.compile(r"\A(//[^\r\n]*[\r\n]+)*\s*var \$plugins\s*=\s*")
 MAP = re.compile(r"www/data/Map\d{3}\.json\Z")
@@ -226,8 +235,22 @@ def members(z):
     return list(result.values())
 
 
-def verify(z, folder, patches):
+def build_members(z, patches):
     files = members(z)
+    names = {name for name, _ in files}
+    folded = {name.casefold() for name in names}
+    for name in sorted(patches.keys() - names):
+        require(name.startswith("www/") and "\\" not in name
+                and all(part not in ("", ".", "..") for part in name.split("/")),
+                f"Invalid added build path: {name!r}")
+        require(name.casefold() not in folded, f"Duplicate build path: {name}")
+        folded.add(name.casefold())
+        files.append((name, None))
+    return files
+
+
+def verify(z, folder, patches):
+    files = build_members(z, patches)
     require(folder.is_dir() and not folder.is_symlink(), f"Missing or invalid build: {folder}")
     for name, info in files:
         path = folder / name
@@ -244,13 +267,38 @@ def verify(z, folder, patches):
     return len(files)
 
 
+def build_folder(locale, data, patches):
+    key = hashlib.sha256(data)
+    for name, payload in sorted(patches.items()):
+        key.update(b"\0" + name.encode("utf-8") + b"\0" + hashlib.sha256(payload).digest())
+    dist = ROOT / "dist"
+    folder = dist / f"{locale}-{key.hexdigest()[:16]}"
+    if folder.exists() or folder.is_symlink() or not patches:
+        return folder
+
+    # Earlier build names included the packer's source bytes. Reuse an exact
+    # payload at its original location so its local saves and profile stay put.
+    # The caller still verifies the complete archive before using the build.
+    matches = []
+    for candidate in dist.glob(f"{locale}-*"):
+        if (not re.fullmatch(r"[0-9a-f]{16}", candidate.name[len(locale) + 1:])
+                or not candidate.is_dir() or candidate.is_symlink()):
+            continue
+        if all((path := candidate / name).is_file() and not path.is_symlink()
+               and path.resolve() == candidate.resolve() / name
+               and path.read_bytes() == payload for name, payload in patches.items()):
+            matches.append(candidate)
+    require(len(matches) <= 1, f"Multiple matching builds for {locale}: {', '.join(str(p) for p in sorted(matches))}")
+    return matches[0] if matches else folder
+
+
 def build(z, folder, patches):
     require(not folder.exists(), f"Build already exists: {folder}; use verify")
     folder.parent.mkdir(exist_ok=True)
     require(not folder.parent.is_symlink(), "Build parent must not be a symlink")
     with tempfile.TemporaryDirectory(prefix=".staging-", dir=folder.parent) as tmp:
         stage = Path(tmp) / "game"
-        for name, info in members(z):
+        for name, info in build_members(z, patches):
             dest = stage / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             if name in patches:
@@ -262,6 +310,31 @@ def build(z, folder, patches):
         require(not folder.exists(), f"Build already exists: {folder}")
         stage.rename(folder)
     return count
+
+
+def font_patches(z, patches, locale, profile):
+    require(profile is None or profile in FONT_PROFILES or profile == "noto-cjk", "Unknown font profile")
+    if profile is None:
+        return
+    font_css = z.read(ZIP_PREFIX + FONT_CSS)
+    if profile != "noto-cjk":
+        patches[FONT_CSS] = font_css + FONT_PROFILES[profile]
+        return
+
+    patches.update(cjk_resources(ROOT, locale, font_css))
+    plugin_file = patches.get(PLUGIN_FILE)
+    if plugin_file is None:
+        plugin_file = z.read(ZIP_PREFIX + PLUGIN_FILE)
+    plugins, header = options_decode(plugin_file)
+    require(not any(p["name"].casefold() == CJK_PLUGIN.casefold() for p in plugins),
+            f"Existing plugin named {CJK_PLUGIN}")
+    plugins.append({
+        "name": CJK_PLUGIN, "status": True,
+        "description": "CJK text wrapping for BLOODMONEY!", "parameters": {}
+    })
+    encoded = options_encode(plugins, header)
+    require(options_decode(encoded)[0] == plugins, "CJK plugin configuration did not round-trip")
+    patches[PLUGIN_FILE] = encoded
 
 
 def main():
@@ -288,12 +361,8 @@ def main():
             pack = parse(data)
             validate_pack(pack, args.locale, rows)
             patches = apply_pack(assets, rows, pack["entries"])
-            profile = pack["fontProfile"]
-            require(profile is None or profile in FONT_PROFILES, "Unknown font profile")
-            if profile is not None:
-                patches[FONT_CSS] = z.read(ZIP_PREFIX + FONT_CSS) + FONT_PROFILES[profile]
-            stamp = hashlib.sha256(data + b"\0" + Path(__file__).read_bytes()).hexdigest()[:16]
-            folder = ROOT / "dist" / f"{args.locale}-{stamp}"
+            font_patches(z, patches, args.locale, pack["fontProfile"])
+            folder = build_folder(args.locale, data, patches)
             count = (build if args.command == "build" else verify)(z, folder, patches)
             print(f"{args.locale}: {len(pack['entries'])} translated slots, {len(pack.get('keep', {}))} preserved slots, "
                   f"{len(patches)} changed files, {count} verified game files",
