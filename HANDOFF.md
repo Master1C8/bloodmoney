@@ -551,15 +551,41 @@ Runtime receipt `dist/probe.HsfBJwZC/probe-result.json`, SHA-256
 `3806cc749e6e9e24d46b031acfb75ea2c0a9b929ab690a30af85ae2b0dd59e84`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=el tests/run-crossOver-probe.command`.
 
-Romanian (`ro`) has a complete working draft in `dist/ro-author-baseline.json`
-with 198 translations and 16 preserved strings, SHA-256
-`4eb3309156ed9498c77713f1dff6edf02d537b9dde925b1dba230ea675f33640`.
+Romanian (`ro`) passed editorial review, packaging, and runtime checks
+with 198 translations and 16 preserved strings.
 The approved glossary layer SHA-256 is
 `7e2607fd5be64ef34f7c23d76adf59a03c1923297e02aee6f4c08575eaab3291`.
+Independent reviewer `romanian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdf1-d6eb-7571-a827-c127967255b5`) reviewed the
+[214-ID closure](review/ro-c01.json) and passed the
+[17-ID correction delta](review/ro-c02.json), including four corrections.
+The pack preserves the `25.000` amounts, both good-ending blood variants,
+the approved doctor credit, and the one-space courtroom join.
+
+Build `dist/ro-32d98b86c3f54b7d`, pack SHA-256
+`06fdce7fdae399ea8a070a4b50a5883e2061792d0f0b9ed1df530975df07e691`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover
+all 76 used code points. CrossOver loaded the Romanian comma-below range.
+The initial launch stalled before the probe ran. The same staged files
+passed in a fresh profile with `--disable-background-networking --no-first-run`.
+The retry rendered 168 dialogue rows and nine shaking groups without
+overflow, extra pages, or drawing-order errors. The intro advanced,
+settings and help displayed, and credits scrolled. All eight patched
+files match the tested game.
+Runtime receipt `dist/probe.S34VEtkW/probe-result.json`, SHA-256
+`cb33def8477454a89c25920a57c86771a8e838a615b742885149617e7f6f35f3`.
+The standard QA entry point is
+`BLOODMONEY_PROBE_LOCALE=ro tests/run-crossOver-probe.command`.
+
+Indonesian (`id`) has a complete working draft in `dist/id-author-baseline.json`
+with 198 translations and 16 preserved strings, SHA-256
+`46f04d19e8402d6e735b5de889531ba6c937b3410f97c05477cf5980e82282f2`.
+The approved glossary layer SHA-256 is
+`9fcba3e12fedf93209c77a97fffe0d77ff6bd0c4e7bef0a92803a7d057f48d5a`.
 The draft passed in-memory reinsertion and protected-value comparison.
-The font profile routes extended Latin, the Romanian comma-below letters,
-and the ellipsis to M+ 1m. All 76 used code points are covered. Next is the
-Romanian author audit, independent review, and CrossOver verification.
+The profile routes the ellipsis to M+ 1m. All 66 used code points are
+covered. Next is the Indonesian author audit, independent review, and
+CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
