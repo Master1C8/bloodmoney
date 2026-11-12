@@ -60,8 +60,7 @@
         }
         throw new Error("Timed out: " + label);
     }
-    function describe(bitmap, sample) {
-        const runs = draws.get(bitmap) || [];
+    function describe(bitmap, sample, runs = draws.get(bitmap) || []) {
         const segmenter = new Intl.Segmenter(undefined, { granularity: "grapheme" });
         const graphemes = Array.from(segmenter.segment(sample), item => item.segment);
         return {
@@ -156,6 +155,40 @@
             throw new Error("CJK pagination failed: " + JSON.stringify({ id, visible, rightEdges, pausedBetweenPages }));
         }
         return { pages: pages.length, pausedBetweenPages, rightEdges };
+    }
+    function checkShakingDialogue(message, id, sample) {
+        message.terminateMessage();
+        $gameMessage.addText("\\Shake" + sample + "\\|");
+        message.startMessage();
+        const bitmap = message.contents;
+        const runs = [];
+        const create = message.createShakingCharacter;
+        message.createShakingCharacter = function(state, char, width, ...rest) {
+            const result = create.call(this, state, char, width, ...rest);
+            const sprite = this._shakingSprites[this._shakingSprites.length - 1];
+            const draw = draws.get(sprite.bitmap)?.[0];
+            if (draw?.text === char) {
+                runs.push({
+                    text: char,
+                    x: sprite._xBase - this.standardPadding(),
+                    y: sprite._yBase - this.standardPadding(),
+                    width: draw.width
+                });
+            }
+            return result;
+        };
+        let pages;
+        try {
+            ({ pages } = finishMessage(message, id + " with shaking text"));
+        } finally {
+            delete message.createShakingCharacter;
+        }
+        const layout = describe(bitmap, sample, runs);
+        if (pages.length !== 1 || !layout.logicalOrder || !layout.xAscending || layout.lines < 2 ||
+            layout.rightEdge > bitmap.width + 1 || runs.some(run => run.y < 0 || run.y >= bitmap.height)) {
+            throw new Error("CJK shaking text failed: " + JSON.stringify({ id, layout, pages: pages.length }));
+        }
+        return layout;
     }
     function checkStyledCredits(scroll, id, sample) {
         const raw = "\\C[1]\\{" + sample.slice(0, 8) + "\\}" + sample.slice(8) + "\n\n" + sample;
@@ -254,7 +287,8 @@
                 }
                 result.samples[id] = { dialogue, optionsHelp, credits,
                     controlledDialogue: checkControlledDialogue(message, id, controlledSamples[id]),
-                    paginatedDialogue: checkPaginatedDialogue(message, id, controlledSamples[id]) };
+                    paginatedDialogue: checkPaginatedDialogue(message, id, controlledSamples[id]),
+                    shakingDialogue: checkShakingDialogue(message, id, controlledSamples[id]) };
                 message.terminateMessage();
                 result.samples[id].styledCredits = checkStyledCredits(scroll, id, sample);
                 for (const face of document.fonts) {

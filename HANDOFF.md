@@ -378,4 +378,18 @@ packaged Japanese `GameFont` declaration and exercised the four regional
 fonts with synthetic dialogue, help, and credits. Runtime receipt
 `dist/probe.cjk-package.fpwnkfzt/probe-result.json`, SHA-256
 `5370171afa7439b423439cf813c758bd24a0f0a07223be578ff50c534238f6a3`.
-Shaking text and checks against the translated CJK corpus remain open.
+The shaking-text probe then exercised the same wrapping hook with the
+game’s actual shaking sprites. Japanese, Korean, and both Chinese samples
+each rendered over two lines, retained logical order, and fit the 576 px
+message window at the sprites’ nominal positions. The previous controlled,
+paginated, and scrolling checks also passed.
+Runtime receipt `dist/probe.56ufJo9E/probe-result.json`, SHA-256
+`d5d9fb6fb2b51887ed0de9a4e0c07f84ece78725551f0f638b50f189be268e9d`.
+Probe source SHA-256 `72ef1189fee01c54951f95a7b53b32a759d41f22009d6b6775e3e3b6559afa6a`.
+The translated CJK packs still need corpus coverage and player-build QA.
+
+The next shaped-script probe has [pinned Noto font inputs](renderers/shaping-fonts.json)
+for Arabic and Persian, Hebrew, Hindi, and Thai. Font and license bytes match
+the manifest. Their cmaps cover the five synthetic samples, including mixed
+Latin text, numerals, and diacritics. Joining, bidirectional order, word
+wrapping, and progression in the game remain unverified for these scripts.
