@@ -481,14 +481,38 @@ Runtime receipt `dist/probe.6ge00yY9/probe-result.json`, SHA-256
 `98ec6b4a4600e17e32972f8370f9552768a0acfdef9ba7b66b7d961c544cf0ae`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=bg tests/run-crossOver-probe.command`.
 
-Serbian (`sr`) has a complete working draft in `dist/sr-author-baseline.json`
-with 201 translations and 13 preserved strings, SHA-256
-`10b152ab65f5f4e436c3b804d71a6ab384bc0eb5ad15d3789e84012c6d03b7d9`.
+Serbian Cyrillic (`sr`) passed editorial review, packaging, and runtime
+checks with 201 translations and 13 preserved strings.
 The approved glossary layer SHA-256 is
 `67e8587ae8b98808225b5fb8d62ed5d1d9a9ae2da6925dd1d277b220c214103e`.
+The amounts use a nonbreaking separator, the player and doctor retain
+neutral wording, and the courtroom fragments join with one space.
+Independent reviewer `serbian_diff_review` (`gpt-6.1-sol`, high, session
+`01a1cdd6-0adf-7300-ae91-50608a4e7c27`) reviewed the
+[214-ID closure](review/sr-c01.json) and passed the
+[29-ID correction delta](review/sr-c02.json), including eight corrections.
+
+Build `dist/sr-b67fe1734fad4f8f`, pack SHA-256
+`266da92cf44ea3cec49338f4cd70d065bed61329d7f5e61e9f924d9c5c90640f`.
+All 485 files passed archive verification. Comic Kids and M+ 1m cover all
+121 used code points. CrossOver rendered 168 dialogue rows and nine
+shaking groups without overflow, extra pages, or drawing-order errors.
+The intro advanced, settings and help displayed, and credits scrolled.
+All eight patched files match the tested game.
+Runtime receipt `dist/probe.MekknGN6/probe-result.json`, SHA-256
+`7d34a11ee660c321c9076d93e0e2f131074973c2eb76933659ef96a624a3c3c7`.
+Run local QA with `BLOODMONEY_PROBE_LOCALE=sr tests/run-crossOver-probe.command`.
+
+Hungarian (`hu`) has a complete working draft in `dist/hu-author-baseline.json`
+with 199 translations and 15 preserved strings, SHA-256
+`e02aff46f5a4a2602ad782bf65b8372a3fd92f777fdcf3afa4e569d031d71fb6`.
+The approved glossary layer SHA-256 is
+`c584f4b870e3d87c13cdf4a4b73224463daecb4125a5bf2fd3589e3a1f07fb1e`.
 The draft passed in-memory reinsertion and protected-value comparison.
-The bundled Cyrillic profile covers all 121 used code points. Next is
-the Serbian author audit, independent review, and CrossOver verification.
+Its font profile routes extended Latin and the ellipsis to M+ 1m. All
+84 used code points are covered, and the other bundled profile outputs
+matched existing verified builds byte for byte. Next is the Hungarian
+author audit, independent review, and CrossOver verification.
 
 The expanded dialogue probe also passed against the four previously accepted
 builds. Each rendered 168 rows, including all nine shaking-text groups, with no
