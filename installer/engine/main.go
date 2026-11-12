@@ -303,6 +303,71 @@ func (c *catalog) recover(root *os.Root, current state) error {
 	return writeState(root, state{Active: current.Active})
 }
 
+func (c *catalog) recognizeExisting(root *os.Root) (string, error) {
+	actual := make(map[string]string, len(c.paths))
+	for _, path := range c.paths {
+		hash, err := fileDigest(root, path)
+		if err != nil {
+			return "", err
+		}
+		actual[path] = hash
+	}
+	match := ""
+	for locale := range c.Locales {
+		matches := true
+		for _, path := range c.paths {
+			if actual[path] != c.version(locale, path) {
+				matches = false
+				break
+			}
+		}
+		if matches {
+			if locale == "en" {
+				return locale, nil
+			}
+			if match != "" {
+				return "", errors.New("The installed language could not be identified uniquely.")
+			}
+			match = locale
+		}
+	}
+	if match == "" {
+		return "", errors.New("Unexpected game files. Choose a clean copy or a verified BLOODMONEY! localization.")
+	}
+	return match, nil
+}
+
+func (c *catalog) adoptExisting(root *os.Root, locale string) error {
+	for _, path := range c.paths {
+		original := c.Original[path]
+		if original == "" || original == c.version(locale, path) {
+			continue
+		}
+		data, err := fs.ReadFile(c.archive, original)
+		if err != nil || digest(data) != original {
+			return fmt.Errorf("Original file could not be verified: %s", path)
+		}
+		backup := backupPath(original)
+		hash, err := fileDigest(root, backup)
+		if err != nil {
+			return err
+		}
+		if hash == original {
+			continue
+		}
+		if hash != "" {
+			return fmt.Errorf("Original backup for %s is damaged.", path)
+		}
+		if err := atomicWrite(root, backup, data); err != nil {
+			return err
+		}
+	}
+	if err := c.preflight(root, locale, "", false); err != nil {
+		return err
+	}
+	return writeState(root, state{Active: locale})
+}
+
 func (c *catalog) install(root *os.Root, locale string) error {
 	if c.Locales[locale] == nil {
 		return errors.New("Unknown language.")
@@ -321,9 +386,25 @@ func (c *catalog) install(root *os.Root, locale string) error {
 		return fmt.Errorf("Cannot lock this installation: %w", err)
 	}
 	defer unlock()
+	hasReceipt, err := safePath(root, receipt)
+	if err != nil {
+		return err
+	}
 	current, err := c.readState(root)
 	if err != nil {
 		return err
+	}
+	if !hasReceipt {
+		active, err := c.recognizeExisting(root)
+		if err != nil {
+			return err
+		}
+		if active != "en" {
+			if err := c.adoptExisting(root, active); err != nil {
+				return err
+			}
+			current.Active = active
+		}
 	}
 	if current.Pending != "" {
 		if err = c.recover(root, current); err != nil {

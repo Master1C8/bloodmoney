@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import tempfile
+import time
 from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
@@ -50,6 +51,10 @@ def check(engine, archive, workspace, crossover=None):
                                windows(engine), "install", windows(folder), locale,
                                "--status", windows(status)]
                 result = subprocess.run(command, capture_output=True, timeout=90)
+                if crossover and result.returncode == 0:
+                    deadline = time.monotonic() + 5
+                    while not status.exists() and time.monotonic() < deadline:
+                        time.sleep(0.05)
                 output = (status.read_text(encoding="utf-8") if status.exists()
                           else result.stderr.decode(errors="replace"))
                 if error:
@@ -71,6 +76,20 @@ def check(engine, archive, workspace, crossover=None):
 
             call("en", folder=game.parent)
             verify("en")
+            # Simulate the earlier standalone Russian pack without a receipt.
+            assert not state.exists()
+            for path, digest in locales["ru"].items():
+                (game / path).write_bytes(payload.read(digest))
+            verify("ru")
+            previous = {path: (game / path).stat().st_mtime_ns for path in locales["ru"]}
+            call("ru")
+            assert json.loads(state.read_text()) == {"Active": "ru", "Pending": ""}
+            assert previous == {path: (game / path).stat().st_mtime_ns for path in locales["ru"]}
+            call("fr")
+            verify("fr")
+            call("en")
+            verify("en")
+
             call("ru")
             verify("ru")
             snapshot = {path: (game / path).stat().st_mtime_ns for path in originals if expected("ru", path)}

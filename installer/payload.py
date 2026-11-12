@@ -43,7 +43,12 @@ def generate(archive, build):
                 locale = {}
                 for path, data in sorted(patches.items()):
                     if path not in files:
-                        files[path] = digest(game.read(members[path])) if path in members else ""
+                        if path in members:
+                            original = game.read(members[path])
+                            files[path] = digest(original)
+                            blobs[files[path]] = original
+                        else:
+                            files[path] = ""
                     key = digest(data)
                     if key != files[path]:
                         blobs[key] = data

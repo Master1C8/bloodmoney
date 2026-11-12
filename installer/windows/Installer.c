@@ -51,7 +51,7 @@ static HWND installButton;
 static HWND chooseGameButton;
 static HWND progressBar;
 static enum InstallState installState = STATE_READY;
-static wchar_t statusMessage[1024] = L"Choose the extracted game folder, or place this installer next to the game.";
+static wchar_t statusMessage[1024] = L"Choose the folder containing BLOODMONEY!.exe.";
 static wchar_t selectedGamePath[MAX_PATH] = L"";
 
 #include "languages.h"
@@ -220,26 +220,48 @@ static void drawSecondaryButton(const DRAWITEMSTRUCT *item) {
     }
 }
 
-static void chooseGameFolder(HWND window) {
+static BOOL gameExecutableExists(const wchar_t *folder) {
+    if (!folder[0]) return FALSE;
+    wchar_t executable[MAX_PATH];
+    if (_snwprintf_s(executable, MAX_PATH, _TRUNCATE, L"%ls\\BLOODMONEY!.exe", folder) < 0) return FALSE;
+    DWORD attributes = GetFileAttributesW(executable);
+    return attributes != INVALID_FILE_ATTRIBUTES && !(attributes & FILE_ATTRIBUTE_DIRECTORY);
+}
+
+static BOOL resolveGameFolder(const wchar_t *folder, wchar_t *resolved) {
+    if (gameExecutableExists(folder)) {
+        return wcscpy_s(resolved, MAX_PATH, folder) == 0;
+    }
+    wchar_t child[MAX_PATH];
+    if (_snwprintf_s(child, MAX_PATH, _TRUNCATE, L"%ls\\Click Me", folder) < 0
+        || !gameExecutableExists(child)) return FALSE;
+    return wcscpy_s(resolved, MAX_PATH, child) == 0;
+}
+
+static void showSelectedGame(HWND window) {
+    installState = STATE_READY;
+    _snwprintf_s(statusMessage, 1024, _TRUNCATE, L"Game folder: %ls", selectedGamePath);
+    InvalidateRect(window, NULL, FALSE);
+}
+
+static BOOL chooseGameFolder(HWND window) {
     BROWSEINFOW browse = {0};
     browse.hwndOwner = window;
     browse.lpszTitle = L"Choose the extracted BLOODMONEY! folder (usually Click Me)";
-    browse.ulFlags = BIF_RETURNONLYFSDIRS | BIF_NEWDIALOGSTYLE;
+    browse.ulFlags = BIF_RETURNONLYFSDIRS | BIF_NEWDIALOGSTYLE | BIF_EDITBOX;
     LPITEMIDLIST item = SHBrowseForFolderW(&browse);
-    if (!item) return;
+    if (!item) return FALSE;
     wchar_t path[MAX_PATH];
     BOOL resolved = SHGetPathFromIDListW(item, path);
     CoTaskMemFree(item);
-    if (!resolved) {
+    if (!resolved || !resolveGameFolder(path, selectedGamePath)) {
         installState = STATE_ERROR;
-        wcscpy_s(statusMessage, 1024, L"The selected folder could not be read.");
+        wcscpy_s(statusMessage, 1024, L"Choose the folder containing BLOODMONEY!.exe.");
         InvalidateRect(window, NULL, FALSE);
-        return;
+        return FALSE;
     }
-    wcsncpy_s(selectedGamePath, MAX_PATH, path, _TRUNCATE);
-    installState = STATE_READY;
-    wcscpy_s(statusMessage, 1024, L"Game folder selected. Ready to install.");
-    InvalidateRect(window, NULL, FALSE);
+    showSelectedGame(window);
+    return TRUE;
 }
 
 static BOOL getModuleDirectory(wchar_t *buffer, DWORD count) {
@@ -249,6 +271,17 @@ static BOOL getModuleDirectory(wchar_t *buffer, DWORD count) {
     if (!slash) return FALSE;
     *slash = L'\0';
     return TRUE;
+}
+
+static BOOL findGameFolder(wchar_t *resolved) {
+    wchar_t directory[MAX_PATH];
+    if (getModuleDirectory(directory, MAX_PATH) && resolveGameFolder(directory, resolved)) return TRUE;
+
+    wchar_t programs[MAX_PATH];
+    DWORD length = GetEnvironmentVariableW(L"ProgramFiles", programs, MAX_PATH);
+    return length > 0 && length < MAX_PATH
+        && _snwprintf_s(directory, MAX_PATH, _TRUNCATE, L"%ls\\BLOODMONEY", programs) >= 0
+        && resolveGameFolder(directory, resolved);
 }
 
 static BOOL readUtf8File(const wchar_t *path, wchar_t *output, DWORD outputCount) {
@@ -350,7 +383,7 @@ static DWORD WINAPI installWorker(LPVOID parameter) {
         wcscpy_s(result->message, 1024, L"Could not find the installer folder.");
         goto done;
     }
-    const wchar_t *game = request->gamePath[0] ? request->gamePath : directory;
+    const wchar_t *game = request->gamePath;
     if (gameIsRunning(game)) {
         wcscpy_s(result->message, 1024, L"Close BLOODMONEY! from the selected game folder before installing.");
         goto done;
@@ -412,6 +445,7 @@ static void launchGame(HWND window) {
 static void beginInstall(HWND window) {
     int selection = (int)SendMessageW(languageCombo, CB_GETCURSEL, 0, 0);
     if (selection < 0 || selection >= (int)(sizeof(runtimeCodes) / sizeof(runtimeCodes[0]))) return;
+    if (!gameExecutableExists(selectedGamePath) && !chooseGameFolder(window)) return;
     InstallRequest *request = (InstallRequest *)HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY,
         sizeof(InstallRequest));
     if (!request) return;
@@ -472,6 +506,7 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             progressBar = CreateWindowExW(0, PROGRESS_CLASSW, NULL,
                 WS_CHILD | PBS_MARQUEE | PBS_SMOOTH,
                 320, 352, 348, 7, window, (HMENU)ID_PROGRESS, NULL, NULL);
+            if (findGameFolder(selectedGamePath)) showSelectedGame(window);
             return 0;
         }
         case WM_PAINT:
@@ -492,9 +527,13 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
         case WM_COMMAND:
             if (LOWORD(wParam) == ID_LANGUAGE && HIWORD(wParam) == CBN_SELCHANGE
                 && installState != STATE_WORKING) {
-                installState = STATE_READY;
-                wcscpy_s(statusMessage, 1024, L"Ready to install.");
-                InvalidateRect(window, NULL, FALSE);
+                if (selectedGamePath[0]) {
+                    showSelectedGame(window);
+                } else {
+                    installState = STATE_READY;
+                    wcscpy_s(statusMessage, 1024, L"Choose the folder containing BLOODMONEY!.exe.");
+                    InvalidateRect(window, NULL, FALSE);
+                }
                 return 0;
             }
             if (LOWORD(wParam) == ID_INSTALL) {

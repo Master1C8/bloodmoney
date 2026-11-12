@@ -76,8 +76,9 @@ See the [handoff](HANDOFF.md) for coverage and limitations.
 
 On **64-bit Windows**, extract the entire `dist/installer/BLOODMONEY-Windows.zip`
 archive and run **BLOODMONEY! Localization Installer.exe**. Keep the engine
-executable alongside it. Select the extracted **Click Me** folder if the
-installer is outside the game folder.
+executable alongside it. The installer looks next to itself and in
+`%ProgramFiles%\BLOODMONEY`. If it needs a path, select the extracted
+game folder or its **Click Me** subfolder.
 
 Close BLOODMONEY!, select a language, and click **Install localization**. Use
 **Launch game** after the installer finishes. To change languages, reopen the

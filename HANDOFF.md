@@ -1140,6 +1140,15 @@ the running executable's directory. Other BLOODMONEY! copies can stay open.
 In the BLOODMONEY CrossOver bottle, the guard detected a running probe when
 its own folder was selected and cleared the separate stock installation.
 
+The installer detects a game beside itself or under
+`%ProgramFiles%\BLOODMONEY`. If it finds neither, Install opens the folder
+picker. A copy patched by the standalone packer can be adopted when every
+managed path matches one supported language. The installer verifies and stores
+the original versions of its changed files before recording the active language.
+CrossOver discovery found the existing Russian game at
+`C:\Program Files\BLOODMONEY\Click Me`. The adoption, switch to French and
+restoration to English were checked on a disposable copy.
+
 The installer artwork update was checked in Windows 11 ARM64 under Parallels
 using the rebuilt ZIP. Windows loaded all six icon sizes and the separate
 sidebar bitmap, and the installer window showed both assets. The rebuilt ZIP
