@@ -297,6 +297,67 @@
         }
     }
 
+    async function checkShaking(message, sample, family, profile) {
+        const interpreter = $gameMap._interpreter;
+        const standardFace = message.standardFontFace;
+        const drawText = Bitmap.prototype.drawText;
+        const painted = new Map();
+        const marker = "Next message.";
+        const command = (code, parameters = []) => ({ code, indent: 0, parameters });
+        const liveSprites = () => message._shakingSprites.filter(sprite => sprite.parent === message);
+        message.standardFontFace = () => family;
+        Bitmap.prototype.drawText = function(text, ...args) {
+            if (text && liveSprites().some(sprite => sprite.bitmap === this)) {
+                const draws = painted.get(this) || [];
+                draws.push({ text, direction: this._context.direction });
+                painted.set(this, draws);
+            }
+            return drawText.call(this, text, ...args);
+        };
+        try {
+            interpreter.setup([
+                command(101, ["", 0, 0, 2]),
+                command(401, ["\\Shake" + sample + "\\|<br>" + sample]),
+                command(230, [1]),
+                command(101, ["", 0, 0, 2]),
+                command(401, [marker]),
+                command(0)
+            ], 0);
+            await wait("shaped shaking dialogue pause", () => message.pause && !message._textState && painted.size);
+            const sprites = liveSprites();
+            if (sprites.length !== 2 || painted.size !== 2) throw new Error("Expected one shaking sprite per shaped row");
+            const rows = sprites.map(sprite => {
+                const draws = painted.get(sprite.bitmap);
+                const last = draws?.[draws.length - 1];
+                const { bounds } = ink(sprite.bitmap);
+                if (!last || last.text !== sample || last.direction !== profile.direction ||
+                    !draws.some(draw => draw.text.length > 1 && draw.text.length < sample.length &&
+                        sample.startsWith(draw.text)) ||
+                    bounds[0] <= 0 || bounds[2] >= sprite.bitmap.width - 1 ||
+                    bounds[1] < 0 || bounds[3] >= sprite.bitmap.height) {
+                    throw new Error("Shaking sprite did not draw the shaped run in its row");
+                }
+                return { bounds, height: sprite.bitmap.height, direction: last.direction };
+            });
+            const positions = sprites.map(sprite => [sprite.x, sprite.y]);
+            await wait("native shaking sprite motion", () => sprites.some(
+                (sprite, index) => sprite.x !== positions[index][0] || sprite.y !== positions[index][1]));
+            Input._currentState.ok = true;
+            await wait("shake cleared on next message", () => $gameMessage.allText().includes(marker) &&
+                liveSprites().length === 0 && !message.isShakingActive());
+            return { rows, animated: true, cleared: true };
+        } finally {
+            Input._currentState.ok = false;
+            message.terminateMessage();
+            message._textState = null;
+            message.pause = false;
+            message._waitCount = 0;
+            interpreter.clear();
+            message.standardFontFace = standardFace;
+            Bitmap.prototype.drawText = drawText;
+        }
+    }
+
     async function run() {
         const title = await wait("title", () => SceneManager._scene instanceof Scene_Title &&
             SceneManager._sceneStarted && SceneManager._scene);
@@ -343,6 +404,8 @@
                 .slice(0, 12).map(part => part.segment).join("").trimEnd();
             activeProfile = { ...activeProfile, prefix: "\n\x1bc[1]\x1b{" };
             records.leadingStyle = await checkLeadingStyle(windows.dialogue, styledText, fonts.get(script).family, activeProfile);
+            activeProfile = { ...activeProfile, prefix: "\x1bShake" };
+            records.shaking = await checkShaking(windows.dialogue, text, fonts.get(script).family, activeProfile);
             activeProfile = null;
         }
         result.status = "pass";

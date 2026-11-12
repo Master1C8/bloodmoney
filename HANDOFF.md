@@ -683,6 +683,16 @@ them. For this run all 485 archive paths had distinct inodes and byte
 parity with the base build, with the expected script injection into its
 own `www/index.html`.
 
+The shaking fixture uses the game's leading `\Shake` control. The adapter
+draws the progressive shaped prefix into one native shaking sprite per row.
+All five scripts rendered two complete rows in their expected direction.
+The sprites moved under the original plugin and were removed when the next
+message opened. The same run passed the leading-style and two-page tests.
+Runtime receipt `dist/probe.QAei6aJN/probe-result.json`, SHA-256
+`9eb870ca0b3cf55fa1d7eec2c7ec51f403e3015a968c68d11d904c048271a282`.
+Probe source SHA-256 `96a7c732a25f4dca21750dd262b1036cd09a4247405bba065160fe1035bc61e0`.
+Message adapter SHA-256 `459f3a6416372407555a8ebc9f1dae60e747b4443f8845a6e9f82ebe168246a9`.
+
 The message adapter is loaded only by the probe. Remaining integration work
-includes shaking, help, and credits. Verify the visual order of mixed-direction
-spans and full-corpus metrics before accepting these locales.
+includes help and credits. Verify the visual order of mixed-direction spans
+and full-corpus metrics before accepting these locales.

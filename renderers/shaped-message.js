@@ -82,17 +82,18 @@ function installShapedMessage(WindowMessage, profileForText) {
             if (!profile) return;
             const padding = this.textPadding();
             const width = this.contents.width - state.left - 2 * padding;
-            const [, leadingBreaks, style] = /^(\n*)((?:\x1b(?:C\[\d+\]|[{}]))*)/iu.exec(state.text);
+            const [, leadingBreaks, controls] = /^(\n*)((?:\x1b(?:C\[\d+\]|[{}]|SHAKE))*)/iu.exec(state.text);
+            const style = controls.replace(/\x1bSHAKE/giu, "");
             const bitmap = this.contents;
             const { fontSize, textColor } = bitmap;
             const blankHeight = this.lineHeight();
             let lineHeight;
             try {
                 applyLeadingStyle(this, style);
-                const body = state.text.slice(leadingBreaks.length + style.length);
+                const body = state.text.slice(leadingBreaks.length + controls.length);
                 const wrapped = wrapWithWaits(body, profile.locale, width, text => this.textWidth(text));
                 lineHeight = requiredLineHeight(bitmap, wrapped, profile);
-                state.text = leadingBreaks + style + wrapped;
+                state.text = leadingBreaks + controls + wrapped;
             } finally {
                 bitmap.fontSize = fontSize;
                 bitmap.textColor = textColor;
@@ -124,14 +125,24 @@ function installShapedMessage(WindowMessage, profileForText) {
         if (layout.row?.y !== state.y) layout.row = { y: state.y, text: "" };
         layout.row.text += segment;
 
-        const bitmap = this.contents;
+        const row = layout.row;
+        const shaking = this.isShakingActive();
+        if (shaking && !row.sprite) {
+            this.createShakingCharacter({ x: state.left, y: state.y }, "",
+                this.contents.width - state.left, state.height);
+            row.sprite = this._shakingSprites[this._shakingSprites.length - 1];
+        }
+        const bitmap = shaking ? row.sprite.bitmap : this.contents;
+        const x = shaking ? layout.x - state.left : layout.x;
+        const left = shaking ? 0 : state.left;
+        const y = shaking ? 0 : state.y;
         const context = bitmap._context;
         const savedDirection = context.direction;
         const text = visibleLine(layout.row.text);
         try {
             context.direction = layout.direction;
-            bitmap.clearRect(state.left, state.y, bitmap.width - state.left, state.height);
-            bitmap.drawText(text, layout.x, state.y, layout.width, state.height,
+            bitmap.clearRect(left, y, bitmap.width - left, state.height);
+            bitmap.drawText(text, x, y, layout.width, state.height,
                 layout.direction === "rtl" ? "right" : "left");
         } finally {
             context.direction = savedDirection;
