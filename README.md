@@ -86,6 +86,9 @@ installer and pick from its 30 languages. To return to English, pick
 **English (original)**. The installer verifies the game build and the files it
 will change, stores originals locally for restoration, and recovers interrupted
 switches when it next runs. It leaves saves, voices, and artwork in place.
+To update Greek from the original VN Revival release, select Greek again in
+the new installer. It recognizes the original Greek files and applies the
+updated dialogue to the same game folder.
 
 In CrossOver, select **DXVK** under the bottle's **Advanced Settings → Graphics**
 before launching the game. The installer supplies the game's graphics flags

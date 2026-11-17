@@ -24,6 +24,13 @@ var payload []byte
 const stateDir = ".vnrevival-bloodmoney"
 const receipt = stateDir + "/state.json"
 
+// Hashes of replaced files from the published installer-v1.0.0 payload.
+var previousLocaleFiles = map[string]map[string]string{
+	"el": {
+		"www/data/Map001.json": "6430bcfc89113cb51cbcb1043a714cebcfa81933e54e519ca5eae0d220c6e2a2",
+	},
+}
+
 type catalog struct {
 	Identity map[string]string
 	Original map[string]string
@@ -207,23 +214,29 @@ func (c *catalog) content(root *os.Root, locale, path, expected string) ([]byte,
 	return data, nil
 }
 
-func (c *catalog) preflight(root *os.Root, from, to string, recovering bool) error {
+func (c *catalog) matches(locale, path, actual string) bool {
+	return actual == c.version(locale, path) || (actual != "" && actual == previousLocaleFiles[locale][path])
+}
+
+func (c *catalog) preflight(root *os.Root, from, to string, recovering bool) (bool, error) {
+	isCurrent := true
 	for _, path := range c.paths {
 		actual, err := fileDigest(root, path)
 		if err != nil {
-			return err
+			return false, err
 		}
-		if actual != c.version(from, path) && (!recovering || actual != c.version(to, path)) {
-			return fmt.Errorf("Unexpected game file: %s. Use an original copy or the copy previously managed by this installer.", path)
+		if !c.matches(from, path, actual) && (!recovering || !c.matches(to, path, actual)) {
+			return false, fmt.Errorf("Unexpected game file: %s. Use an original copy or the copy previously managed by this installer.", path)
 		}
+		isCurrent = isCurrent && actual == c.version(from, path)
 	}
-	return nil
+	return isCurrent, nil
 }
 
 func (c *catalog) prepare(root *os.Root, from, to string) error {
 	for _, path := range c.paths {
 		old, next := c.version(from, path), c.version(to, path)
-		if old == next {
+		if old == next && previousLocaleFiles[from][path] == "" {
 			continue
 		}
 		if old != "" && old == c.Original[path] {
@@ -258,10 +271,10 @@ func (c *catalog) prepare(root *os.Root, from, to string) error {
 	return nil
 }
 
-func (c *catalog) apply(root *os.Root, from, to string) error {
+func (c *catalog) apply(root *os.Root, from, to string, recovering bool) error {
 	for _, path := range c.paths {
 		before, after := c.version(from, path), c.version(to, path)
-		if before == after {
+		if before == after && previousLocaleFiles[from][path] == "" && previousLocaleFiles[to][path] == "" {
 			continue
 		}
 		actual, err := fileDigest(root, path)
@@ -271,7 +284,7 @@ func (c *catalog) apply(root *os.Root, from, to string) error {
 		if actual == after {
 			continue
 		}
-		if actual != before {
+		if !c.matches(from, path, actual) && (!recovering || !c.matches(to, path, actual)) {
 			return fmt.Errorf("%s changed during installation", path)
 		}
 		if after == "" {
@@ -290,14 +303,18 @@ func (c *catalog) apply(root *os.Root, from, to string) error {
 			return fmt.Errorf("%s: %w", path, err)
 		}
 	}
-	return c.preflight(root, to, "", false)
+	isCurrent, err := c.preflight(root, to, "", false)
+	if err == nil && !isCurrent {
+		return errors.New("Installed files do not match the selected language version.")
+	}
+	return err
 }
 
 func (c *catalog) recover(root *os.Root, current state) error {
-	if err := c.preflight(root, current.Pending, current.Active, true); err != nil {
+	if _, err := c.preflight(root, current.Pending, current.Active, true); err != nil {
 		return err
 	}
-	if err := c.apply(root, current.Pending, current.Active); err != nil {
+	if err := c.apply(root, current.Pending, current.Active, true); err != nil {
 		return err
 	}
 	return writeState(root, state{Active: current.Active})
@@ -316,7 +333,7 @@ func (c *catalog) recognizeExisting(root *os.Root) (string, error) {
 	for locale := range c.Locales {
 		matches := true
 		for _, path := range c.paths {
-			if actual[path] != c.version(locale, path) {
+			if !c.matches(locale, path, actual[path]) {
 				matches = false
 				break
 			}
@@ -362,7 +379,7 @@ func (c *catalog) adoptExisting(root *os.Root, locale string) error {
 			return err
 		}
 	}
-	if err := c.preflight(root, locale, "", false); err != nil {
+	if _, err := c.preflight(root, locale, "", false); err != nil {
 		return err
 	}
 	return writeState(root, state{Active: locale})
@@ -411,7 +428,8 @@ func (c *catalog) install(root *os.Root, locale string) error {
 			return fmt.Errorf("Interrupted install could not be recovered: %w", err)
 		}
 	}
-	if err = c.preflight(root, current.Active, "", false); err != nil || current.Active == locale {
+	isCurrent, err := c.preflight(root, current.Active, "", false)
+	if err != nil || (current.Active == locale && isCurrent) {
 		return err
 	}
 	if err = c.prepare(root, current.Active, locale); err != nil {
@@ -421,7 +439,7 @@ func (c *catalog) install(root *os.Root, locale string) error {
 	if err = writeState(root, current); err != nil {
 		return err
 	}
-	if err = c.apply(root, current.Active, locale); err == nil {
+	if err = c.apply(root, current.Active, locale, false); err == nil {
 		err = writeState(root, state{Active: locale})
 	}
 	if err != nil {

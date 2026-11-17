@@ -11,7 +11,7 @@ from zipfile import ZipFile
 HERE = Path(__file__).resolve().parent
 
 
-def check(engine, archive, workspace, crossover=None):
+def check(engine, archive, workspace, crossover=None, legacy_greek_map=None):
     with ZipFile(HERE / "engine/payload.zip") as payload:
         manifest = json.loads(payload.read("manifest.json"))
         originals, locales = manifest["original"], manifest["locales"]
@@ -76,6 +76,41 @@ def check(engine, archive, workspace, crossover=None):
 
             call("en", folder=game.parent)
             verify("en")
+            if legacy_greek_map:
+                legacy = legacy_greek_map.read_bytes()
+                assert hashlib.sha256(legacy).hexdigest() == (
+                    "6430bcfc89113cb51cbcb1043a714cebcfa81933e54e519ca5eae0d220c6e2a2")
+                greek_map = game / "www/data/Map001.json"
+                call("el")
+                verify("el")
+                assert json.loads(state.read_text()) == {"Active": "el", "Pending": ""}
+                greek_map.write_bytes(legacy)
+                call("el")
+                verify("el")
+                before = greek_map.stat().st_mtime_ns
+                call("el")
+                verify("el")
+                assert greek_map.stat().st_mtime_ns == before
+
+                # A previous standalone pack has the same game files and no receipt.
+                greek_map.write_bytes(legacy)
+                state.unlink()
+                call("el")
+                verify("el")
+
+                # A retry must complete an upgrade that stopped after writing its journal.
+                greek_map.write_bytes(legacy)
+                state.write_text(json.dumps({"Active": "el", "Pending": "el"}))
+                call("el")
+                verify("el")
+                assert json.loads(state.read_text()) == {"Active": "el", "Pending": ""}
+
+                greek_map.write_bytes(legacy)
+                call("en")
+                verify("en")
+                state.unlink()
+                print("Verified upgrade, adoption, retry and restore of the previous Greek payload", flush=True)
+
             # Simulate the earlier standalone Russian pack without a receipt.
             assert not state.exists()
             for path, digest in locales["ru"].items():
@@ -125,5 +160,6 @@ if __name__ == "__main__":
     parser.add_argument("engine", type=Path)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--crossover", type=Path)
+    parser.add_argument("--legacy-greek-map", type=Path)
     args = parser.parse_args()
-    check(args.engine.resolve(), args.archive.resolve(), HERE.parent / "dist", args.crossover)
+    check(args.engine.resolve(), args.archive.resolve(), HERE.parent / "dist", args.crossover, args.legacy_greek_map)

@@ -565,7 +565,15 @@ probe measured at most three rendered lines in all 14 edited bubbles
 and passed its full layout, settings, intro progression and credits checks.
 All 11 unit tests passed. Runtime receipt `dist/probe.zhkVik16/probe-result.json`,
 SHA-256 `10a2fe5aeb288066af81aea2e422ed32e87ed2fff916ead731f9da9e2e6f50b8`.
-Independent review of the edits and release packaging remain pending.
+Independent review of the edits remains pending.
+
+The Windows installer includes the updated Greek payload and recognizes the
+exact previous Greek map from `installer-v1.0.0`. The packaged engine passed a
+CrossOver upgrade from that map, adoption without a receipt, interrupted
+upgrade recovery, repeated installation, restore, and all 30 locale switches.
+The other 29 locale payloads are byte-identical to the previous release.
+The ZIP SHA-256 is
+`64c8ac23ea8798c14363ef7d7d91901eb787bd689b8a6149a0c747925e2fa184`.
 
 Romanian (`ro`) passed editorial review, packaging, and runtime checks
 with 198 translations and 16 preserved strings.
