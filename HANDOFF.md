@@ -587,6 +587,11 @@ headless font-metric limit with and without the patch. The packaged engine
 passed all 30 locale switches, the legacy Greek upgrade and stock restore in
 CrossOver. The local Windows ZIP SHA-256 is
 `6efdcda617ddddd54627f17b6702ca5059ddd0c4deae04cd2c4264b8c2be09b7`.
+VN Revival replaced the public Windows archive on November 17, 2026.
+The Russian game page links to ModFiles 99, and the ZIP downloaded from
+production matched the verified local archive byte for byte (23,002,341
+bytes). The renderer source is in game commit `0ca5c74`. The site guide and
+release registry are recorded in SiteForMods commit `9f0808e8`.
 
 Romanian (`ro`) passed editorial review, packaging, and runtime checks
 with 198 translations and 16 preserved strings.
