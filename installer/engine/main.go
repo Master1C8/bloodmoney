@@ -23,6 +23,7 @@ var payload []byte
 
 const stateDir = ".vnrevival-bloodmoney"
 const receipt = stateDir + "/state.json"
+const boothPlugin = "www/js/plugins/MessageWindow.js"
 
 // Hashes of replaced files from the published installer-v1.0.0 payload.
 var previousLocaleFiles = map[string]map[string]string{
@@ -198,10 +199,15 @@ func (c *catalog) content(root *os.Root, locale, path, expected string) ([]byte,
 	} else {
 		var exists bool
 		exists, err = safePath(root, backupPath(expected))
+		if err == nil && !exists && path == boothPlugin && expected == c.Original[path] {
+			// The earlier localizations did not manage this file or save its backup.
+			data, err = fs.ReadFile(c.archive, expected)
+			exists = err == nil
+		}
 		if err == nil && !exists {
 			err = errors.New("original backup is missing")
 		}
-		if err == nil {
+		if err == nil && data == nil {
 			data, err = root.ReadFile(backupPath(expected))
 		}
 	}
@@ -214,8 +220,15 @@ func (c *catalog) content(root *os.Root, locale, path, expected string) ([]byte,
 	return data, nil
 }
 
+func (c *catalog) previousVersion(locale, path string) string {
+	if locale != "" && locale != "en" && path == boothPlugin {
+		return c.Original[path]
+	}
+	return previousLocaleFiles[locale][path]
+}
+
 func (c *catalog) matches(locale, path, actual string) bool {
-	return actual == c.version(locale, path) || (actual != "" && actual == previousLocaleFiles[locale][path])
+	return actual == c.version(locale, path) || (actual != "" && actual == c.previousVersion(locale, path))
 }
 
 func (c *catalog) preflight(root *os.Root, from, to string, recovering bool) (bool, error) {
@@ -236,7 +249,7 @@ func (c *catalog) preflight(root *os.Root, from, to string, recovering bool) (bo
 func (c *catalog) prepare(root *os.Root, from, to string) error {
 	for _, path := range c.paths {
 		old, next := c.version(from, path), c.version(to, path)
-		if old == next && previousLocaleFiles[from][path] == "" {
+		if old == next && c.previousVersion(from, path) == "" {
 			continue
 		}
 		if old != "" && old == c.Original[path] {
@@ -274,7 +287,7 @@ func (c *catalog) prepare(root *os.Root, from, to string) error {
 func (c *catalog) apply(root *os.Root, from, to string, recovering bool) error {
 	for _, path := range c.paths {
 		before, after := c.version(from, path), c.version(to, path)
-		if before == after && previousLocaleFiles[from][path] == "" && previousLocaleFiles[to][path] == "" {
+		if before == after && c.previousVersion(from, path) == "" && c.previousVersion(to, path) == "" {
 			continue
 		}
 		actual, err := fileDigest(root, path)

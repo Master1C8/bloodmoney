@@ -60,6 +60,9 @@ The adapter decodes those fields without running the JavaScript. It preserves
 event commands, conditions, plugin scripts and inactive records. Blank scroll
 lines and default engine strings unused by these paths remain untouched.
 The pinned source and layout checks apply only to this release.
+Localized builds apply a tighter line interval and a small left inset to the
+bottom speech bubble on the booth map. This keeps the fourth line above the
+painted outline and leaves room for glyphs with a negative left bearing.
 
 ## Runtime probe
 
@@ -86,9 +89,9 @@ installer and pick from its 30 languages. To return to English, pick
 **English (original)**. The installer verifies the game build and the files it
 will change, stores originals locally for restoration, and recovers interrupted
 switches when it next runs. It leaves saves, voices, and artwork in place.
-To update Greek from the original VN Revival release, select Greek again in
-the new installer. It recognizes the original Greek files and applies the
-updated dialogue to the same game folder.
+To update an existing localization, select its language again in the new
+installer. The installer recognizes the previous booth layout and the original
+VN Revival Greek dialogue when updating the same game folder.
 
 In CrossOver, select **DXVK** under the bottle's **Advanced Settings → Graphics**
 before launching the game. The installer supplies the game's graphics flags

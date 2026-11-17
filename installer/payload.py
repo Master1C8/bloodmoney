@@ -39,6 +39,7 @@ def generate(archive, build):
                 localize.validate_pack(pack, code, rows)
                 patches = localize.apply_pack(assets, rows, pack["entries"])
                 localize.font_patches(game, patches, code, pack["fontProfile"])
+                localize.booth_patch(game, patches)
                 localize.build_members(game, patches)
                 locale = {}
                 for path, data in sorted(patches.items()):

@@ -578,6 +578,16 @@ VN Revival replaced the Windows download on November 17, 2026. Production
 archive ID 98 has the same checksum and size (22,999,154 bytes), and the
 Greek game page links to the new archive.
 
+The later booth layout candidate reduces standard line spacing and reserves a
+four-pixel left inset without reducing the wrapping width. All 39 reported
+windows fit the painted bubble in the Chromium pixel probe, with 12 of those
+windows reconfirmed in CrossOver. The remaining booth corpus kept its line
+counts against matched controls. One Hebrew shaking line hit the same
+headless font-metric limit with and without the patch. The packaged engine
+passed all 30 locale switches, the legacy Greek upgrade and stock restore in
+CrossOver. The local Windows ZIP SHA-256 is
+`6efdcda617ddddd54627f17b6702ca5059ddd0c4deae04cd2c4264b8c2be09b7`.
+
 Romanian (`ro`) passed editorial review, packaging, and runtime checks
 with 198 translations and 16 preserved strings.
 The approved glossary layer SHA-256 is

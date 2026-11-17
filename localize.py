@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent
 ARCHIVE_SHA = "759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8"
 ZIP_PREFIX = "Click Me/"
 PLUGIN_FILE = "www/js/plugins.js"
+BOOTH_PLUGIN_FILE = "www/js/plugins/MessageWindow.js"
 FONT_CSS = "www/fonts/gamefont.css"
 FONT_PROFILES = {
     "bundled-cyrillic": b"U+0400-045F, U+2026",
@@ -317,6 +318,12 @@ def build(z, folder, patches):
     return count
 
 
+def booth_patch(z, patches):
+    original = z.read(ZIP_PREFIX + BOOTH_PLUGIN_FILE)
+    layout = (ROOT / "renderers/booth-message.js").read_bytes()
+    patches[BOOTH_PLUGIN_FILE] = original + b"\n" + layout
+
+
 def font_patches(z, patches, locale, profile):
     require(profile is None or profile in FONT_PROFILES or profile in ("noto-cjk", "noto-shaped"),
             "Unknown font profile")
@@ -375,6 +382,7 @@ def main():
             validate_pack(pack, args.locale, rows)
             patches = apply_pack(assets, rows, pack["entries"])
             font_patches(z, patches, args.locale, pack["fontProfile"])
+            booth_patch(z, patches)
             folder = build_folder(args.locale, data, patches)
             count = (build if args.command == "build" else verify)(z, folder, patches)
             print(f"{args.locale}: {len(pack['entries'])} translated slots, {len(pack.get('keep', {}))} preserved slots, "

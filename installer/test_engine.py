@@ -47,7 +47,7 @@ def check(engine, archive, workspace, crossover=None, legacy_greek_map=None):
                 status.unlink(missing_ok=True)
                 command = [str(engine), "install", str(folder), locale, "--status", str(status)]
                 if crossover:
-                    command = [str(crossover), "--bottle", "BLOODMONEY", "--cx-app",
+                    command = [str(crossover), "--bottle", "BLOODMONEY", "--no-gui", "--cx-app",
                                windows(engine), "install", windows(folder), locale,
                                "--status", windows(status)]
                 result = subprocess.run(command, capture_output=True, timeout=90)
@@ -76,6 +76,40 @@ def check(engine, archive, workspace, crossover=None, legacy_greek_map=None):
 
             call("en", folder=game.parent)
             verify("en")
+            booth_plugin = "www/js/plugins/MessageWindow.js"
+            booth_original = originals[booth_plugin]
+            booth_backup = state.parent / ("original-" + booth_original)
+            booth_file = game / booth_plugin
+            call("ru")
+            verify("ru")
+
+            # The earlier release left this plugin at stock and had no backup for it.
+            booth_file.write_bytes(payload.read(booth_original))
+            booth_backup.unlink()
+            call("ru")
+            verify("ru")
+            assert not booth_backup.exists()
+            call("en")
+            verify("en")
+
+            call("ru")
+            verify("ru")
+            booth_file.write_bytes(payload.read(booth_original))
+            booth_backup.unlink()
+            state.write_text(json.dumps({"Active": "ru", "Pending": "ar"}))
+            call("ru")
+            verify("ru")
+            assert json.loads(state.read_text()) == {"Active": "ru", "Pending": ""}
+            booth_file.write_bytes(b"User modification")
+            call("en", error="Unexpected game file")
+            assert booth_file.read_bytes() == b"User modification"
+            booth_file.write_bytes(payload.read(locales["ru"][booth_plugin]))
+            call("en")
+            verify("en")
+            state.unlink()
+            print("Verified upgrade and stock restore for the booth plugin, with interrupted recovery and conflict protection",
+                  flush=True)
+
             if legacy_greek_map:
                 legacy = legacy_greek_map.read_bytes()
                 assert hashlib.sha256(legacy).hexdigest() == (
