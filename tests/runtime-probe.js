@@ -23,6 +23,12 @@
     const scriptName = { ar: "Arabic", fa: "Arabic", he: "Hebrew", hi: "Devanagari", th: "Thai" }[pack.locale];
     const script = shaped ? new RegExp("\\p{Script=" + scriptName + "}", "u") : null;
     const expectedDirection = ["ar", "fa", "he"].includes(pack.locale) ? "rtl" : "ltr";
+    // A fourth rendered line can cross the bottom edge of the booth artwork.
+    const greekBoothBubbles = new Set([
+        "1/1/1/7", "1/1/1/11", "1/1/3/37", "1/1/3/41",
+        "1/1/5/34", "1/1/5/64", "1/1/5/95", "1/1/9/5", "1/1/9/12",
+        "1/1/11/46", "1/1/11/80", "1/1/11/144", "1/1/12/13", "1/1/14/153",
+    ]);
     const joinedCourtText = ["Map004/1/1/43", "Map004/1/1/44"].map(textAt);
     const courtBoundary = cjk
         ? joinedCourtText[0].slice(-8) + joinedCourtText[1].slice(0, 8)
@@ -86,6 +92,7 @@
 
     function checkDialogueLayout(message) {
         const layout = { groups: 0, rows: 0, shakingGroups: 0, additionalPages: [], overflow: [], directionErrors: [] };
+        if (pack.locale === "el") layout.boothBubbleRows = {};
         const savedWidth = $gameSystem._messageWidth;
         try {
             for (let map = 1; map <= 6; map++) {
@@ -139,6 +146,10 @@
                                 }
                                 const visible = drawn.filter(row => row.y >= 0 && row.y < bitmap.height)
                                     .sort((a, b) => a.order - b.order);
+                                if (layout.boothBubbleRows && greekBoothBubbles.has(id)) {
+                                    const lineCount = new Set(visible.filter(row => row.text.trim()).map(row => row.y)).size;
+                                    layout.boothBubbleRows[id] = (layout.boothBubbleRows[id] || 0) + lineCount;
+                                }
                                 if (visible.some((row, i) => wrongDirection(row) || (i > 0 &&
                                     (row.y < visible[i - 1].y || (row.y === visible[i - 1].y && row.x < visible[i - 1].x))))) {
                                     layout.directionErrors.push(id);
@@ -308,6 +319,13 @@
         $gameMap.event(1).erase();
         $gameMap._interpreter.clear();
         result.layout = checkDialogueLayout(message);
+        if (pack.locale === "el" && [...greekBoothBubbles].some(id => {
+            const rows = result.layout.boothBubbleRows[id];
+            return !rows || rows > 3;
+        })) {
+            throw new Error("Greek booth dialogue must fit within three rendered lines: " +
+                JSON.stringify(result.layout.boothBubbleRows));
+        }
         if (result.layout.rows !== 168 || result.layout.overflow.length || result.layout.directionErrors?.length) {
             throw new Error("Localized dialogue layout or coverage failed");
         }

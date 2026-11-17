@@ -551,6 +551,22 @@ Runtime receipt `dist/probe.HsfBJwZC/probe-result.json`, SHA-256
 `3806cc749e6e9e24d46b031acfb75ea2c0a9b929ab690a30af85ae2b0dd59e84`.
 Run local QA with `BLOODMONEY_PROBE_LOCALE=el tests/run-crossOver-probe.command`.
 
+On November 17, 2026, a player feedback review changed 14 Greek dialogue
+slots. The source inventory and approved glossary fingerprints still match
+the earlier review. The English event text for `Map001/1/11/65` reads
+“You- You've disfigured me!” and the matching Greek subtitle was retained.
+The linked voice clip was not independently checked.
+
+Build `dist/el-7b089b30ccf1883d`, pack SHA-256
+`141421a4b64ca215509d59639d923382db5cdc06e9f4e40266d7a4a321a63988`.
+The verifier checked 485 files. A baseline run measured four rendered
+lines in the two reported bubbles. In the revised build, the CrossOver
+probe measured at most three rendered lines in all 14 edited bubbles
+and passed its full layout, settings, intro progression and credits checks.
+All 11 unit tests passed. Runtime receipt `dist/probe.zhkVik16/probe-result.json`,
+SHA-256 `10a2fe5aeb288066af81aea2e422ed32e87ed2fff916ead731f9da9e2e6f50b8`.
+Independent review of the edits and release packaging remain pending.
+
 Romanian (`ro`) passed editorial review, packaging, and runtime checks
 with 198 translations and 16 preserved strings.
 The approved glossary layer SHA-256 is

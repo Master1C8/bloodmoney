@@ -10,11 +10,11 @@
     },
     "Map001/1/1/8": {
       "source": "Sounds like a sweet deal, doesn't it?",
-      "target": "Καλή συμφωνία, έτσι;"
+      "target": "Καλή προσφορά, ε;"
     },
     "Map001/1/1/12": {
       "source": "Here's a lil' tip before we start: I always say clicks are like tiny magic spells. The more you believe in them, the more they'll do for you.\\|",
-      "target": "Μια μικρή συμβουλή πριν αρχίσουμε. Πάντα λέω πως τα κλικ είναι σαν μικρά ξόρκια. Όσο πιο πολύ πιστεύεις στη δύναμή τους, τόσο πιο πολλά θα κάνουν για σένα.\\|"
+      "target": "Μια συμβουλή: τα κλικ είναι σαν μικρά ξόρκια, λέω πάντα. Όσο πιο πολύ πιστεύεις σ’ αυτά, τόσο πιο πολλά κάνουν για σένα.\\|"
     },
     "Map001/1/1/19": {
       "source": "Just keep clicking and see what happens!\\|",
@@ -46,11 +46,11 @@
     },
     "Map001/1/3/38": {
       "source": "Oh hey, look! See the shop button up there?",
-      "target": "Ωπ, κοίτα! Βλέπεις εκεί πάνω το κουμπί για το κατάστημα;"
+      "target": "Α, κοίτα! Βλέπεις εκεί πάνω το κουμπί για το κατάστημα;"
     },
     "Map001/1/3/42": {
       "source": "When it starts glowing yellow, that means there's a cool new item to buy. Go check it out, buddy!",
-      "target": "Μόλις το κουμπί αρχίσει να λάμπει με κίτρινο φως, θα μπορείς να αγοράσεις ένα καινούριο, ωραίο αντικείμενο. Ρίξε μια ματιά, ρε συ!"
+      "target": "Μόλις ανάψει κίτρινο το κουμπί, μπορείς να αγοράσεις κάτι καινούριο και ωραίο. Για ρίξε μια ματιά!"
     },
     "Map001/1/4/7": {
       "source": "Haha, stop that! Nah, just kidding, keep going!\\|",
@@ -82,7 +82,7 @@
     },
     "Map001/1/5/35": {
       "source": "Wow, you're, uh... really pushing through my pain barrier here!\\|",
-      "target": "Ουάου, εσύ, εε… με κάνεις να πονάω πιο πολύ απ’ όσο αντέχω!\\|"
+      "target": "Ουάου, εε… δοκιμάζεις για τα καλά την αντοχή μου στον πόνο!\\|"
     },
     "Map001/1/5/50": {
       "source": "I admire your... dedication? Sure, let's go with that! Ouch...\\|",
@@ -90,7 +90,7 @@
     },
     "Map001/1/5/65": {
       "source": "Ack! J-Just remember, I'm in here too! But keep clicking, you're doing great... I think?\\|",
-      "target": "Αχ! Α-απλώς μην ξεχνάς πως είμαι κι εγώ εδώ μέσα! Συνέχισε όμως τα κλικ, τα πας τέλεια… νομίζω;\\|"
+      "target": "Αχ! Α-απλώς μην ξεχνάς πως είμαι κι εγώ εδώ! Συνέχισε όμως τα κλικ, τα πας τέλεια… νομίζω;\\|"
     },
     "Map001/1/5/81": {
       "source": "Ow, this isn't really fun anymore! But hey, you're over a thousand bucks now, that's something to be proud of!\\|",
@@ -98,7 +98,7 @@
     },
     "Map001/1/5/96": {
       "source": "I'm just saying, maybe we should take a break and try something else? Like... I don't know, a pillow fight or something less... pointy?\\|",
-      "target": "Λέω μήπως να κάναμε ένα διάλειμμα και να δοκιμάζαμε κάτι άλλο; Ας πούμε… δεν ξέρω, μαξιλαροπόλεμο ή κάτι λιγότερο… μυτερό;\\|"
+      "target": "Απλά λέω… μήπως να κάναμε διάλειμμα; Να δοκιμάζαμε, δεν ξέρω… μαξιλαροπόλεμο ή κάτι λιγότερο… μυτερό;\\|"
     },
     "Map001/1/5/111": {
       "source": "I-I guess you're the player, so you call the shots! Keep going if you think you can handle it!\\|",
@@ -186,11 +186,11 @@
     },
     "Map001/1/9/6": {
       "source": "What... what did you just purchase? Scissors? Oh no, no, no, no!\\|",
-      "target": "Τι… τι αγόρασες μόλις τώρα; Ψαλίδι; Ω, όχι, όχι, όχι, όχι!\\|"
+      "target": "Τι… τι αγόρασες μόλις τώρα; Ψαλίδι; Ω, όχι, όχι, ΟΧΙ, ΟΧΙ!\\|"
     },
     "Map001/1/9/13": {
       "source": "Please, please tell me you're not going to use those on me! That's a big no-no, buddy!\\|",
-      "target": "Σε παρακαλώ, σε παρακαλώ, πες μου πως δεν θα το χρησιμοποιήσεις πάνω μου! Αυτό με τίποτα, ρε συ!\\|"
+      "target": "Σε παρακαλώ, σε παρακαλώ, πες μου πως δεν θα το χρησιμοποιήσεις πάνω μου! Αυτό πάει πολύ!\\|"
     },
     "Map001/1/11/34": {
       "source": "GHK!!!\\|\\|\\|",
@@ -202,7 +202,7 @@
     },
     "Map001/1/11/47": {
       "source": "You're a monster! What the hell is wrong with you?!\\|",
-      "target": "Είσαι τέρας! Τι στο διάολο έχεις πάθει;!\\|"
+      "target": "Είσαι ένα τέρας! Τι στο διάολο έχεις πάθει;!\\|"
     },
     "Map001/1/11/65": {
       "source": "How could you? How could you be so cruel? You- You've disfigured me!\\|",
@@ -210,7 +210,7 @@
     },
     "Map001/1/11/81": {
       "source": "I trusted you! I know this is just a game to you, but- But this isn't a game to me, this is my life!\\|",
-      "target": "Σε εμπιστεύτηκα! Ξέρω πως για σένα είναι απλώς παιχνίδι, α-αλλά για μένα δεν είναι παιχνίδι. Είναι η ζωή μου!\\|"
+      "target": "Σε εμπιστεύτηκα! Ξέρω πως για σένα είναι απλώς παιχνίδι, α-αλλά για μένα δεν είναι παιχνίδι. Είναι Η ΖΩΗ ΜΟΥ!\\|"
     },
     "Map001/1/11/97": {
       "source": "Ngh- You're really going to keep doing this, aren't you?\\|",
@@ -226,7 +226,7 @@
     },
     "Map001/1/11/145": {
       "source": "I have- I have a life outside this booth!\\|",
-      "target": "Έχω… έχω ζωή κι έξω απ’ αυτόν τον πάγκο!\\|"
+      "target": "Έχω… έχω ζωή και πέρα απ’ αυτόν τον πάγκο!\\|"
     },
     "Map001/1/11/161": {
       "source": "(whimper) Please, just stop! You're causing me so much pain!\\|",
@@ -250,7 +250,7 @@
     },
     "Map001/1/12/14": {
       "source": "Look, I'm sorry if I've been a bit... overdramatic, but this is where I draw the line! No more!\\|",
-      "target": "Άκου, συγγνώμη αν ήμουν λίγο… υπερβολικός, αλλά ως εδώ! Φτάνει πια!\\|"
+      "target": "Άκου, συγγνώμη αν ήμουν λίγο… υπερβολικός, αλλά ως εδώ! ΦΤΑΝΕΙ ΠΙΑ!\\|"
     },
     "Map001/1/12/21": {
       "source": "You win, okay? You're the best clicker ever, now please, I'm begging you...\\|",
@@ -302,7 +302,7 @@
     },
     "Map001/1/14/154": {
       "source": "I'm sorry, okay? Whatever I did, I'm sorry!\\|",
-      "target": "Συγγνώμη, εντάξει; Ό,τι κι αν έκανα, συγγνώμη!\\|"
+      "target": "Συγγνώμη, εντάξει; Ό,τι κι αν σου έχω κάνει, ΣΥΓΓΝΩΜΗ!\\|"
     },
     "Map001/1/14/170": {
       "source": "My life is worth more than this game, please, have mercy on me!\\|",
