@@ -574,6 +574,9 @@ upgrade recovery, repeated installation, restore, and all 30 locale switches.
 The other 29 locale payloads are byte-identical to the previous release.
 The ZIP SHA-256 is
 `64c8ac23ea8798c14363ef7d7d91901eb787bd689b8a6149a0c747925e2fa184`.
+VN Revival replaced the Windows download on November 17, 2026. Production
+archive ID 98 has the same checksum and size (22,999,154 bytes), and the
+Greek game page links to the new archive.
 
 Romanian (`ro`) passed editorial review, packaging, and runtime checks
 with 198 translations and 16 preserved strings.
