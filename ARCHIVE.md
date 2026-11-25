@@ -6,7 +6,21 @@ source, tests and editorial evidence. See [HANDOFF.md](HANDOFF.md) for the
 locale decisions and prior checks. The canonical and localized glossaries
 are maintained in `Master1C8/SiteForMods` under `data/games/bloodmoney`.
 
-## Released artifact
+## Current Windows installer
+
+The November 17, 2026 replacement was verified against VN Revival ModFiles
+record 99. The [GitHub release draft](https://github.com/Master1C8/bloodmoney/releases/tag/untagged-53577b97219fadd7a59b)
+`source-archive-2026-11-17` retains the exact delivered ZIP and compact
+CrossOver and dialogue-layout evidence. The pinned build source is
+`e7387afbbdb01661e168d7ff81e2d433d872f4ca`.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `BLOODMONEY-Windows.zip` | 23,002,341 | `6efdcda617ddddd54627f17b6702ca5059ddd0c4deae04cd2c4264b8c2be09b7` |
+| `BLOODMONEY-Verification-2026-11-17.zip` | 3,732 | `3ba26cccd543b0688e86b2e29c2ba1d9e3ab90b1a665c0e85de6298d0986de96` |
+| `SHA256SUMS.txt` | 194 | `37e48fa7df61a7b1d65d862abc69e55abeffd0457e39c0947df38cec65b4d06f` |
+
+## Historical installer and Greek upgrade fixture
 
 - GitHub release: [installer-v1.0.0](https://github.com/Master1C8/bloodmoney/releases/tag/installer-v1.0.0).
 - Release tag points to source revision `8c48c072ae5d527d8c067dfb1a9278f3992a3e6f`.
@@ -15,13 +29,28 @@ are maintained in `Master1C8/SiteForMods` under `data/games/bloodmoney`.
 - `SHA256SUMS.txt`, 89 bytes.
   SHA-256 `283d2a3368aa5ca4ef79feb826b1d7754b6af61a1d0cdcb296e2bf69013a32a2`.
 
+The legacy Greek `www/data/Map001.json` used by
+`installer/test_engine.py --legacy-greek-map` is embedded in this release's
+`localization-engine.exe`. Its payload manifest maps locale `el` and that
+path to the blob
+`6430bcfc89113cb51cbcb1043a714cebcfa81933e54e519ca5eae0d220c6e2a2`.
+The blob matches the original upgrade fixture byte for byte.
+
 ## Restore and build
 
-1. Check out the private repository. For the delivered source, use the
-   `installer-v1.0.0` tag. Download both release assets and run
-   `shasum -a 256 -c SHA256SUMS.txt` in their directory.
+1. Check out the private repository at the current release's pinned source
+   revision. A later documentation-only commit can use the same inputs.
+   Download the current draft assets into a fresh directory and run
+   `shasum -a 256 -c SHA256SUMS.txt` in that directory.
+
+   ```sh
+   gh release download source-archive-2026-11-17 --repo Master1C8/bloodmoney \
+     --dir /absolute/path/to/release-assets --pattern '*'
+   ```
+
 2. Download the developer's [BLOODMONEY! Windows ZIP](https://shroomychrist-studios.itch.io/bloodmoney)
-   from itch.io. The verified file was upload 14583675, 304,734,187 bytes.
+   from itch.io or use a previously downloaded copy. The verified file was
+   upload 14583675, 304,734,187 bytes.
    Its SHA-256 is `759466c3685fa2082d88a0a41e25db5afdbcedd25f8b10e1d07345ce98d8eba8`.
    The normal build requires those exact bytes.
 3. Restore each `file` from its pinned `url` to the `directory` in
@@ -38,12 +67,26 @@ are maintained in `Master1C8/SiteForMods` under `data/games/bloodmoney`.
 5. Run the normal build from the checkout.
 
    ```sh
+   export BLOODMONEY_ARCHIVE=/absolute/path/to/BLOODMONEY.zip
    python3 -B -m unittest discover -s tests -v
-   installer/build.sh /absolute/path/to/BLOODMONEY.zip
+   installer/build.sh "$BLOODMONEY_ARCHIVE"
    (cd dist/installer && shasum -a 256 -c SHA256SUMS.txt)
    ```
 
-## Verification retained
+## Current recovery verification
+
+On November 25, 2026, both GitHub releases were downloaded and their
+checksums verified. A clean source export used an existing byte-exact
+itch.io ZIP, all 13 freshly downloaded font and license files, a newly
+downloaded Go 1.26.11 toolchain, and an empty Go cache. All 11 tests and the
+normal Windows installer build passed. All 256 entries of the embedded
+payload matched the current release byte for byte across all 30 locales
+and English restoration. The payload manifest SHA-256 was
+`484bd18f55e3e7a5e0fd5ed34de8e6f94366c99ef8be5337f96a8cd35e8a4530`.
+The downloaded release ZIP is the byte-exact deliverable. This recovery
+check did not rerun the Windows or CrossOver runtime checks.
+
+## Historical verification
 
 On November 12, 2026, a clean export of the tagged source built with a fresh
 Go cache, downloaded font inputs and the verified itch.io archive. All 11

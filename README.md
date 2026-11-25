@@ -100,6 +100,8 @@ when it detects Wine.
 The build script cross-compiles for Windows using Go 1.26 or later, Python 3,
 ImageMagick, and the x86-64 MinGW compiler and resource compiler. Stage the
 pinned font files listed above and use the verified itch.io Windows ZIP.
+See [the source archive](ARCHIVE.md) for the retained installer, pinned inputs
+and verification evidence.
 
 ```bash
 installer/build.sh "$BLOODMONEY_ARCHIVE"
